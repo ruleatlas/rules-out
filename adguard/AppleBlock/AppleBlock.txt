@@ -1,0 +1,11 @@
+! NAME: AppleBlock
+! AUTHOR: ruleatlas
+! REPO: https://github.com/ruleatlas/rules
+! UPDATED: 2026-12-06 23:53:26
+! DOMAIN: 1
+! DOMAIN-SUFFIX: 3
+! TOTAL: 4
+||apple.com^
+||bag.itunes.apple.com^
+||gs-loc.apple.com^
+||ocsp.apple.com^

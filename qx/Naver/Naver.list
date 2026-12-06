@@ -1,0 +1,36 @@
+# NAME: Naver
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:18
+# DOMAIN-SUFFIX: 30
+# TOTAL: 30
+HOST-SUFFIX,band.us,Proxy
+HOST-SUFFIX,clova.ai,Proxy
+HOST-SUFFIX,grafolio.com,Proxy
+HOST-SUFFIX,modoo.at,Proxy
+HOST-SUFFIX,naver.com,Proxy
+HOST-SUFFIX,naver.com.akadns.net,Proxy
+HOST-SUFFIX,naver.jp,Proxy
+HOST-SUFFIX,naver.me,Proxy
+HOST-SUFFIX,naver.net,Proxy
+HOST-SUFFIX,naverads.com,Proxy
+HOST-SUFFIX,naverads.com.akadns.net,Proxy
+HOST-SUFFIX,navercloudcorp.com,Proxy
+HOST-SUFFIX,navercorp.com,Proxy
+HOST-SUFFIX,naverfincorp.com,Proxy
+HOST-SUFFIX,naverlabs.com,Proxy
+HOST-SUFFIX,naverncp.com,Proxy
+HOST-SUFFIX,ncloud.com,Proxy
+HOST-SUFFIX,nheos.com,Proxy
+HOST-SUFFIX,plug.game,Proxy
+HOST-SUFFIX,prismlive.com,Proxy
+HOST-SUFFIX,pstatic.net,Proxy
+HOST-SUFFIX,snow.me,Proxy
+HOST-SUFFIX,snowcorp.com,Proxy
+HOST-SUFFIX,studiolico.com,Proxy
+HOST-SUFFIX,studioncorp.com,Proxy
+HOST-SUFFIX,vday.io,Proxy
+HOST-SUFFIX,wattpad.com,Proxy
+HOST-SUFFIX,webtoons.com,Proxy
+HOST-SUFFIX,webtoonscorp.com,Proxy
+HOST-SUFFIX,worksmobile.com,Proxy

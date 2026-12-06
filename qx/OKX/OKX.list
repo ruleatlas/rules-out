@@ -1,0 +1,16 @@
+# NAME: OKX
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:18
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+HOST-SUFFIX,okex.com,Proxy
+HOST-SUFFIX,oklink.com,Proxy
+HOST-SUFFIX,okx-dns.com,Proxy
+HOST-SUFFIX,okx-dns1.com,Proxy
+HOST-SUFFIX,okx-dns2.com,Proxy
+HOST-SUFFIX,okx.ac,Proxy
+HOST-SUFFIX,okx.cab,Proxy
+HOST-SUFFIX,okx.com,Proxy
+HOST-SUFFIX,okx.com.cdn.cloudflare.net,Proxy
+HOST-SUFFIX,xlayer.tech,Proxy

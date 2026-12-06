@@ -1,0 +1,35 @@
+# NAME: Private
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:20
+# IP-CIDR: 16
+# IP-CIDR6: 12
+# TOTAL: 28
+IP-CIDR,0.0.0.0/8,Proxy,no-resolve
+IP-CIDR,10.0.0.0/8,Proxy,no-resolve
+IP-CIDR,100.64.0.0/10,Proxy,no-resolve
+IP-CIDR,127.0.0.0/8,Proxy,no-resolve
+IP-CIDR,169.254.0.0/16,Proxy,no-resolve
+IP-CIDR,172.16.0.0/12,Proxy,no-resolve
+IP-CIDR,192.0.0.0/24,Proxy,no-resolve
+IP-CIDR,192.0.2.0/24,Proxy,no-resolve
+IP-CIDR,192.168.0.0/16,Proxy,no-resolve
+IP-CIDR,192.31.196.0/24,Proxy,no-resolve
+IP-CIDR,192.52.193.0/24,Proxy,no-resolve
+IP-CIDR,192.88.99.0/24,Proxy,no-resolve
+IP-CIDR,198.18.0.0/15,Proxy,no-resolve
+IP-CIDR,198.51.100.0/24,Proxy,no-resolve
+IP-CIDR,203.0.113.0/24,Proxy,no-resolve
+IP-CIDR,224.0.0.0/3,Proxy,no-resolve
+IP6-CIDR,100::/64,Proxy,no-resolve
+IP6-CIDR,2001::/23,Proxy,no-resolve
+IP6-CIDR,2001:db8::/32,Proxy,no-resolve
+IP6-CIDR,2620:4f:8000::/48,Proxy,no-resolve
+IP6-CIDR,3fff::/20,Proxy,no-resolve
+IP6-CIDR,5f00::/16,Proxy,no-resolve
+IP6-CIDR,64:ff9b:1::/48,Proxy,no-resolve
+IP6-CIDR,64:ff9b::/96,Proxy,no-resolve
+IP6-CIDR,::/127,Proxy,no-resolve
+IP6-CIDR,fc00::/7,Proxy,no-resolve
+IP6-CIDR,fe80::/10,Proxy,no-resolve
+IP6-CIDR,ff00::/8,Proxy,no-resolve

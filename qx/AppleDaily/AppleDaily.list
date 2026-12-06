@@ -1,0 +1,38 @@
+# NAME: AppleDaily
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:53:26
+# DOMAIN-SUFFIX: 32
+# TOTAL: 32
+HOST-SUFFIX,appledaily.com,Proxy
+HOST-SUFFIX,appledaily.com.hk,Proxy
+HOST-SUFFIX,appledaily.com.tw,Proxy
+HOST-SUFFIX,appledaily.hk,Proxy
+HOST-SUFFIX,applefruity.com,Proxy
+HOST-SUFFIX,applehealth.com.hk,Proxy
+HOST-SUFFIX,atnext.com,Proxy
+HOST-SUFFIX,bestmallawards.com,Proxy
+HOST-SUFFIX,deluxe.com.hk,Proxy
+HOST-SUFFIX,eracom.com.tw,Proxy
+HOST-SUFFIX,next.hk,Proxy
+HOST-SUFFIX,nextdigital.com.hk,Proxy
+HOST-SUFFIX,nextdigital.com.tw,Proxy
+HOST-SUFFIX,nextfilm.com.hk,Proxy
+HOST-SUFFIX,nextmag.com.tw,Proxy
+HOST-SUFFIX,nextmedia.com,Proxy
+HOST-SUFFIX,nextmedia.com.tw,Proxy
+HOST-SUFFIX,nextmgz.com,Proxy
+HOST-SUFFIX,nextplus.com.hk,Proxy
+HOST-SUFFIX,nexttv.com.tw,Proxy
+HOST-SUFFIX,nextwork.com.hk,Proxy
+HOST-SUFFIX,nextwork.com.tw,Proxy
+HOST-SUFFIX,nextwork.hk,Proxy
+HOST-SUFFIX,nextwork.tw,Proxy
+HOST-SUFFIX,nxtdig.com.hk,Proxy
+HOST-SUFFIX,nxtdig.com.tw,Proxy
+HOST-SUFFIX,omoplanet.com,Proxy
+HOST-SUFFIX,privilege.hk,Proxy
+HOST-SUFFIX,privilege.tw,Proxy
+HOST-SUFFIX,sharpdaily.tw,Proxy
+HOST-SUFFIX,tomonews.net,Proxy
+HOST-SUFFIX,twnextdigital.com,Proxy

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "abema.tv",
+        "abematv.akamaized.net",
+        "bilibili.com",
+        "bilibili.tv",
+        "bilivideo.com",
+        "hulu.jp",
+        "kakao.com",
+        "kakaocdn.net",
+        "line-apps.com",
+        "line.me",
+        "naver.com",
+        "nhn.com",
+        "nicovideo.jp",
+        "nimg.jp",
+        "radiko.jp",
+        "tver.jp",
+        "yahoo.co.jp"
+      ]
+    },
+    {
+      "ip_cidr": [
+        "203.104.153.0/24",
+        "203.104.209.0/24"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# NAME: Rockstar
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:22
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 10
+# TOTAL: 13
+payload:
+  - DOMAIN,gamedownloads-rockstargames-com.akamaized.net
+  - DOMAIN,media-rockstargames-com.akamaized.net
+  - DOMAIN,videos-rockstargames-com.akamaized.net
+  - DOMAIN-SUFFIX,rockstargames.cn
+  - DOMAIN-SUFFIX,rockstargames.com
+  - DOMAIN-SUFFIX,rockstargames.net
+  - DOMAIN-SUFFIX,rockstarla.com
+  - DOMAIN-SUFFIX,rockstarnorth.com
+  - DOMAIN-SUFFIX,rockstarsocialclub.com
+  - DOMAIN-SUFFIX,rockstarwarehouse.com
+  - DOMAIN-SUFFIX,rsg.ms
+  - DOMAIN-SUFFIX,rsg.sc
+  - DOMAIN-SUFFIX,rstar.com

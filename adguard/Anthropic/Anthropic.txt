@@ -1,0 +1,28 @@
+! NAME: Anthropic
+! AUTHOR: ruleatlas
+! REPO: https://github.com/ruleatlas/rules
+! UPDATED: 2026-12-06 23:53:26
+! DOMAIN: 3
+! DOMAIN-SUFFIX: 18
+! TOTAL: 21
+||http-intake.logs.us5.datadoghq.com^
+||o1158394.ingest.us.sentry.io^
+||servd-anthropic-website.b-cdn.net^
+||ant.dev^
+||anthropic.com^
+||anthropic.team^
+||antspace.dev^
+||chatbotclaude.com^
+||clau.de^
+||claude.ai^
+||claude.app^
+||claude.com^
+||claude.dev^
+||claude.new^
+||claude.site^
+||claudeacademy.com^
+||claudemcpclient.com^
+||claudemcpcontent.com^
+||claudepages.dev^
+||claudestudio.com^
+||claudeusercontent.com^

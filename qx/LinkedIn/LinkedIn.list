@@ -1,0 +1,19 @@
+# NAME: LinkedIn
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:18
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 9
+# TOTAL: 12
+HOST,e122475.dscg.akamaiedge.net,Proxy
+HOST,licdn.cn.cdn20.com,Proxy
+HOST,linkedin.sc.omtrdc.net,Proxy
+HOST-SUFFIX,bizographics.com,Proxy
+HOST-SUFFIX,l-0005.dc-msedge.net,Proxy
+HOST-SUFFIX,l-0005.l-msedge.net,Proxy
+HOST-SUFFIX,licdn.cn,Proxy
+HOST-SUFFIX,licdn.com,Proxy
+HOST-SUFFIX,linkedin.at,Proxy
+HOST-SUFFIX,linkedin.cn,Proxy
+HOST-SUFFIX,linkedin.com,Proxy
+HOST-SUFFIX,lnkd.in,Proxy

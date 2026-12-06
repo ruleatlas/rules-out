@@ -1,0 +1,27 @@
+# NAME: AsianMedia
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:53:26
+# DOMAIN-SUFFIX: 17
+# IP-CIDR: 2
+# TOTAL: 19
+payload:
+  - DOMAIN-SUFFIX,abema.tv
+  - DOMAIN-SUFFIX,abematv.akamaized.net
+  - DOMAIN-SUFFIX,bilibili.com
+  - DOMAIN-SUFFIX,bilibili.tv
+  - DOMAIN-SUFFIX,bilivideo.com
+  - DOMAIN-SUFFIX,hulu.jp
+  - DOMAIN-SUFFIX,kakao.com
+  - DOMAIN-SUFFIX,kakaocdn.net
+  - DOMAIN-SUFFIX,line-apps.com
+  - DOMAIN-SUFFIX,line.me
+  - DOMAIN-SUFFIX,naver.com
+  - DOMAIN-SUFFIX,nhn.com
+  - DOMAIN-SUFFIX,nicovideo.jp
+  - DOMAIN-SUFFIX,nimg.jp
+  - DOMAIN-SUFFIX,radiko.jp
+  - DOMAIN-SUFFIX,tver.jp
+  - DOMAIN-SUFFIX,yahoo.co.jp
+  - IP-CIDR,203.104.153.0/24,no-resolve
+  - IP-CIDR,203.104.209.0/24,no-resolve

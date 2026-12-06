@@ -1,0 +1,35 @@
+# NAME: MIUIPrivacy
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:18
+# DOMAIN: 29
+# TOTAL: 29
+HOST,a0.app.xiaomi.com,Proxy
+HOST,api.installer.xiaomi.com,Proxy
+HOST,api.jr.mi.com,Proxy
+HOST,auth.be.sec.miui.com,Proxy
+HOST,ccc.sys.miui.com,Proxy
+HOST,cn.app.chat.xiaomi.net,Proxy
+HOST,data.mistat.xiaomi.com,Proxy
+HOST,diagnosis.ad.xiaomi.com,Proxy
+HOST,etl-xlmc-ssl.sandai.net,Proxy
+HOST,flash.sec.miui.com,Proxy
+HOST,idm.api.io.mi.com,Proxy
+HOST,ixav-cse.avlyun.com,Proxy
+HOST,jupiter.sys.miui.com,Proxy
+HOST,log.ad.xiaomi.com,Proxy
+HOST,log.avlyun.sec.intl.miui.com,Proxy
+HOST,logupdate.avlyun.sec.miui.com,Proxy
+HOST,m.track.ad.xiaomi.com,Proxy
+HOST,mazu.sec.miui.com,Proxy
+HOST,metok.sys.miui.com,Proxy
+HOST,miav-cse.avlyun.com,Proxy
+HOST,miui-fxcse.avlyun.com,Proxy
+HOST,qsb.browser.miui.srv,Proxy
+HOST,rom.pt.miui.srv,Proxy
+HOST,sdkconf.avlyun.com,Proxy
+HOST,sdkconfig.ad.xiaomi.com,Proxy
+HOST,ssl-cdn.static.browser.mi-img.com,Proxy
+HOST,tmfsdk.m.qq.com,Proxy
+HOST,tracking.miui.com,Proxy
+HOST,update.avlyun.sec.miui.com,Proxy

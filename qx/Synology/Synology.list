@@ -1,0 +1,37 @@
+# NAME: Synology
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:22
+# DOMAIN-SUFFIX: 31
+# TOTAL: 31
+HOST-SUFFIX,diskstation.me,Proxy
+HOST-SUFFIX,dscloud.biz,Proxy
+HOST-SUFFIX,dscloud.me,Proxy
+HOST-SUFFIX,dscloud.mobi,Proxy
+HOST-SUFFIX,dsmynas.com,Proxy
+HOST-SUFFIX,dsmynas.net,Proxy
+HOST-SUFFIX,dsmynas.org,Proxy
+HOST-SUFFIX,familyds.com,Proxy
+HOST-SUFFIX,familyds.net,Proxy
+HOST-SUFFIX,familyds.org,Proxy
+HOST-SUFFIX,gofile.me,Proxy
+HOST-SUFFIX,i234.me,Proxy
+HOST-SUFFIX,myds.me,Proxy
+HOST-SUFFIX,quickconnect.cn,Proxy
+HOST-SUFFIX,quickconnect.com,Proxy
+HOST-SUFFIX,quickconnect.to,Proxy
+HOST-SUFFIX,synology.cn,Proxy
+HOST-SUFFIX,synology.com,Proxy
+HOST-SUFFIX,synology.me,Proxy
+HOST-SUFFIX,synology.to,Proxy
+HOST-SUFFIX,synologyapp.com,Proxy
+HOST-SUFFIX,synologychat.com,Proxy
+HOST-SUFFIX,synologycloud.com,Proxy
+HOST-SUFFIX,synologydemo.com,Proxy
+HOST-SUFFIX,synologydiskstation.com,Proxy
+HOST-SUFFIX,synologydownload.com,Proxy
+HOST-SUFFIX,synologydrive.com,Proxy
+HOST-SUFFIX,synologymail.com,Proxy
+HOST-SUFFIX,synologynas.com,Proxy
+HOST-SUFFIX,synologyoffice.com,Proxy
+HOST-SUFFIX,synologyupdate.com,Proxy

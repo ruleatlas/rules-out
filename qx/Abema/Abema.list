@@ -1,0 +1,28 @@
+# NAME: Abema
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:52:41
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 16
+# TOTAL: 21
+HOST,abematv.akamaized.net,Proxy
+HOST,ds-linear-abematv.akamaized.net,Proxy
+HOST,ds-vod-abematv.akamaized.net,Proxy
+HOST,linear-abematv.akamaized.net,Proxy
+HOST,vod-abematv.akamaized.net,Proxy
+HOST-SUFFIX,abema-tv.com,Proxy
+HOST-SUFFIX,abema.io,Proxy
+HOST-SUFFIX,abema.tv,Proxy
+HOST-SUFFIX,abematv.co.jp,Proxy
+HOST-SUFFIX,adx.promo,Proxy
+HOST-SUFFIX,ameba.jp,Proxy
+HOST-SUFFIX,amebame.com,Proxy
+HOST-SUFFIX,amebaownd.com,Proxy
+HOST-SUFFIX,amebaowndme.com,Proxy
+HOST-SUFFIX,ameblo.jp,Proxy
+HOST-SUFFIX,bucketeer.jp,Proxy
+HOST-SUFFIX,dokusho-ojikan.jp,Proxy
+HOST-SUFFIX,hayabusa.dev,Proxy
+HOST-SUFFIX,hayabusa.io,Proxy
+HOST-SUFFIX,hayabusa.media,Proxy
+HOST-SUFFIX,winticket.jp,Proxy

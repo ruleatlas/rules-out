@@ -1,0 +1,31 @@
+# NAME: PrimeVideo
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:18
+# DOMAIN: 10
+# DOMAIN-SUFFIX: 14
+# TOTAL: 24
+HOST,d1v5ir2lpwr8os.cloudfront.net,Proxy
+HOST,d22qjgkvxw22r6.cloudfront.net,Proxy
+HOST,d25xi40x97liuc.cloudfront.net,Proxy
+HOST,d27xxe7juh1us6.cloudfront.net,Proxy
+HOST,dmqdd6hw24ucf.cloudfront.net,Proxy
+HOST,images-eu.ssl-images-amazon.com,Proxy
+HOST,images-fe.ssl-images-amazon.com,Proxy
+HOST,images-na.ssl-images-amazon.com,Proxy
+HOST,msh.amazon.co.uk,Proxy
+HOST,static.siege-amazon.com,Proxy
+HOST-SUFFIX,aiv-cdn.net,Proxy
+HOST-SUFFIX,amazonprimevideo.cn,Proxy
+HOST-SUFFIX,amazonprimevideo.com.cn,Proxy
+HOST-SUFFIX,amazonprimevideos.com,Proxy
+HOST-SUFFIX,amazonvideo.cc,Proxy
+HOST-SUFFIX,amazonvideo.com,Proxy
+HOST-SUFFIX,prime-video.com,Proxy
+HOST-SUFFIX,primevideo.cc,Proxy
+HOST-SUFFIX,primevideo.com,Proxy
+HOST-SUFFIX,primevideo.info,Proxy
+HOST-SUFFIX,primevideo.org,Proxy
+HOST-SUFFIX,primevideo.tv,Proxy
+HOST-SUFFIX,prod.service.minerva.devices.a2z.com,Proxy
+HOST-SUFFIX,pv-cdn.net,Proxy

@@ -1,0 +1,18 @@
+# NAME: Reddit
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:22
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+HOST-SUFFIX,redd.it,Proxy
+HOST-SUFFIX,reddit.app.link,Proxy
+HOST-SUFFIX,reddit.com,Proxy
+HOST-SUFFIX,reddit.map.fastly.net,Proxy
+HOST-SUFFIX,redditblog.com,Proxy
+HOST-SUFFIX,reddithelp.com,Proxy
+HOST-SUFFIX,redditinc.com,Proxy
+HOST-SUFFIX,redditmail.com,Proxy
+HOST-SUFFIX,redditmedia.com,Proxy
+HOST-SUFFIX,redditspace.com,Proxy
+HOST-SUFFIX,redditstatic.com,Proxy
+HOST-SUFFIX,redditstatus.com,Proxy

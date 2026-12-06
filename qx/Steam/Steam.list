@@ -1,0 +1,67 @@
+# NAME: Steam
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:22
+# DOMAIN: 18
+# DOMAIN-SUFFIX: 42
+# TOTAL: 60
+HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
+HOST,f3b7q2p3.ssl.hwcdn.net,Proxy
+HOST,lv.queniujq.cn,Proxy
+HOST,steambroadcast.akamaized.net,Proxy
+HOST,steamcdn-a.akamaihd.net,Proxy
+HOST,steamcloudsweden.blob.core.windows.net,Proxy
+HOST,steamcommunity-a.akamaihd.net,Proxy
+HOST,steamcommunity-a.akamaihd.net.edgesuite.net,Proxy
+HOST,steammobile.akamaized.net,Proxy
+HOST,steampipe-kr.akamaized.net,Proxy
+HOST,steampipe-partner.akamaized.net,Proxy
+HOST,steampipe.akamaized.net,Proxy
+HOST,steamstore-a.akamaihd.net,Proxy
+HOST,steamugcquincy.blob.core.windows.net,Proxy
+HOST,steamusercontent-a.akamaihd.net,Proxy
+HOST,steamuserimages-a.akamaihd.net,Proxy
+HOST,steamvideo-a.akamaihd.net,Proxy
+HOST,xz.pphimalayanrt.com,Proxy
+HOST-SUFFIX,client-update.queniuqe.com,Proxy
+HOST-SUFFIX,csgo.com.cn,Proxy
+HOST-SUFFIX,csgo.wmsj.cn,Proxy
+HOST-SUFFIX,dl.steam.clngaa.com,Proxy
+HOST-SUFFIX,dota2.com,Proxy
+HOST-SUFFIX,dota2.com.cn,Proxy
+HOST-SUFFIX,dota2.wmsj.cn,Proxy
+HOST-SUFFIX,edge.steam-dns.top.comcast.net,Proxy
+HOST-SUFFIX,gstore.val.manlaxy.com,Proxy
+HOST-SUFFIX,playartifact.com,Proxy
+HOST-SUFFIX,s.team,Proxy
+HOST-SUFFIX,st.dl.bscstorage.net,Proxy
+HOST-SUFFIX,st.dl.eccdnx.com,Proxy
+HOST-SUFFIX,st.dl.pinyuncloud.com,Proxy
+HOST-SUFFIX,steam-api.com,Proxy
+HOST-SUFFIX,steam-chat.com,Proxy
+HOST-SUFFIX,steam.apac.qtlglb.com,Proxy
+HOST-SUFFIX,steam.cdn.on.net,Proxy
+HOST-SUFFIX,steam.cdn.orcon.net.nz,Proxy
+HOST-SUFFIX,steam.cdn.slingshot.co.nz,Proxy
+HOST-SUFFIX,steam.cdn.webra.ru,Proxy
+HOST-SUFFIX,steam.eca.qtlglb.com,Proxy
+HOST-SUFFIX,steam.naeu.qtlglb.com,Proxy
+HOST-SUFFIX,steam.ru.qtlglb.com,Proxy
+HOST-SUFFIX,steam.tv,Proxy
+HOST-SUFFIX,steamchina.com,Proxy
+HOST-SUFFIX,steamcommunity.com,Proxy
+HOST-SUFFIX,steamconnecttest.com,Proxy
+HOST-SUFFIX,steamcontent.com,Proxy
+HOST-SUFFIX,steamdeck.com,Proxy
+HOST-SUFFIX,steamgames.com,Proxy
+HOST-SUFFIX,steamos.cloud,Proxy
+HOST-SUFFIX,steampowered.com,Proxy
+HOST-SUFFIX,steampowered.com.8686c.com,Proxy
+HOST-SUFFIX,steamserver.net,Proxy
+HOST-SUFFIX,steamstatic.com,Proxy
+HOST-SUFFIX,steamstatic.com.8686c.com,Proxy
+HOST-SUFFIX,steamusercontent.com,Proxy
+HOST-SUFFIX,underlords.com,Proxy
+HOST-SUFFIX,valve.net,Proxy
+HOST-SUFFIX,valvesoftware.com,Proxy
+HOST-SUFFIX,wmsjsteam.com,Proxy

@@ -1,0 +1,13 @@
+# NAME: 2KGames
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:52:41
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+payload:
+  - DOMAIN-SUFFIX,2k.com
+  - DOMAIN-SUFFIX,2kcoretech.online
+  - DOMAIN-SUFFIX,2kct.onl
+  - DOMAIN-SUFFIX,2kgames.com
+  - DOMAIN-SUFFIX,2ksports.com
+  - DOMAIN-SUFFIX,2kweb.online

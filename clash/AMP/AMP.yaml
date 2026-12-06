@@ -1,0 +1,13 @@
+# NAME: AMP
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:52:41
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 4
+# TOTAL: 5
+payload:
+  - DOMAIN,amp.akamaized.net
+  - DOMAIN-SUFFIX,amp.dev
+  - DOMAIN-SUFFIX,ampproject.com
+  - DOMAIN-SUFFIX,ampproject.net
+  - DOMAIN-SUFFIX,ampproject.org

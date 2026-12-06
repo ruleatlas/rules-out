@@ -1,0 +1,60 @@
+# NAME: BlackList
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:53:26
+# DOMAIN-SUFFIX: 40
+# IP-CIDR: 5
+# IP-CIDR6: 1
+# USER-AGENT: 5
+# TOTAL: 51
+HOST-SUFFIX,2mdn.net,Proxy
+HOST-SUFFIX,adcolony.com,Proxy
+HOST-SUFFIX,adjust.com,Proxy
+HOST-SUFFIX,adnxs.com,Proxy
+HOST-SUFFIX,adobe-dcfs.com,Proxy
+HOST-SUFFIX,adsrvr.org,Proxy
+HOST-SUFFIX,amazon-adsystem.com,Proxy
+HOST-SUFFIX,amplitude.com,Proxy
+HOST-SUFFIX,appboy.com,Proxy
+HOST-SUFFIX,applovin.com,Proxy
+HOST-SUFFIX,appsflyer.com,Proxy
+HOST-SUFFIX,branch.io,Proxy
+HOST-SUFFIX,braze.com,Proxy
+HOST-SUFFIX,bugsnag.com,Proxy
+HOST-SUFFIX,chartboost.com,Proxy
+HOST-SUFFIX,crashlytics.com,Proxy
+HOST-SUFFIX,criteo.com,Proxy
+HOST-SUFFIX,doubleclick.net,Proxy
+HOST-SUFFIX,dynatrace.com,Proxy
+HOST-SUFFIX,flurry.com,Proxy
+HOST-SUFFIX,googleadservices.com,Proxy
+HOST-SUFFIX,googlesyndication.com,Proxy
+HOST-SUFFIX,googletagmanager.com,Proxy
+HOST-SUFFIX,heap.io,Proxy
+HOST-SUFFIX,inmobi.com,Proxy
+HOST-SUFFIX,ironsrc.com,Proxy
+HOST-SUFFIX,kochava.com,Proxy
+HOST-SUFFIX,mixpanel.com,Proxy
+HOST-SUFFIX,moatads.com,Proxy
+HOST-SUFFIX,mopub.com,Proxy
+HOST-SUFFIX,newrelic.com,Proxy
+HOST-SUFFIX,onesignal.com,Proxy
+HOST-SUFFIX,openx.net,Proxy
+HOST-SUFFIX,optimizely.com,Proxy
+HOST-SUFFIX,pubmatic.com,Proxy
+HOST-SUFFIX,quantcast.com,Proxy
+HOST-SUFFIX,rubiconproject.com,Proxy
+HOST-SUFFIX,scorecardresearch.com,Proxy
+HOST-SUFFIX,segment.com,Proxy
+HOST-SUFFIX,sentry.io,Proxy
+IP-CIDR,10.10.34.0/24,Proxy,no-resolve
+IP-CIDR,104.16.0.0/13,Proxy,no-resolve
+IP-CIDR,172.64.0.0/13,Proxy,no-resolve
+IP-CIDR,23.20.239.0/24,Proxy,no-resolve
+IP-CIDR,45.64.40.0/22,Proxy,no-resolve
+IP6-CIDR,2001:db8:100::/48,Proxy,no-resolve
+USER-AGENT,AdsBot-Google*,Proxy
+USER-AGENT,Mediapartners-Google*,Proxy
+USER-AGENT,Slurp,Proxy
+USER-AGENT,Twitterbot*,Proxy
+USER-AGENT,facebookexternalhit*,Proxy

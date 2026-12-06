@@ -1,0 +1,15 @@
+# NAME: AppleBlock
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:53:26
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# PROCESS-NAME: 2
+# TOTAL: 6
+payload:
+  - DOMAIN,apple.com
+  - DOMAIN-SUFFIX,bag.itunes.apple.com
+  - DOMAIN-SUFFIX,gs-loc.apple.com
+  - DOMAIN-SUFFIX,ocsp.apple.com
+  - PROCESS-NAME,com.apple.Maps
+  - PROCESS-NAME,com.apple.news

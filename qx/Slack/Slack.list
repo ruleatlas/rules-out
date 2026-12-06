@@ -1,0 +1,17 @@
+# NAME: Slack
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:22
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+HOST-SUFFIX,slack-core.com,Proxy
+HOST-SUFFIX,slack-edge.com,Proxy
+HOST-SUFFIX,slack-files.com,Proxy
+HOST-SUFFIX,slack-imgs.com,Proxy
+HOST-SUFFIX,slack-msgs.com,Proxy
+HOST-SUFFIX,slack-redir.net,Proxy
+HOST-SUFFIX,slack.com,Proxy
+HOST-SUFFIX,slackb.com,Proxy
+HOST-SUFFIX,slackcertified.com,Proxy
+HOST-SUFFIX,slackdemo.com,Proxy
+HOST-SUFFIX,slackhq.com,Proxy

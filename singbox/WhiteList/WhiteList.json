@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "apple.com",
+        "icloud.com",
+        "live.com",
+        "microsoft.com",
+        "msftconnecttest.com",
+        "office.com",
+        "windowsupdate.com"
+      ]
+    }
+  ]
+}

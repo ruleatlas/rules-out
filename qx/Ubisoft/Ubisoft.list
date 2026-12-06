@@ -1,0 +1,38 @@
+# NAME: Ubisoft
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:22
+# DOMAIN: 27
+# DOMAIN-SUFFIX: 4
+# TOTAL: 31
+HOST,ubisoft-orbit-savegames.s3.amazonaws.com,Proxy
+HOST,ubisoft-uplay-savegames.s3.amazonaws.com,Proxy
+HOST,ubisoft.siteintercept.qualtrics.com,Proxy
+HOST,ubistatic1-a.akamaihd.net,Proxy
+HOST,ubistatic10-a.akamaihd.net,Proxy
+HOST,ubistatic11-a.akamaihd.net,Proxy
+HOST,ubistatic12-a.akamaihd.net,Proxy
+HOST,ubistatic13-a.akamaihd.net,Proxy
+HOST,ubistatic14-a.akamaihd.net,Proxy
+HOST,ubistatic15-a.akamaihd.net,Proxy
+HOST,ubistatic16-a.akamaihd.net,Proxy
+HOST,ubistatic17-a.akamaihd.net,Proxy
+HOST,ubistatic18-a.akamaihd.net,Proxy
+HOST,ubistatic19-a.akamaihd.net,Proxy
+HOST,ubistatic2-a.akamaihd.net,Proxy
+HOST,ubistatic20-a.akamaihd.net,Proxy
+HOST,ubistatic21-a.akamaihd.net,Proxy
+HOST,ubistatic22-a.akamaihd.net,Proxy
+HOST,ubistatic23-a.akamaihd.net,Proxy
+HOST,ubistatic24-a.akamaihd.net,Proxy
+HOST,ubistatic3-a.akamaihd.net,Proxy
+HOST,ubistatic4-a.akamaihd.net,Proxy
+HOST,ubistatic5-a.akamaihd.net,Proxy
+HOST,ubistatic6-a.akamaihd.net,Proxy
+HOST,ubistatic7-a.akamaihd.net,Proxy
+HOST,ubistatic8-a.akamaihd.net,Proxy
+HOST,ubistatic9-a.akamaihd.net,Proxy
+HOST-SUFFIX,ubi.com,Proxy
+HOST-SUFFIX,ubisoft.com,Proxy
+HOST-SUFFIX,ubisoftconnect.com,Proxy
+HOST-SUFFIX,uplay.com,Proxy

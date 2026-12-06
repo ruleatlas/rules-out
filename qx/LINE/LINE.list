@@ -1,0 +1,26 @@
+# NAME: LINE
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:18
+# DOMAIN-SUFFIX: 20
+# TOTAL: 20
+HOST-SUFFIX,gcld-line.com,Proxy
+HOST-SUFFIX,lin.ee,Proxy
+HOST-SUFFIX,line-apps-beta.com,Proxy
+HOST-SUFFIX,line-apps-rc.com,Proxy
+HOST-SUFFIX,line-apps.com,Proxy
+HOST-SUFFIX,line-beta.me,Proxy
+HOST-SUFFIX,line-cdn.net,Proxy
+HOST-SUFFIX,line-scdn.net,Proxy
+HOST-SUFFIX,line.biz,Proxy
+HOST-SUFFIX,line.me,Proxy
+HOST-SUFFIX,line.naver.jp,Proxy
+HOST-SUFFIX,linecorp.com,Proxy
+HOST-SUFFIX,linefriends.com,Proxy
+HOST-SUFFIX,linefriends.com.tw,Proxy
+HOST-SUFFIX,linegame.jp,Proxy
+HOST-SUFFIX,linemobile.com,Proxy
+HOST-SUFFIX,linemyshop.com,Proxy
+HOST-SUFFIX,lineshoppingseller.com,Proxy
+HOST-SUFFIX,linetv.tw,Proxy
+HOST-SUFFIX,nhncorp.jp,Proxy

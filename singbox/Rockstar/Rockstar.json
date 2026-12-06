@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "gamedownloads-rockstargames-com.akamaized.net",
+        "media-rockstargames-com.akamaized.net",
+        "videos-rockstargames-com.akamaized.net"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "rockstargames.cn",
+        "rockstargames.com",
+        "rockstargames.net",
+        "rockstarla.com",
+        "rockstarnorth.com",
+        "rockstarsocialclub.com",
+        "rockstarwarehouse.com",
+        "rsg.ms",
+        "rsg.sc",
+        "rstar.com"
+      ]
+    }
+  ]
+}

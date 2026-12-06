@@ -1,0 +1,27 @@
+# NAME: Telegram
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:22
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
+HOST-SUFFIX,cdn-telegram.org,Proxy
+HOST-SUFFIX,comments.app,Proxy
+HOST-SUFFIX,contest.com,Proxy
+HOST-SUFFIX,fragment.com,Proxy
+HOST-SUFFIX,graph.org,Proxy
+HOST-SUFFIX,quiz.directory,Proxy
+HOST-SUFFIX,t.me,Proxy
+HOST-SUFFIX,tdesktop.com,Proxy
+HOST-SUFFIX,telega.one,Proxy
+HOST-SUFFIX,telegra.ph,Proxy
+HOST-SUFFIX,telegram-cdn.org,Proxy
+HOST-SUFFIX,telegram.dog,Proxy
+HOST-SUFFIX,telegram.me,Proxy
+HOST-SUFFIX,telegram.org,Proxy
+HOST-SUFFIX,telegram.space,Proxy
+HOST-SUFFIX,telesco.pe,Proxy
+HOST-SUFFIX,tg.dev,Proxy
+HOST-SUFFIX,ton.org,Proxy
+HOST-SUFFIX,toncenter.com,Proxy
+HOST-SUFFIX,tx.me,Proxy
+HOST-SUFFIX,usercontent.dev,Proxy

@@ -1,0 +1,22 @@
+# NAME: Vimeo
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:22
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+HOST-SUFFIX,livestream.com,Proxy
+HOST-SUFFIX,vhx.tv,Proxy
+HOST-SUFFIX,vhxqa1.com,Proxy
+HOST-SUFFIX,vhxqa2.com,Proxy
+HOST-SUFFIX,vhxqa3.com,Proxy
+HOST-SUFFIX,vhxqa4.com,Proxy
+HOST-SUFFIX,vhxqa6.com,Proxy
+HOST-SUFFIX,vimeo-staging.com,Proxy
+HOST-SUFFIX,vimeo-staging2.com,Proxy
+HOST-SUFFIX,vimeo.com,Proxy
+HOST-SUFFIX,vimeo.fr,Proxy
+HOST-SUFFIX,vimeobusiness.com,Proxy
+HOST-SUFFIX,vimeocdn.com,Proxy
+HOST-SUFFIX,vimeogoods.com,Proxy
+HOST-SUFFIX,vimeoondemand.com,Proxy
+HOST-SUFFIX,vimeostatus.com,Proxy

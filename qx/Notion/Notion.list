@@ -1,0 +1,13 @@
+# NAME: Notion
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:18
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+HOST-SUFFIX,notion-static.com,Proxy
+HOST-SUFFIX,notion-status.com,Proxy
+HOST-SUFFIX,notion.com,Proxy
+HOST-SUFFIX,notion.new,Proxy
+HOST-SUFFIX,notion.site,Proxy
+HOST-SUFFIX,notion.so,Proxy
+HOST-SUFFIX,notionusercontent.com,Proxy

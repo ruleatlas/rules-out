@@ -1,0 +1,8 @@
+# NAME: Duolingo
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:13
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+HOST-SUFFIX,duolingo.cn,Proxy
+HOST-SUFFIX,duolingo.com,Proxy

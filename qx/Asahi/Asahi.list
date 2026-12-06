@@ -1,0 +1,14 @@
+# NAME: Asahi
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:53:26
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 6
+# TOTAL: 7
+HOST,asahishimbun.sc.omtrdc.net,Proxy
+HOST-SUFFIX,aiasahi.jp,Proxy
+HOST-SUFFIX,asagaku.com,Proxy
+HOST-SUFFIX,asahi.com,Proxy
+HOST-SUFFIX,asahicom.jp,Proxy
+HOST-SUFFIX,asakonet.co.jp,Proxy
+HOST-SUFFIX,nikkansports.com,Proxy

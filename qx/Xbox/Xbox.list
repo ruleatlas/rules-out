@@ -1,0 +1,31 @@
+# NAME: Xbox
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:22
+# DOMAIN-SUFFIX: 25
+# TOTAL: 25
+HOST-SUFFIX,gamepass.com,Proxy
+HOST-SUFFIX,orithegame.com,Proxy
+HOST-SUFFIX,renovacionxboxlive.com,Proxy
+HOST-SUFFIX,tellmewhygame.com,Proxy
+HOST-SUFFIX,xbox,Proxy
+HOST-SUFFIX,xbox.co,Proxy
+HOST-SUFFIX,xbox.com,Proxy
+HOST-SUFFIX,xbox.eu,Proxy
+HOST-SUFFIX,xbox.org,Proxy
+HOST-SUFFIX,xbox360.co,Proxy
+HOST-SUFFIX,xbox360.com,Proxy
+HOST-SUFFIX,xbox360.eu,Proxy
+HOST-SUFFIX,xbox360.org,Proxy
+HOST-SUFFIX,xboxab.com,Proxy
+HOST-SUFFIX,xboxgamepass.com,Proxy
+HOST-SUFFIX,xboxgamestudios.com,Proxy
+HOST-SUFFIX,xboxlive.cn,Proxy
+HOST-SUFFIX,xboxlive.com,Proxy
+HOST-SUFFIX,xboxone.co,Proxy
+HOST-SUFFIX,xboxone.com,Proxy
+HOST-SUFFIX,xboxone.eu,Proxy
+HOST-SUFFIX,xboxplayanywhere.com,Proxy
+HOST-SUFFIX,xboxservices.com,Proxy
+HOST-SUFFIX,xboxstudios.com,Proxy
+HOST-SUFFIX,xbx.lv,Proxy

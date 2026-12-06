@@ -1,0 +1,10 @@
+! NAME: DigitalOcean
+! AUTHOR: ruleatlas
+! REPO: https://github.com/ruleatlas/rules
+! UPDATED: 2026-12-06 23:54:13
+! DOMAIN-SUFFIX: 4
+! TOTAL: 4
+||digitalocean.com^
+||digitaloceanspaces.com^
+||do.co^
+||nginxconfig.io^

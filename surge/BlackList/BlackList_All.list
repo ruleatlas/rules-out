@@ -1,0 +1,67 @@
+# NAME: BlackList
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:53:26
+# DOMAIN-SUFFIX: 40
+# IP-CIDR: 5
+# IP-CIDR6: 1
+# PROCESS-NAME: 6
+# USER-AGENT: 5
+# TOTAL: 57
+DOMAIN-SUFFIX,2mdn.net
+DOMAIN-SUFFIX,adcolony.com
+DOMAIN-SUFFIX,adjust.com
+DOMAIN-SUFFIX,adnxs.com
+DOMAIN-SUFFIX,adobe-dcfs.com
+DOMAIN-SUFFIX,adsrvr.org
+DOMAIN-SUFFIX,amazon-adsystem.com
+DOMAIN-SUFFIX,amplitude.com
+DOMAIN-SUFFIX,appboy.com
+DOMAIN-SUFFIX,applovin.com
+DOMAIN-SUFFIX,appsflyer.com
+DOMAIN-SUFFIX,branch.io
+DOMAIN-SUFFIX,braze.com
+DOMAIN-SUFFIX,bugsnag.com
+DOMAIN-SUFFIX,chartboost.com
+DOMAIN-SUFFIX,crashlytics.com
+DOMAIN-SUFFIX,criteo.com
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,dynatrace.com
+DOMAIN-SUFFIX,flurry.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,heap.io
+DOMAIN-SUFFIX,inmobi.com
+DOMAIN-SUFFIX,ironsrc.com
+DOMAIN-SUFFIX,kochava.com
+DOMAIN-SUFFIX,mixpanel.com
+DOMAIN-SUFFIX,moatads.com
+DOMAIN-SUFFIX,mopub.com
+DOMAIN-SUFFIX,newrelic.com
+DOMAIN-SUFFIX,onesignal.com
+DOMAIN-SUFFIX,openx.net
+DOMAIN-SUFFIX,optimizely.com
+DOMAIN-SUFFIX,pubmatic.com
+DOMAIN-SUFFIX,quantcast.com
+DOMAIN-SUFFIX,rubiconproject.com
+DOMAIN-SUFFIX,scorecardresearch.com
+DOMAIN-SUFFIX,segment.com
+DOMAIN-SUFFIX,sentry.io
+IP-CIDR,10.10.34.0/24,no-resolve
+IP-CIDR,104.16.0.0/13,no-resolve
+IP-CIDR,172.64.0.0/13,no-resolve
+IP-CIDR,23.20.239.0/24,no-resolve
+IP-CIDR,45.64.40.0/22,no-resolve
+IP-CIDR6,2001:db8:100::/48,no-resolve
+USER-AGENT,AdsBot-Google*
+USER-AGENT,Mediapartners-Google*
+USER-AGENT,Slurp
+USER-AGENT,Twitterbot*
+USER-AGENT,facebookexternalhit*
+PROCESS-NAME,AdService
+PROCESS-NAME,CrashReporter
+PROCESS-NAME,MetricsAgent
+PROCESS-NAME,ads-daemon
+PROCESS-NAME,com.example.adservice
+PROCESS-NAME,trackerd

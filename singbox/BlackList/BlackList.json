@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "2mdn.net",
+        "adcolony.com",
+        "adjust.com",
+        "adnxs.com",
+        "adobe-dcfs.com",
+        "adsrvr.org",
+        "amazon-adsystem.com",
+        "amplitude.com",
+        "appboy.com",
+        "applovin.com",
+        "appsflyer.com",
+        "branch.io",
+        "braze.com",
+        "bugsnag.com",
+        "chartboost.com",
+        "crashlytics.com",
+        "criteo.com",
+        "doubleclick.net",
+        "dynatrace.com",
+        "flurry.com",
+        "googleadservices.com",
+        "googlesyndication.com",
+        "googletagmanager.com",
+        "heap.io",
+        "inmobi.com",
+        "ironsrc.com",
+        "kochava.com",
+        "mixpanel.com",
+        "moatads.com",
+        "mopub.com",
+        "newrelic.com",
+        "onesignal.com",
+        "openx.net",
+        "optimizely.com",
+        "pubmatic.com",
+        "quantcast.com",
+        "rubiconproject.com",
+        "scorecardresearch.com",
+        "segment.com",
+        "sentry.io"
+      ]
+    },
+    {
+      "ip_cidr": [
+        "10.10.34.0/24",
+        "104.16.0.0/13",
+        "172.64.0.0/13",
+        "23.20.239.0/24",
+        "45.64.40.0/22",
+        "2001:db8:100::/48"
+      ]
+    },
+    {
+      "process_name": [
+        "AdService",
+        "CrashReporter",
+        "MetricsAgent",
+        "ads-daemon",
+        "com.example.adservice",
+        "trackerd"
+      ]
+    }
+  ]
+}

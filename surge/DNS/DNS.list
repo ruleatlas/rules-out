@@ -1,0 +1,50 @@
+# NAME: DNS
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:13
+# DOMAIN-KEYWORD: 1
+# IP-CIDR: 42
+# TOTAL: 43
+DOMAIN-KEYWORD,qcloud
+IP-CIDR,1.0.0.2/32,no-resolve
+IP-CIDR,1.0.0.3/32,no-resolve
+IP-CIDR,1.1.1.1/32,no-resolve
+IP-CIDR,1.1.1.2/32,no-resolve
+IP-CIDR,1.1.1.3/32,no-resolve
+IP-CIDR,1.12.12.12/32,no-resolve
+IP-CIDR,100.24.218.0/24,no-resolve
+IP-CIDR,101.101.101.101/32,no-resolve
+IP-CIDR,114.114.114.114/32,no-resolve
+IP-CIDR,117.50.22.22/32,no-resolve
+IP-CIDR,118.89.110.78/32,no-resolve
+IP-CIDR,119.29.107.85/32,no-resolve
+IP-CIDR,119.29.29.29/32,no-resolve
+IP-CIDR,12.159.2.159/32,no-resolve
+IP-CIDR,136.243.69.38/32,no-resolve
+IP-CIDR,176.103.130.130/32,no-resolve
+IP-CIDR,176.9.62.58/32,no-resolve
+IP-CIDR,18.214.42.0/24,no-resolve
+IP-CIDR,185.184.222.222/32,no-resolve
+IP-CIDR,185.222.222.222/32,no-resolve
+IP-CIDR,213.239.207.143/32,no-resolve
+IP-CIDR,220.248.179.9/32,no-resolve
+IP-CIDR,223.5.5.5/32,no-resolve
+IP-CIDR,223.6.6.6/32,no-resolve
+IP-CIDR,3.231.124.0/24,no-resolve
+IP-CIDR,34.199.209.0/24,no-resolve
+IP-CIDR,34.226.9.0/24,no-resolve
+IP-CIDR,34.234.183.0/24,no-resolve
+IP-CIDR,34.235.82.0/24,no-resolve
+IP-CIDR,44.209.213.0/24,no-resolve
+IP-CIDR,47.96.179.163/32,no-resolve
+IP-CIDR,50.16.43.0/24,no-resolve
+IP-CIDR,52.200.32.0/24,no-resolve
+IP-CIDR,52.80.66.66/32,no-resolve
+IP-CIDR,52.86.69.0/24,no-resolve
+IP-CIDR,54.159.2.0/24,no-resolve
+IP-CIDR,54.166.1.0/24,no-resolve
+IP-CIDR,58.20.127.170/32,no-resolve
+IP-CIDR,58.20.127.238/32,no-resolve
+IP-CIDR,8.8.4.4/32,no-resolve
+IP-CIDR,8.8.8.8/32,no-resolve
+IP-CIDR,9.9.9.9/32,no-resolve

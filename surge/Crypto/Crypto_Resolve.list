@@ -1,0 +1,14 @@
+# NAME: Crypto
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:13
+# DOMAIN-KEYWORD: 4
+# PROCESS-NAME: 3
+# TOTAL: 7
+DOMAIN-KEYWORD,binance
+DOMAIN-KEYWORD,huobi
+DOMAIN-KEYWORD,metamask
+DOMAIN-KEYWORD,okx
+PROCESS-NAME,Binance.exe
+PROCESS-NAME,Huobi.exe
+PROCESS-NAME,OKX.exe

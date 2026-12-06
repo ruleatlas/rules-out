@@ -1,0 +1,22 @@
+# NAME: Microsoft
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:18
+# DOMAIN-KEYWORD: 4
+# DOMAIN-SUFFIX: 7
+# USER-AGENT: 3
+# TOTAL: 14
+DOMAIN-SUFFIX,azure
+DOMAIN-SUFFIX,bing
+DOMAIN-SUFFIX,hotmail
+DOMAIN-SUFFIX,microsoft
+DOMAIN-SUFFIX,office
+DOMAIN-SUFFIX,skype
+DOMAIN-SUFFIX,windows
+DOMAIN-KEYWORD,1drv
+DOMAIN-KEYWORD,microsoft
+DOMAIN-KEYWORD,onedrive
+DOMAIN-KEYWORD,skydrive
+USER-AGENT,Microsoft*
+USER-AGENT,OneDrive*
+USER-AGENT,OneDriveiOSApp*

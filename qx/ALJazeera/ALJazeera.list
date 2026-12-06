@@ -1,0 +1,13 @@
+# NAME: ALJazeera
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:52:41
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+HOST-SUFFIX,ajplus.net,Proxy
+HOST-SUFFIX,aljazeera.com,Proxy
+HOST-SUFFIX,aljazeera.net,Proxy
+HOST-SUFFIX,palestineremix.com,Proxy
+HOST-SUFFIX,sarajevopodopsadom.com,Proxy
+HOST-SUFFIX,srebrenica360.com,Proxy
+HOST-SUFFIX,syhacked.com,Proxy

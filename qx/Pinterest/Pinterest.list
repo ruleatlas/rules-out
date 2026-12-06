@@ -1,0 +1,58 @@
+# NAME: Pinterest
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:18
+# DOMAIN-SUFFIX: 52
+# TOTAL: 52
+HOST-SUFFIX,pin.it,Proxy
+HOST-SUFFIX,pinimg.com,Proxy
+HOST-SUFFIX,pinimg.com.cdn.cloudflare.net,Proxy
+HOST-SUFFIX,pinterest.at,Proxy
+HOST-SUFFIX,pinterest.be,Proxy
+HOST-SUFFIX,pinterest.ca,Proxy
+HOST-SUFFIX,pinterest.ch,Proxy
+HOST-SUFFIX,pinterest.cl,Proxy
+HOST-SUFFIX,pinterest.co,Proxy
+HOST-SUFFIX,pinterest.co.at,Proxy
+HOST-SUFFIX,pinterest.co.in,Proxy
+HOST-SUFFIX,pinterest.co.kr,Proxy
+HOST-SUFFIX,pinterest.co.nz,Proxy
+HOST-SUFFIX,pinterest.co.uk,Proxy
+HOST-SUFFIX,pinterest.com,Proxy
+HOST-SUFFIX,pinterest.com.au,Proxy
+HOST-SUFFIX,pinterest.com.bo,Proxy
+HOST-SUFFIX,pinterest.com.ec,Proxy
+HOST-SUFFIX,pinterest.com.mx,Proxy
+HOST-SUFFIX,pinterest.com.pe,Proxy
+HOST-SUFFIX,pinterest.com.py,Proxy
+HOST-SUFFIX,pinterest.com.uy,Proxy
+HOST-SUFFIX,pinterest.com.vn,Proxy
+HOST-SUFFIX,pinterest.de,Proxy
+HOST-SUFFIX,pinterest.dk,Proxy
+HOST-SUFFIX,pinterest.ec,Proxy
+HOST-SUFFIX,pinterest.engineering,Proxy
+HOST-SUFFIX,pinterest.es,Proxy
+HOST-SUFFIX,pinterest.fr,Proxy
+HOST-SUFFIX,pinterest.hu,Proxy
+HOST-SUFFIX,pinterest.id,Proxy
+HOST-SUFFIX,pinterest.ie,Proxy
+HOST-SUFFIX,pinterest.in,Proxy
+HOST-SUFFIX,pinterest.info,Proxy
+HOST-SUFFIX,pinterest.it,Proxy
+HOST-SUFFIX,pinterest.jp,Proxy
+HOST-SUFFIX,pinterest.kr,Proxy
+HOST-SUFFIX,pinterest.map.fastly.net,Proxy
+HOST-SUFFIX,pinterest.mx,Proxy
+HOST-SUFFIX,pinterest.net,Proxy
+HOST-SUFFIX,pinterest.nl,Proxy
+HOST-SUFFIX,pinterest.nz,Proxy
+HOST-SUFFIX,pinterest.pe,Proxy
+HOST-SUFFIX,pinterest.ph,Proxy
+HOST-SUFFIX,pinterest.pt,Proxy
+HOST-SUFFIX,pinterest.ru,Proxy
+HOST-SUFFIX,pinterest.se,Proxy
+HOST-SUFFIX,pinterest.th,Proxy
+HOST-SUFFIX,pinterest.tw,Proxy
+HOST-SUFFIX,pinterest.uk,Proxy
+HOST-SUFFIX,pinterest.vn,Proxy
+HOST-SUFFIX,pinterestmail.com,Proxy

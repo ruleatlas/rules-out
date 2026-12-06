@@ -1,0 +1,32 @@
+# NAME: Dropbox
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:13
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 23
+# TOTAL: 25
+HOST,dropbox.zendesk.com,Proxy
+HOST,paper-attachments.s3.amazonaws.com,Proxy
+HOST-SUFFIX,addtodropbox.com,Proxy
+HOST-SUFFIX,dash.ai,Proxy
+HOST-SUFFIX,db.tt,Proxy
+HOST-SUFFIX,docsend.com,Proxy
+HOST-SUFFIX,dropbox-dns.com,Proxy
+HOST-SUFFIX,dropbox.com,Proxy
+HOST-SUFFIX,dropbox.tech,Proxy
+HOST-SUFFIX,dropboxapi.com,Proxy
+HOST-SUFFIX,dropboxbusiness.com,Proxy
+HOST-SUFFIX,dropboxcaptcha.com,Proxy
+HOST-SUFFIX,dropboxexperiment.com,Proxy
+HOST-SUFFIX,dropboxforum.com,Proxy
+HOST-SUFFIX,dropboxforums.com,Proxy
+HOST-SUFFIX,dropboxinsiders.com,Proxy
+HOST-SUFFIX,dropboxlegal.com,Proxy
+HOST-SUFFIX,dropboxmail.com,Proxy
+HOST-SUFFIX,dropboxpartners.com,Proxy
+HOST-SUFFIX,dropboxstatic.com,Proxy
+HOST-SUFFIX,dropboxteam.com,Proxy
+HOST-SUFFIX,dropboxusercontent.com,Proxy
+HOST-SUFFIX,getdropbox.com,Proxy
+HOST-SUFFIX,hellofax.com,Proxy
+HOST-SUFFIX,hellosign.com,Proxy

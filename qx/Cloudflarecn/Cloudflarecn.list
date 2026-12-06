@@ -1,0 +1,25 @@
+# NAME: Cloudflarecn
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:13
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+HOST-SUFFIX,cf-china.info,Proxy
+HOST-SUFFIX,cf-ns.com,Proxy
+HOST-SUFFIX,cf-ns.net,Proxy
+HOST-SUFFIX,cf-ns.site,Proxy
+HOST-SUFFIX,cf-ns.tech,Proxy
+HOST-SUFFIX,cftest5.cn,Proxy
+HOST-SUFFIX,cftest6.cn,Proxy
+HOST-SUFFIX,cftest7.com,Proxy
+HOST-SUFFIX,cftest8.com,Proxy
+HOST-SUFFIX,cloudflare-cn.com,Proxy
+HOST-SUFFIX,cloudflareanycast.net,Proxy
+HOST-SUFFIX,cloudflarechina.cn,Proxy
+HOST-SUFFIX,cloudflarecn.net,Proxy
+HOST-SUFFIX,cloudflareglobal.net,Proxy
+HOST-SUFFIX,cloudflareinsights-cn.com,Proxy
+HOST-SUFFIX,cloudflareperf.com,Proxy
+HOST-SUFFIX,cloudflareprod.com,Proxy
+HOST-SUFFIX,cloudflarestaging.com,Proxy
+HOST-SUFFIX,cloudflarestoragegw.com,Proxy

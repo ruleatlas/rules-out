@@ -1,0 +1,32 @@
+# NAME: Spotify
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:22
+# DOMAIN: 7
+# DOMAIN-SUFFIX: 18
+# TOTAL: 25
+HOST,audio-ak-spotify-com.akamaized.net,Proxy
+HOST,audio4-ak-spotify-com.akamaized.net,Proxy
+HOST,cdn-spotify-experiments.conductrics.com,Proxy
+HOST,heads-ak-spotify-com.akamaized.net,Proxy
+HOST,heads4-ak-spotify-com.akamaized.net,Proxy
+HOST,spotify.map.fastly.net,Proxy
+HOST,spotify.map.fastlylb.net,Proxy
+HOST-SUFFIX,byspotify.com,Proxy
+HOST-SUFFIX,lifeatspotify.com,Proxy
+HOST-SUFFIX,pscdn.co,Proxy
+HOST-SUFFIX,scdn.co,Proxy
+HOST-SUFFIX,spoti.fi,Proxy
+HOST-SUFFIX,spotify-everywhere.com,Proxy
+HOST-SUFFIX,spotify.com,Proxy
+HOST-SUFFIX,spotify.com.edgesuite.net,Proxy
+HOST-SUFFIX,spotify.design,Proxy
+HOST-SUFFIX,spotify.link,Proxy
+HOST-SUFFIX,spotifycdn.com,Proxy
+HOST-SUFFIX,spotifycdn.net,Proxy
+HOST-SUFFIX,spotifycharts.com,Proxy
+HOST-SUFFIX,spotifycodes.com,Proxy
+HOST-SUFFIX,spotifyforbrands.com,Proxy
+HOST-SUFFIX,spotifyforvendors.com,Proxy
+HOST-SUFFIX,spotifyjobs.com,Proxy
+HOST-SUFFIX,tospotify.com,Proxy

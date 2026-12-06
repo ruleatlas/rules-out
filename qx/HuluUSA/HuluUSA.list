@@ -1,0 +1,55 @@
+# NAME: HuluUSA
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:18
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 47
+# TOTAL: 48
+HOST,hulu.playback.edge.bamgrid.com,Proxy
+HOST-SUFFIX,112263.com,Proxy
+HOST-SUFFIX,callhulu.com,Proxy
+HOST-SUFFIX,findyourlimits.com,Proxy
+HOST-SUFFIX,freehulu.com,Proxy
+HOST-SUFFIX,hooloo.tv,Proxy
+HOST-SUFFIX,hoolu.com,Proxy
+HOST-SUFFIX,hoolu.tv,Proxy
+HOST-SUFFIX,hu1u.com,Proxy
+HOST-SUFFIX,huloo.cc,Proxy
+HOST-SUFFIX,huloo.tv,Proxy
+HOST-SUFFIX,hulu.com,Proxy
+HOST-SUFFIX,hulu.jp,Proxy
+HOST-SUFFIX,hulu.tv,Proxy
+HOST-SUFFIX,hulu.us,Proxy
+HOST-SUFFIX,huluaction.com,Proxy
+HOST-SUFFIX,huluad.com,Proxy
+HOST-SUFFIX,huluapp.com,Proxy
+HOST-SUFFIX,huluasks.com,Proxy
+HOST-SUFFIX,hulucall.com,Proxy
+HOST-SUFFIX,hulufree.com,Proxy
+HOST-SUFFIX,hulugans.com,Proxy
+HOST-SUFFIX,hulugermany.com,Proxy
+HOST-SUFFIX,hulugo.com,Proxy
+HOST-SUFFIX,huluim.com,Proxy
+HOST-SUFFIX,huluinstantmessenger.com,Proxy
+HOST-SUFFIX,huluitaly.com,Proxy
+HOST-SUFFIX,hulunet.com,Proxy
+HOST-SUFFIX,hulunetwork.com,Proxy
+HOST-SUFFIX,huluplus.com,Proxy
+HOST-SUFFIX,hulupremium.com,Proxy
+HOST-SUFFIX,hulupurchase.com,Proxy
+HOST-SUFFIX,huluqa.com,Proxy
+HOST-SUFFIX,hulurussia.com,Proxy
+HOST-SUFFIX,huluspain.com,Proxy
+HOST-SUFFIX,hulusports.com,Proxy
+HOST-SUFFIX,hulustream.com,Proxy
+HOST-SUFFIX,huluteam.com,Proxy
+HOST-SUFFIX,hulutv.com,Proxy
+HOST-SUFFIX,huluusa.com,Proxy
+HOST-SUFFIX,joinmaidez.com,Proxy
+HOST-SUFFIX,mushymush.tv,Proxy
+HOST-SUFFIX,myhulu.com,Proxy
+HOST-SUFFIX,originalhulu.com,Proxy
+HOST-SUFFIX,payhulu.com,Proxy
+HOST-SUFFIX,registerhulu.com,Proxy
+HOST-SUFFIX,thehulubraintrust.com,Proxy
+HOST-SUFFIX,wwwhuluplus.com,Proxy

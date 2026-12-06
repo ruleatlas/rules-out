@@ -1,0 +1,10 @@
+# NAME: Collabora
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:13
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+HOST-SUFFIX,collabora.co.uk,Proxy
+HOST-SUFFIX,collabora.com,Proxy
+HOST-SUFFIX,collabora.org,Proxy
+HOST-SUFFIX,collaboraoffice.com,Proxy

@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "appldnld.apple.com",
+        "configuration.apple.com",
+        "gdmf.apple.com",
+        "mesu.apple.com",
+        "occ-cdn.apple.com",
+        "swcdn.apple.com",
+        "swscan.apple.com",
+        "updates.cdn-apple.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# NAME: SteamCN
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:22
+# DOMAIN: 13
+# DOMAIN-SUFFIX: 4
+# TOTAL: 17
+HOST,csgo.wmsj.cn,Proxy
+HOST,dl.steam.clngaa.com,Proxy
+HOST,dl.steam.ksyna.com,Proxy
+HOST,dota2.wmsj.cn,Proxy
+HOST,gstore.val.manlaxy.com,Proxy
+HOST,st.dl.bscstorage.net,Proxy
+HOST,st.dl.eccdnx.com,Proxy
+HOST,st.dl.pinyuncloud.com,Proxy
+HOST,steampipe.steamcontent.tnkjmec.com,Proxy
+HOST,steampowered.com.8686c.com,Proxy
+HOST,steamstatic.com.8686c.com,Proxy
+HOST,wmsjsteam.com,Proxy
+HOST,xz.pphimalayanrt.com,Proxy
+HOST-SUFFIX,cm.steampowered.com,Proxy
+HOST-SUFFIX,steamchina.com,Proxy
+HOST-SUFFIX,steamcontent.com,Proxy
+HOST-SUFFIX,steamusercontent.com,Proxy

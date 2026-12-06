@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "apple.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "bag.itunes.apple.com",
+        "gs-loc.apple.com",
+        "ocsp.apple.com"
+      ]
+    },
+    {
+      "process_name": [
+        "com.apple.Maps",
+        "com.apple.news"
+      ]
+    }
+  ]
+}

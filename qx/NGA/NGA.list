@@ -1,0 +1,10 @@
+# NAME: NGA
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:18
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+HOST-SUFFIX,178.com,Proxy
+HOST-SUFFIX,nga.cn,Proxy
+HOST-SUFFIX,ngabbs.com,Proxy
+HOST-SUFFIX,ngacn.cc,Proxy

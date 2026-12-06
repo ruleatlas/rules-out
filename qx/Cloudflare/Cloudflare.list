@@ -1,0 +1,61 @@
+# NAME: Cloudflare
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:13
+# DOMAIN-SUFFIX: 55
+# TOTAL: 55
+HOST-SUFFIX,argotunnel.com,Proxy
+HOST-SUFFIX,browser.run,Proxy
+HOST-SUFFIX,cfargotunnel.com,Proxy
+HOST-SUFFIX,cfdata.org,Proxy
+HOST-SUFFIX,cfl.re,Proxy
+HOST-SUFFIX,cloudflare-dns.com,Proxy
+HOST-SUFFIX,cloudflare-ech.com,Proxy
+HOST-SUFFIX,cloudflare-esni.com,Proxy
+HOST-SUFFIX,cloudflare-gateway.com,Proxy
+HOST-SUFFIX,cloudflare-quic.com,Proxy
+HOST-SUFFIX,cloudflare-terms-of-service-abuse.com,Proxy
+HOST-SUFFIX,cloudflare.app,Proxy
+HOST-SUFFIX,cloudflare.com,Proxy
+HOST-SUFFIX,cloudflare.dev,Proxy
+HOST-SUFFIX,cloudflare.net,Proxy
+HOST-SUFFIX,cloudflare.pay,Proxy
+HOST-SUFFIX,cloudflare.tv,Proxy
+HOST-SUFFIX,cloudflareaccess.com,Proxy
+HOST-SUFFIX,cloudflareapps.com,Proxy
+HOST-SUFFIX,cloudflarebolt.com,Proxy
+HOST-SUFFIX,cloudflarebrowser.com,Proxy
+HOST-SUFFIX,cloudflarechallenge.com,Proxy
+HOST-SUFFIX,cloudflareclient.com,Proxy
+HOST-SUFFIX,cloudflarecp.com,Proxy
+HOST-SUFFIX,cloudflareinsights.com,Proxy
+HOST-SUFFIX,cloudflareok.com,Proxy
+HOST-SUFFIX,cloudflarepartners.com,Proxy
+HOST-SUFFIX,cloudflareportal.com,Proxy
+HOST-SUFFIX,cloudflarepreview.com,Proxy
+HOST-SUFFIX,cloudflareregistrar.com,Proxy
+HOST-SUFFIX,cloudflareresearch.com,Proxy
+HOST-SUFFIX,cloudflareresolve.com,Proxy
+HOST-SUFFIX,cloudflaressl.com,Proxy
+HOST-SUFFIX,cloudflarestatus.com,Proxy
+HOST-SUFFIX,cloudflarestorage.com,Proxy
+HOST-SUFFIX,cloudflarestream.com,Proxy
+HOST-SUFFIX,cloudflaresupport.com,Proxy
+HOST-SUFFIX,cloudflaretest.com,Proxy
+HOST-SUFFIX,cloudflarewarp.com,Proxy
+HOST-SUFFIX,cloudflareworkers.com,Proxy
+HOST-SUFFIX,encryptedsni.com,Proxy
+HOST-SUFFIX,every1dns.net,Proxy
+HOST-SUFFIX,foundationdns.com,Proxy
+HOST-SUFFIX,foundationdns.net,Proxy
+HOST-SUFFIX,foundationdns.org,Proxy
+HOST-SUFFIX,imagedelivery.net,Proxy
+HOST-SUFFIX,isbgpsafeyet.com,Proxy
+HOST-SUFFIX,one.one.one,Proxy
+HOST-SUFFIX,pacloudflare.com,Proxy
+HOST-SUFFIX,pages.dev,Proxy
+HOST-SUFFIX,r2.dev,Proxy
+HOST-SUFFIX,trycloudflare.com,Proxy
+HOST-SUFFIX,videodelivery.net,Proxy
+HOST-SUFFIX,warp.plus,Proxy
+HOST-SUFFIX,workers.dev,Proxy

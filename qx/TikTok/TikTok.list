@@ -1,0 +1,46 @@
+# NAME: TikTok
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:22
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 33
+# TOTAL: 39
+HOST,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com,Proxy
+HOST,p16-tiktokcdn-com.akamaized.net,Proxy
+HOST,roovza-launches.appsflyersdk.com,Proxy
+HOST,roovza.inapps.appsflyersdk.com,Proxy
+HOST,roovza.launches.appsflyersdk.com,Proxy
+HOST,roovza.skadsdk.appsflyersdk.com,Proxy
+HOST-SUFFIX,bytedapm.com,Proxy
+HOST-SUFFIX,muscdn.com,Proxy
+HOST-SUFFIX,musical.ly,Proxy
+HOST-SUFFIX,tik-tokapi.com,Proxy
+HOST-SUFFIX,tiktok-minis.com,Proxy
+HOST-SUFFIX,tiktok-row.net,Proxy
+HOST-SUFFIX,tiktok.com,Proxy
+HOST-SUFFIX,tiktokcdn-eu.com,Proxy
+HOST-SUFFIX,tiktokcdn-us.com,Proxy
+HOST-SUFFIX,tiktokcdn-us.com.edgesuite.net,Proxy
+HOST-SUFFIX,tiktokcdn.com,Proxy
+HOST-SUFFIX,tiktokcdn.com.akamaized.net,Proxy
+HOST-SUFFIX,tiktokcdn.com.edgesuite.net,Proxy
+HOST-SUFFIX,tiktokd.net,Proxy
+HOST-SUFFIX,tiktokd.org,Proxy
+HOST-SUFFIX,tiktokeu-cdn.com,Proxy
+HOST-SUFFIX,tiktokglobalshopv.com,Proxy
+HOST-SUFFIX,tiktokminis.us,Proxy
+HOST-SUFFIX,tiktokrow-cdn.com,Proxy
+HOST-SUFFIX,tiktokshop.com,Proxy
+HOST-SUFFIX,tiktokstaticb.com,Proxy
+HOST-SUFFIX,tiktokv.com,Proxy
+HOST-SUFFIX,tiktokv.com.edgekey.net,Proxy
+HOST-SUFFIX,tiktokv.com.edgesuite.net,Proxy
+HOST-SUFFIX,tiktokv.eu,Proxy
+HOST-SUFFIX,tiktokv.us,Proxy
+HOST-SUFFIX,tiktokvapp.com,Proxy
+HOST-SUFFIX,tiktokw.eu,Proxy
+HOST-SUFFIX,tiktokw.us,Proxy
+HOST-SUFFIX,ttcdn-us.com,Proxy
+HOST-SUFFIX,ttlivecdn.com,Proxy
+HOST-SUFFIX,ttoverseaus.net,Proxy
+HOST-SUFFIX,ttwstatic.com,Proxy

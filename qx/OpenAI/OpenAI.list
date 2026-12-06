@@ -1,0 +1,35 @@
+# NAME: OpenAI
+# AUTHOR: ruleatlas
+# REPO: https://github.com/ruleatlas/rules
+# UPDATED: 2026-12-06 23:54:18
+# DOMAIN: 12
+# DOMAIN-SUFFIX: 16
+# TOTAL: 28
+HOST,browser-intake-datadoghq.com,Proxy
+HOST,o207216.ingest.sentry.io,Proxy
+HOST,o207216.ingest.us.sentry.io,Proxy
+HOST,o33249.ingest.sentry.io,Proxy
+HOST,o33249.ingest.us.sentry.io,Proxy
+HOST,openai.qualtrics.com,Proxy
+HOST,openaiapi-site.azureedge.net,Proxy
+HOST,openaiassets.blob.core.windows.net,Proxy
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,Proxy
+HOST,openaicom.imgix.net,Proxy
+HOST,openaicomproductionae4b.blob.core.windows.net,Proxy
+HOST,production-openaicom-storage.azureedge.net,Proxy
+HOST-SUFFIX,chat.com,Proxy
+HOST-SUFFIX,chatgpt.com,Proxy
+HOST-SUFFIX,chatgpt.livekit.cloud,Proxy
+HOST-SUFFIX,chatgpt.site,Proxy
+HOST-SUFFIX,crixet.com,Proxy
+HOST-SUFFIX,host.livekit.cloud,Proxy
+HOST-SUFFIX,oaistatic.com,Proxy
+HOST-SUFFIX,oaistatsig.com,Proxy
+HOST-SUFFIX,oaiusercontent.com,Proxy
+HOST-SUFFIX,openai.com,Proxy
+HOST-SUFFIX,openai.com.cdn.cloudflare.net,Proxy
+HOST-SUFFIX,openai.org,Proxy
+HOST-SUFFIX,openaimerge.com,Proxy
+HOST-SUFFIX,searchgpt.com,Proxy
+HOST-SUFFIX,sora.com,Proxy
+HOST-SUFFIX,turn.livekit.cloud,Proxy
