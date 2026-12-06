@@ -1,7 +1,7 @@
 # NAME: STUN
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:12:14
+# UPDATED: 2026-12-07 00:36:02
 # IP-CIDR6: 16
 # TOTAL: 16
 IP-CIDR6,2001:4060:1:1005::10:32/128,no-resolve
