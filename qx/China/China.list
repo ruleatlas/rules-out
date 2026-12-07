@@ -1,15 +1,15 @@
 # NAME: China
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 19:43:24
+# UPDATED: 2026-12-08 00:34:32
 # DOMAIN: 14
 # DOMAIN-KEYWORD: 24
 # DOMAIN-SUFFIX: 109568
-# IP-CIDR: 12992
-# IP-CIDR6: 5798
+# IP-CIDR: 12996
+# IP-CIDR6: 5799
 # URL-REGEX: 1
 # USER-AGENT: 62
-# TOTAL: 128459
+# TOTAL: 128464
 HOST,analytics.strava.com,Proxy
 HOST,blzddist1-a.akamaihd.net,Proxy
 HOST,cdn.angruo.com,Proxy
@@ -113376,6 +113376,7 @@ IP-CIDR,110.41.96.0/19,Proxy,no-resolve
 IP-CIDR,110.42.0.0/15,Proxy,no-resolve
 IP-CIDR,110.42.0.0/20,Proxy,no-resolve
 IP-CIDR,110.42.128.0/17,Proxy,no-resolve
+IP-CIDR,110.42.16.0/24,Proxy,no-resolve
 IP-CIDR,110.42.18.0/23,Proxy,no-resolve
 IP-CIDR,110.42.20.0/22,Proxy,no-resolve
 IP-CIDR,110.42.24.0/21,Proxy,no-resolve
@@ -120536,6 +120537,9 @@ IP-CIDR,223.122.5.0/24,Proxy,no-resolve
 IP-CIDR,223.122.6.0/23,Proxy,no-resolve
 IP-CIDR,223.123.128.0/17,Proxy,no-resolve
 IP-CIDR,223.123.176.0/21,Proxy,no-resolve
+IP-CIDR,223.123.176.0/22,Proxy,no-resolve
+IP-CIDR,223.123.180.0/23,Proxy,no-resolve
+IP-CIDR,223.123.182.0/24,Proxy,no-resolve
 IP-CIDR,223.123.198.0/23,Proxy,no-resolve
 IP-CIDR,223.123.206.0/23,Proxy,no-resolve
 IP-CIDR,223.123.208.0/20,Proxy,no-resolve
@@ -124290,6 +124294,7 @@ IP6-CIDR,2404:4080::/32,Proxy,no-resolve
 IP6-CIDR,2404:41c0::/32,Proxy,no-resolve
 IP6-CIDR,2404:440::/32,Proxy,no-resolve
 IP6-CIDR,2404:4540::/32,Proxy,no-resolve
+IP6-CIDR,2404:4540::/48,Proxy,no-resolve
 IP6-CIDR,2404:4740::/32,Proxy,no-resolve
 IP6-CIDR,2404:480::/32,Proxy,no-resolve
 IP6-CIDR,2404:4bc0::/32,Proxy,no-resolve
