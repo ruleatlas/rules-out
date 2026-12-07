@@ -1,11 +1,11 @@
 # NAME: PrivateTracker
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:36:01
-# DOMAIN: 75
+# UPDATED: 2026-12-07 19:44:36
+# DOMAIN: 77
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 119
-# TOTAL: 197
+# TOTAL: 199
 HOST,004430.xyz,Proxy
 HOST,1337.abcvg.info,Proxy
 HOST,admin.52ywp.com,Proxy
@@ -32,8 +32,10 @@ HOST,t.overflow.biz,Proxy
 HOST,t1.hloli.org,Proxy
 HOST,t1.itrus.su,Proxy
 HOST,t2.itrus.su,Proxy
+HOST,tr.btube3.com,Proxy
 HOST,tr.highstar.shop,Proxy
 HOST,tr.nyacat.pw,Proxy
+HOST,tr3.ysagin.top,Proxy
 HOST,tr4ck3r.duckdns.org,Proxy
 HOST,track3r.site,Proxy
 HOST,tracker-udp.gbitt.info,Proxy
@@ -52,6 +54,7 @@ HOST,tracker.edkj.club,Proxy
 HOST,tracker.evergarden.uk,Proxy
 HOST,tracker.farted.net,Proxy
 HOST,tracker.filemail.com,Proxy
+HOST,tracker.fnix.net,Proxy
 HOST,tracker.foreverpirates.co,Proxy
 HOST,tracker.gcrenwp.top,Proxy
 HOST,tracker.gmi.gd,Proxy
@@ -75,7 +78,6 @@ HOST,tracker.startwork.cv,Proxy
 HOST,tracker.t-rb.org,Proxy
 HOST,tracker.torrent.eu.org,Proxy
 HOST,tracker.torrents.observer,Proxy
-HOST,tracker.tryhackx.org,Proxy
 HOST,tracker.wildkat.net,Proxy
 HOST,tracker.zhuqiy.com,Proxy
 HOST,tracker.zhuqiy.dgj055.icu,Proxy

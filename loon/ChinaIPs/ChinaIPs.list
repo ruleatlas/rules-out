@@ -1,10 +1,10 @@
 # NAME: ChinaIPs
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:35:13
-# IP-CIDR: 13240
+# UPDATED: 2026-12-07 19:43:34
+# IP-CIDR: 13239
 # IP-CIDR6: 5765
-# TOTAL: 19005
+# TOTAL: 19004
 IP-CIDR,1.0.1.0/24,no-resolve
 IP-CIDR,1.0.2.0/23,no-resolve
 IP-CIDR,1.0.32.0/19,no-resolve
@@ -4203,6 +4203,7 @@ IP-CIDR,113.31.136.0/21,no-resolve
 IP-CIDR,113.31.144.0/20,no-resolve
 IP-CIDR,113.31.160.0/19,no-resolve
 IP-CIDR,113.31.192.0/18,no-resolve
+IP-CIDR,113.31.192.0/20,no-resolve
 IP-CIDR,113.31.88.0/23,no-resolve
 IP-CIDR,113.31.96.0/19,no-resolve
 IP-CIDR,113.44.0.0/14,no-resolve
@@ -10039,10 +10040,6 @@ IP-CIDR,205.252.239.0/24,no-resolve
 IP-CIDR,206.109.70.0/23,no-resolve
 IP-CIDR,206.232.68.0/22,no-resolve
 IP-CIDR,206.232.72.0/22,no-resolve
-IP-CIDR,207.57.167.0/24,no-resolve
-IP-CIDR,207.57.168.0/24,no-resolve
-IP-CIDR,207.57.174.0/24,no-resolve
-IP-CIDR,207.57.182.0/24,no-resolve
 IP-CIDR,207.68.174.8/29,no-resolve
 IP-CIDR,207.89.21.0/24,no-resolve
 IP-CIDR,208.56.30.0/27,no-resolve
@@ -11851,6 +11848,8 @@ IP-CIDR,43.231.46.0/23,no-resolve
 IP-CIDR,43.231.80.0/20,no-resolve
 IP-CIDR,43.231.96.0/20,no-resolve
 IP-CIDR,43.231.96.0/22,no-resolve
+IP-CIDR,43.231.96.0/24,no-resolve
+IP-CIDR,43.231.99.0/24,no-resolve
 IP-CIDR,43.236.0.0/15,no-resolve
 IP-CIDR,43.236.0.0/16,no-resolve
 IP-CIDR,43.236.0.0/17,no-resolve
