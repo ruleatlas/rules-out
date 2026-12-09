@@ -1,7 +1,7 @@
 # NAME: ChinaIPs
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-09 00:35:45
+# UPDATED: 2026-12-10 00:37:07
 # IP-CIDR: 13241
 # IP-CIDR6: 5766
 # TOTAL: 19007
@@ -2963,6 +2963,7 @@ payload:
   - IP-CIDR,103.79.200.0/22,no-resolve
   - IP-CIDR,103.79.208.0/21,no-resolve
   - IP-CIDR,103.79.228.0/23,no-resolve
+  - IP-CIDR,103.79.229.0/24,no-resolve
   - IP-CIDR,103.79.24.0/21,no-resolve
   - IP-CIDR,103.79.24.0/22,no-resolve
   - IP-CIDR,103.79.240.0/22,no-resolve
@@ -6504,6 +6505,7 @@ payload:
   - IP-CIDR,124.14.224.0/19,no-resolve
   - IP-CIDR,124.14.5.0/24,no-resolve
   - IP-CIDR,124.14.52.0/22,no-resolve
+  - IP-CIDR,124.14.56.0/24,no-resolve
   - IP-CIDR,124.14.6.0/24,no-resolve
   - IP-CIDR,124.14.64.0/18,no-resolve
   - IP-CIDR,124.14.8.0/23,no-resolve
@@ -6616,6 +6618,7 @@ payload:
   - IP-CIDR,125.208.42.0/24,no-resolve
   - IP-CIDR,125.208.45.0/24,no-resolve
   - IP-CIDR,125.208.46.0/23,no-resolve
+  - IP-CIDR,125.208.46.0/24,no-resolve
   - IP-CIDR,125.208.48.0/20,no-resolve
   - IP-CIDR,125.208.48.0/24,no-resolve
   - IP-CIDR,125.208.49.0/24,no-resolve
@@ -6857,10 +6860,6 @@ payload:
   - IP-CIDR,14.196.0.0/15,no-resolve
   - IP-CIDR,14.204.0.0/15,no-resolve
   - IP-CIDR,14.208.0.0/12,no-resolve
-  - IP-CIDR,14.226.104.0/21,no-resolve
-  - IP-CIDR,14.226.168.0/21,no-resolve
-  - IP-CIDR,14.227.192.0/20,no-resolve
-  - IP-CIDR,14.227.96.0/20,no-resolve
   - IP-CIDR,14.255.16.0/24,no-resolve
   - IP-CIDR,14.255.238.0/24,no-resolve
   - IP-CIDR,14.255.254.0/24,no-resolve
@@ -10751,6 +10750,7 @@ payload:
   - IP-CIDR,220.154.16.0/22,no-resolve
   - IP-CIDR,220.154.64.0/20,no-resolve
   - IP-CIDR,220.154.80.0/22,no-resolve
+  - IP-CIDR,220.154.84.0/23,no-resolve
   - IP-CIDR,220.155.0.0/21,no-resolve
   - IP-CIDR,220.155.10.0/23,no-resolve
   - IP-CIDR,220.155.12.0/22,no-resolve
