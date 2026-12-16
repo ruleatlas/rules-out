@@ -1,10 +1,10 @@
 # NAME: YouTube
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:36:02
+# UPDATED: 2026-12-17 00:39:22
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 176
-# TOTAL: 177
+# DOMAIN-SUFFIX: 177
+# TOTAL: 178
 HOST,yt3.googleusercontent.com,Proxy
 HOST-SUFFIX,ggpht.cn,Proxy
 HOST-SUFFIX,ggpht.com,Proxy
@@ -13,6 +13,7 @@ HOST-SUFFIX,wide-youtube.l.google.com,Proxy
 HOST-SUFFIX,withyoutube.com,Proxy
 HOST-SUFFIX,youtu.be,Proxy
 HOST-SUFFIX,youtube,Proxy
+HOST-SUFFIX,youtube-3rd-party.com,Proxy
 HOST-SUFFIX,youtube-nocookie.com,Proxy
 HOST-SUFFIX,youtube-ui.l.google.com,Proxy
 HOST-SUFFIX,youtube.ae,Proxy

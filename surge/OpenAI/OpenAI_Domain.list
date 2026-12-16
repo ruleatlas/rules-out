@@ -1,10 +1,10 @@
 # NAME: OpenAI
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:35:59
+# UPDATED: 2026-12-17 00:39:17
 # DOMAIN: 12
-# DOMAIN-SUFFIX: 16
-# TOTAL: 28
+# DOMAIN-SUFFIX: 17
+# TOTAL: 29
 browser-intake-datadoghq.com
 o207216.ingest.sentry.io
 o207216.ingest.us.sentry.io
@@ -29,6 +29,7 @@ production-openaicom-storage.azureedge.net
 .openai.com
 .openai.com.cdn.cloudflare.net
 .openai.org
+.openaifoundation.org
 .openaimerge.com
 .searchgpt.com
 .sora.com

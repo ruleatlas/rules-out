@@ -1,19 +1,17 @@
 ! NAME: PrivateTracker
 ! AUTHOR: ruleatlas
 ! REPO: https://github.com/ruleatlas/rules
-! UPDATED: 2026-12-10 00:38:09
-! DOMAIN: 79
+! UPDATED: 2026-12-17 00:39:20
+! DOMAIN: 80
 ! DOMAIN-SUFFIX: 119
-! TOTAL: 198
+! TOTAL: 199
 ||004430.xyz^
 ||1337.abcvg.info^
 ||admin.52ywp.com^
 ||anime-tracker.aruku.kro.kr^
-||archive.torrentonline.cc^
 ||bittorrent-tracker.e-n-c-r-y-p-t.net^
 ||edgev.duckdns.org^
 ||evan.im^
-||exodus.desync.com^
 ||explodie.org^
 ||ht.therarbg.to^
 ||ipv4announce.sktorrent.eu^
@@ -26,6 +24,7 @@
 ||open.stealth.si^
 ||open.tracker.cl^
 ||opentracker.lain.moscow^
+||retracker01-msk-virt.corbina.net^
 ||seedpeer.net^
 ||t.213891.xyz^
 ||t.overflow.biz^
@@ -44,6 +43,7 @@
 ||tracker.7471.top^
 ||tracker.aburaya.live^
 ||tracker.bittor.pw^
+||tracker.bunk.im^
 ||tracker.cn.nyaa.net^
 ||tracker.corpscorp.online^
 ||tracker.dhitechnical.com^
@@ -52,16 +52,14 @@
 ||tracker.ducks.party^
 ||tracker.edkj.club^
 ||tracker.evergarden.uk^
-||tracker.farted.net^
 ||tracker.filemail.com^
-||tracker.flatuslifir.is^
 ||tracker.fnix.net^
 ||tracker.foreverpirates.co^
 ||tracker.gcrenwp.top^
 ||tracker.gmi.gd^
 ||tracker.ilibr.org^
 ||tracker.ixuexi.click^
-||tracker.k.vu^
+||tracker.linvk.com^
 ||tracker.mywaifu.best^
 ||tracker.nekomi.cn^
 ||tracker.nyaa.net^
@@ -81,8 +79,11 @@
 ||tracker.torrents.observer^
 ||tracker.tryhackx.org^
 ||tracker.wildkat.net^
+||tracker.zhuqiy.com^
 ||tracker.zhuqiy.dgj055.icu^
 ||tracker2.dler.org^
+||tycho.sytes.net^
+||udp.tracker.linvk.com^
 ||whybother.torrentonline.cc^
 ||1ptba.com^
 ||52pt.site^

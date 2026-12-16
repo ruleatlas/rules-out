@@ -1,19 +1,20 @@
 # NAME: GlobalMedia
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:35:58
-# DOMAIN: 30
+# UPDATED: 2026-12-17 00:39:17
+# DOMAIN: 32
 # DOMAIN-KEYWORD: 31
-# DOMAIN-SUFFIX: 1360
+# DOMAIN-SUFFIX: 1485
 # IP-CIDR: 1990
 # IP-CIDR6: 201
 # URL-REGEX: 1
 # USER-AGENT: 69
-# TOTAL: 3682
+# TOTAL: 3809
 HOST,akmcdnoversea-tw.inter.ptqy.gitv.tv,Proxy
 HOST,api.okzy.tv,Proxy
 HOST,apm-misaka.biliapi.net,Proxy
 HOST,bcbolt446c5271-a.akamaihd.net,Proxy
+HOST,cdn-spotify-experiments.conductrics.com,Proxy
 HOST,chuangcachecdnoversea-tw.inter.ptqy.gitv.tv,Proxy
 HOST,clientstream.launchdarkly.com,Proxy
 HOST,cs428.wpc.edgecastcdn.net,Proxy
@@ -38,9 +39,11 @@ HOST,ocvideo.apple.com,Proxy
 HOST,rpg.pic-imges.com,Proxy
 HOST,rthklive2-lh.akamaihd.net,Proxy
 HOST,sky.com.ssl.d1.sc.omtrdc.net,Proxy
+HOST,spotify.map.fastlylb.net,Proxy
 HOST,trae-api-sg.mchost.guru,Proxy
 HOST,uts-api.itunes.apple.com,Proxy
 HOST-SUFFIX,112263.com,Proxy
+HOST-SUFFIX,20thcenturystudios.com,Proxy
 HOST-SUFFIX,20thcenturystudios.com.au,Proxy
 HOST-SUFFIX,20thcenturystudios.com.br,Proxy
 HOST-SUFFIX,20thcenturystudios.jp,Proxy
@@ -54,6 +57,7 @@ HOST-SUFFIX,abcnews.edgesuite.net,Proxy
 HOST-SUFFIX,abema-tv.com,Proxy
 HOST-SUFFIX,abema.io,Proxy
 HOST-SUFFIX,abema.tv,Proxy
+HOST-SUFFIX,abematv.co.jp,Proxy
 HOST-SUFFIX,aboutamazon.com,Proxy
 HOST-SUFFIX,acgvideo.com,Proxy
 HOST-SUFFIX,adobedtm.com,Proxy
@@ -134,11 +138,14 @@ HOST-SUFFIX,bahamut.com.tw,Proxy
 HOST-SUFFIX,bam.nr-data.net,Proxy
 HOST-SUFFIX,bam.nr-date.net,Proxy
 HOST-SUFFIX,bamgrid.com,Proxy
+HOST-SUFFIX,bamtech.net,Proxy
 HOST-SUFFIX,bbc,Proxy
+HOST-SUFFIX,bbc-reporting-api.app,Proxy
 HOST-SUFFIX,bbc.co,Proxy
 HOST-SUFFIX,bbc.co.uk,Proxy
 HOST-SUFFIX,bbc.com,Proxy
 HOST-SUFFIX,bbc.in,Proxy
+HOST-SUFFIX,bbc.mp-pxcdn.com,Proxy
 HOST-SUFFIX,bbc.net.uk,Proxy
 HOST-SUFFIX,bbcchinese.com,Proxy
 HOST-SUFFIX,bbcfmt.s.llnwi.net,Proxy
@@ -150,6 +157,7 @@ HOST-SUFFIX,bbcverticals.com,Proxy
 HOST-SUFFIX,bbg.gov,Proxy
 HOST-SUFFIX,bcbolthboa-a.akamaihd.net,Proxy
 HOST-SUFFIX,beautyandthebeastmusical.co.uk,Proxy
+HOST-SUFFIX,beforeigners.com,Proxy
 HOST-SUFFIX,bentobox.tv,Proxy
 HOST-SUFFIX,bidi.net.uk,Proxy
 HOST-SUFFIX,bigbigchannel.com.hk,Proxy
@@ -165,9 +173,11 @@ HOST-SUFFIX,bowenpress.com,Proxy
 HOST-SUFFIX,boxun.com,Proxy
 HOST-SUFFIX,bravotv.com,Proxy
 HOST-SUFFIX,braze.com,Proxy
+HOST-SUFFIX,brightline.tv,Proxy
 HOST-SUFFIX,bstarstatic.com,Proxy
 HOST-SUFFIX,bucketeer.jp,Proxy
 HOST-SUFFIX,byspotify.com,Proxy
+HOST-SUFFIX,bytedapm.com,Proxy
 HOST-SUFFIX,byteintlapi.com,Proxy
 HOST-SUFFIX,byteoversea.com,Proxy
 HOST-SUFFIX,c4assets.com,Proxy
@@ -218,6 +228,9 @@ HOST-SUFFIX,cnn.it,Proxy
 HOST-SUFFIX,cnnarabic.com,Proxy
 HOST-SUFFIX,cnnlabs.com,Proxy
 HOST-SUFFIX,cnnmoney.ch,Proxy
+HOST-SUFFIX,cnnmoney.com,Proxy
+HOST-SUFFIX,cnnmoneystream.com,Proxy
+HOST-SUFFIX,cnnpolitics.com,Proxy
 HOST-SUFFIX,cobeuz.fr,Proxy
 HOST-SUFFIX,cobuz.fr,Proxy
 HOST-SUFFIX,cobuzz.fr,Proxy
@@ -245,6 +258,7 @@ HOST-SUFFIX,dazn.com,Proxy
 HOST-SUFFIX,dazndn.com,Proxy
 HOST-SUFFIX,daznedge.net,Proxy
 HOST-SUFFIX,daznfeeds.com,Proxy
+HOST-SUFFIX,daznplayer.com,Proxy
 HOST-SUFFIX,daznservices.com,Proxy
 HOST-SUFFIX,dc1-lm-live2dazn.secure.footprint.net,Proxy
 HOST-SUFFIX,dc2-vodhls-perform.secure.footprint.net,Proxy
@@ -253,6 +267,7 @@ HOST-SUFFIX,dca-ll-voddazn-dznvodjp.s.llnwi.net,Proxy
 HOST-SUFFIX,deezer.com,Proxy
 HOST-SUFFIX,dengeamerika.com,Proxy
 HOST-SUFFIX,dengiamerika.com,Proxy
+HOST-SUFFIX,detpress.com,Proxy
 HOST-SUFFIX,dilcdn.com,Proxy
 HOST-SUFFIX,directv.com,Proxy
 HOST-SUFFIX,disco-api.com,Proxy
@@ -305,7 +320,9 @@ HOST-SUFFIX,disney.ro,Proxy
 HOST-SUFFIX,disney.ru,Proxy
 HOST-SUFFIX,disney.se,Proxy
 HOST-SUFFIX,disney.sg,Proxy
+HOST-SUFFIX,disneyaccount.com,Proxy
 HOST-SUFFIX,disneyadsales.com,Proxy
+HOST-SUFFIX,disneyanimation.com,Proxy
 HOST-SUFFIX,disneyarena.com,Proxy
 HOST-SUFFIX,disneyaulani.com,Proxy
 HOST-SUFFIX,disneybaby.com,Proxy
@@ -356,7 +373,6 @@ HOST-SUFFIX,disneytvajobs.com,Proxy
 HOST-SUFFIX,disneyworld-go.com,Proxy
 HOST-SUFFIX,dlp-media.com,Proxy
 HOST-SUFFIX,dm-event.net,Proxy
-HOST-SUFFIX,dmc.nico,Proxy
 HOST-SUFFIX,dmcdn.net,Proxy
 HOST-SUFFIX,dmed.technology,Proxy
 HOST-SUFFIX,dmm-extension.com,Proxy
@@ -366,6 +382,7 @@ HOST-SUFFIX,dmxleo.com,Proxy
 HOST-SUFFIX,dnitv.com,Proxy
 HOST-SUFFIX,dogatch.jp,Proxy
 HOST-SUFFIX,dokusho-ojikan.jp,Proxy
+HOST-SUFFIX,dreamworks.com,Proxy
 HOST-SUFFIX,dssedge.com,Proxy
 HOST-SUFFIX,dssott.com,Proxy
 HOST-SUFFIX,dtci.co,Proxy
@@ -378,6 +395,7 @@ HOST-SUFFIX,edge.api.brightcove.com,Proxy
 HOST-SUFFIX,edgedatg.com,Proxy
 HOST-SUFFIX,ehgt.org,Proxy
 HOST-SUFFIX,ehwiki.org,Proxy
+HOST-SUFFIX,elpionero.es,Proxy
 HOST-SUFFIX,eluniverso.com,Proxy
 HOST-SUFFIX,encoretvb.com,Proxy
 HOST-SUFFIX,eonline.com,Proxy
@@ -401,6 +419,7 @@ HOST-SUFFIX,findyourlimits.com,Proxy
 HOST-SUFFIX,firebaseio.com,Proxy
 HOST-SUFFIX,fls-na.amazon.com,Proxy
 HOST-SUFFIX,flxvpn.net,Proxy
+HOST-SUFFIX,focusfeatures.com,Proxy
 HOST-SUFFIX,formula1.com,Proxy
 HOST-SUFFIX,forthethrone.com,Proxy
 HOST-SUFFIX,fox,Proxy
@@ -578,6 +597,7 @@ HOST-SUFFIX,foxtvdvd.com,Proxy
 HOST-SUFFIX,foxuv.com,Proxy
 HOST-SUFFIX,foxweatherwatch.com,Proxy
 HOST-SUFFIX,freedomplatform.tv,Proxy
+HOST-SUFFIX,freeform.com,Proxy
 HOST-SUFFIX,freehulu.com,Proxy
 HOST-SUFFIX,friday.tw,Proxy
 HOST-SUFFIX,fse.tv,Proxy
@@ -604,50 +624,91 @@ HOST-SUFFIX,googlevideo.com,Proxy
 HOST-SUFFIX,gorin.jp,Proxy
 HOST-SUFFIX,gvt1.com,Proxy
 HOST-SUFFIX,gvt2.com,Proxy
+HOST-SUFFIX,h264.io,Proxy
 HOST-SUFFIX,haiwaikan.com,Proxy
 HOST-SUFFIX,happyon.jp,Proxy
 HOST-SUFFIX,hath.network,Proxy
 HOST-SUFFIX,hayabusa.dev,Proxy
 HOST-SUFFIX,hayabusa.io,Proxy
 HOST-SUFFIX,hayabusa.media,Proxy
+HOST-SUFFIX,hayu.com,Proxy
+HOST-SUFFIX,hbo,Proxy
+HOST-SUFFIX,hbo-europe.com,Proxy
+HOST-SUFFIX,hbo.ba,Proxy
+HOST-SUFFIX,hbo.bg,Proxy
 HOST-SUFFIX,hbo.com,Proxy
 HOST-SUFFIX,hbo.com.c.footprint.net,Proxy
 HOST-SUFFIX,hbo.com.edgesuite.net,Proxy
+HOST-SUFFIX,hbo.cz,Proxy
+HOST-SUFFIX,hbo.eu,Proxy
+HOST-SUFFIX,hbo.hr,Proxy
+HOST-SUFFIX,hbo.hu,Proxy
 HOST-SUFFIX,hbo.map.fastly.net,Proxy
+HOST-SUFFIX,hbo.me,Proxy
+HOST-SUFFIX,hbo.mk,Proxy
+HOST-SUFFIX,hbo.pl,Proxy
+HOST-SUFFIX,hbo.ro,Proxy
+HOST-SUFFIX,hbo.rs,Proxy
+HOST-SUFFIX,hbo.sk,Proxy
+HOST-SUFFIX,hboaccess.com,Proxy
+HOST-SUFFIX,hboarchives.com,Proxy
 HOST-SUFFIX,hboasia.com,Proxy
 HOST-SUFFIX,hboasia1-i.akamaihd.net,Proxy
 HOST-SUFFIX,hboasia2-i.akamaihd.net,Proxy
 HOST-SUFFIX,hboasia3-i.akamaihd.net,Proxy
 HOST-SUFFIX,hboasia4-i.akamaihd.net,Proxy
 HOST-SUFFIX,hboasia5-i.akamaihd.net,Proxy
+HOST-SUFFIX,hboenterprises.com,Proxy
+HOST-SUFFIX,hboespana.com,Proxy
 HOST-SUFFIX,hbogeo.cust.footprint.net,Proxy
 HOST-SUFFIX,hbogo.co.th,Proxy
 HOST-SUFFIX,hbogo.com,Proxy
+HOST-SUFFIX,hbogo.cz,Proxy
 HOST-SUFFIX,hbogo.eu,Proxy
+HOST-SUFFIX,hbogo.hu,Proxy
+HOST-SUFFIX,hbogo.sk,Proxy
 HOST-SUFFIX,hbogoasia.com,Proxy
 HOST-SUFFIX,hbogoasia.hk,Proxy
 HOST-SUFFIX,hbogoasia.id,Proxy
 HOST-SUFFIX,hbogoasia.ph,Proxy
 HOST-SUFFIX,hbogoasia.sg,Proxy
 HOST-SUFFIX,hbogoasia.tw,Proxy
+HOST-SUFFIX,hboinflight.com,Proxy
+HOST-SUFFIX,hbolacontent.net,Proxy
+HOST-SUFFIX,hbolaunchpad.com,Proxy
 HOST-SUFFIX,hbolb.onwardsmg.com,Proxy
+HOST-SUFFIX,hbomailman.com,Proxy
 HOST-SUFFIX,hbomax.com,Proxy
+HOST-SUFFIX,hbomax.eu,Proxy
 HOST-SUFFIX,hbomaxcdn.com,Proxy
 HOST-SUFFIX,hbomaxdash.s.llnwi.net,Proxy
+HOST-SUFFIX,hbomediarelations.com,Proxy
+HOST-SUFFIX,hbonordic.com,Proxy
+HOST-SUFFIX,hbonordic.tv,Proxy
 HOST-SUFFIX,hbonow.com,Proxy
+HOST-SUFFIX,hboportugal.com,Proxy
+HOST-SUFFIX,hboprod.com,Proxy
+HOST-SUFFIX,hbospain.com,Proxy
+HOST-SUFFIX,hbotvsales.com,Proxy
 HOST-SUFFIX,hbounify-prod.evergent.com,Proxy
 HOST-SUFFIX,hentaiverse.org,Proxy
 HOST-SUFFIX,himalaya.com,Proxy
 HOST-SUFFIX,hinet.net,Proxy
 HOST-SUFFIX,hjholdings.jp,Proxy
+HOST-SUFFIX,hkopentv.com,Proxy
 HOST-SUFFIX,hls-amt.itunes.apple.com,Proxy
 HOST-SUFFIX,hls.itunes.apple.com,Proxy
+HOST-SUFFIX,homebox.com,Proxy
+HOST-SUFFIX,homeboxoffice.com,Proxy
+HOST-SUFFIX,hongkongdisneyland.com,Proxy
 HOST-SUFFIX,hooloo.tv,Proxy
 HOST-SUFFIX,hoolu.com,Proxy
 HOST-SUFFIX,hoolu.tv,Proxy
 HOST-SUFFIX,hotstar-cdn.net,Proxy
+HOST-SUFFIX,hotstar-labs.com,Proxy
 HOST-SUFFIX,hotstar.com,Proxy
 HOST-SUFFIX,hotstarext.com,Proxy
+HOST-SUFFIX,hoy.tv,Proxy
 HOST-SUFFIX,hu1u.com,Proxy
 HOST-SUFFIX,huffingtonpost.ca,Proxy
 HOST-SUFFIX,huffingtonpost.co.uk,Proxy
@@ -713,6 +774,7 @@ HOST-SUFFIX,ibooksauthor.com,Proxy
 HOST-SUFFIX,ibytedtos.com,Proxy
 HOST-SUFFIX,ibyteimg.com,Proxy
 HOST-SUFFIX,iflix.com,Proxy
+HOST-SUFFIX,illumination.com,Proxy
 HOST-SUFFIX,imkan.tv,Proxy
 HOST-SUFFIX,imovie.eu,Proxy
 HOST-SUFFIX,imoviegallery.com,Proxy
@@ -771,6 +833,7 @@ HOST-SUFFIX,kktv.me,Proxy
 HOST-SUFFIX,kmplayer.com,Proxy
 HOST-SUFFIX,kobuz.fr,Proxy
 HOST-SUFFIX,ktvu.com,Proxy
+HOST-SUFFIX,lifeatspotify.com,Proxy
 HOST-SUFFIX,line-cdn.net,Proxy
 HOST-SUFFIX,line-scdn.net,Proxy
 HOST-SUFFIX,linetv.tw,Proxy
@@ -780,6 +843,7 @@ HOST-SUFFIX,livestream.com,Proxy
 HOST-SUFFIX,llnwd.net,Proxy
 HOST-SUFFIX,logx.optimizely.com,Proxy
 HOST-SUFFIX,londonreal.tv,Proxy
+HOST-SUFFIX,lucasfilm.com,Proxy
 HOST-SUFFIX,m-content-viki.s.llnwi.net,Proxy
 HOST-SUFFIX,manifest.prod.boltdns.net,Proxy
 HOST-SUFFIX,marscode.com,Proxy
@@ -853,14 +917,20 @@ HOST-SUFFIX,nbc-sports.go-vip.net,Proxy
 HOST-SUFFIX,nbc.co,Proxy
 HOST-SUFFIX,nbc.com,Proxy
 HOST-SUFFIX,nbcnews.com,Proxy
+HOST-SUFFIX,nbcolympics.com,Proxy
 HOST-SUFFIX,nbcsports.com,Proxy
 HOST-SUFFIX,nbcsports.h-cdn.com,Proxy
 HOST-SUFFIX,nbcudigitaladops.com,Proxy
+HOST-SUFFIX,nbcumv.com,Proxy
 HOST-SUFFIX,nbcuni.com,Proxy
+HOST-SUFFIX,nbcunicareers.com,Proxy
+HOST-SUFFIX,nbcuniversal.com,Proxy
+HOST-SUFFIX,nbcuniversalprivacy.com,Proxy
 HOST-SUFFIX,nbys.tv,Proxy
 HOST-SUFFIX,nbys1.tv,Proxy
 HOST-SUFFIX,nbyy.tv,Proxy
 HOST-SUFFIX,nebula.app,Proxy
+HOST-SUFFIX,neigbuy.com,Proxy
 HOST-SUFFIX,netflix.ca,Proxy
 HOST-SUFFIX,netflix.com,Proxy
 HOST-SUFFIX,netflix.com.au,Proxy
@@ -894,14 +964,20 @@ HOST-SUFFIX,nflxsearch.net,Proxy
 HOST-SUFFIX,nflxso.net,Proxy
 HOST-SUFFIX,nflxvideo.net,Proxy
 HOST-SUFFIX,ngeo.com,Proxy
+HOST-SUFFIX,nico,Proxy
+HOST-SUFFIX,nico.ms,Proxy
+HOST-SUFFIX,nicochannel.jp,Proxy
 HOST-SUFFIX,nicodic.jp,Proxy
 HOST-SUFFIX,nicomanga.jp,Proxy
 HOST-SUFFIX,niconico.com,Proxy
 HOST-SUFFIX,nicoseiga.jp,Proxy
 HOST-SUFFIX,nicovideo.jp,Proxy
+HOST-SUFFIX,nikkei-cnbc.co.jp,Proxy
 HOST-SUFFIX,nikkei.co.jp,Proxy
 HOST-SUFFIX,nikkei.com,Proxy
 HOST-SUFFIX,nikkei.jp,Proxy
+HOST-SUFFIX,nikkei4946.com,Proxy
+HOST-SUFFIX,nikkeibp.co.jp,Proxy
 HOST-SUFFIX,nimg.jp,Proxy
 HOST-SUFFIX,nivod.tv,Proxy
 HOST-SUFFIX,nivodi.tv,Proxy
@@ -928,6 +1004,7 @@ HOST-SUFFIX,nytimg.com,Proxy
 HOST-SUFFIX,nytlog.com,Proxy
 HOST-SUFFIX,nytstyle.com,Proxy
 HOST-SUFFIX,ocnttv.com,Proxy
+HOST-SUFFIX,ofiii.com,Proxy
 HOST-SUFFIX,olehd.com,Proxy
 HOST-SUFFIX,olelive.com,Proxy
 HOST-SUFFIX,olevod.com,Proxy
@@ -952,6 +1029,7 @@ HOST-SUFFIX,peacocktv.com,Proxy
 HOST-SUFFIX,persagg.com,Proxy
 HOST-SUFFIX,phncdn.com,Proxy
 HOST-SUFFIX,phprcdn.com,Proxy
+HOST-SUFFIX,pixar.com,Proxy
 HOST-SUFFIX,play-edge.itunes.apple.com,Proxy
 HOST-SUFFIX,players.brightcove.net,Proxy
 HOST-SUFFIX,playmation.com,Proxy
@@ -962,6 +1040,7 @@ HOST-SUFFIX,porhub.com,Proxy
 HOST-SUFFIX,porngub.com,Proxy
 HOST-SUFFIX,pornhub-deutsch.net,Proxy
 HOST-SUFFIX,pornhub.com,Proxy
+HOST-SUFFIX,pornhub.org,Proxy
 HOST-SUFFIX,pornhubapparel.com,Proxy
 HOST-SUFFIX,pornhubpremium.com,Proxy
 HOST-SUFFIX,potplayer.tv,Proxy
@@ -1013,6 +1092,7 @@ HOST-SUFFIX,realamericanstories.org,Proxy
 HOST-SUFFIX,realamericanstories.tv,Proxy
 HOST-SUFFIX,realmilwaukeenow.com,Proxy
 HOST-SUFFIX,recode.net,Proxy
+HOST-SUFFIX,redbyhbo.com,Proxy
 HOST-SUFFIX,registerhulu.com,Proxy
 HOST-SUFFIX,rprimelab.com,Proxy
 HOST-SUFFIX,rthk.hk,Proxy
@@ -1022,9 +1102,11 @@ HOST-SUFFIX,s.yimg.jp,Proxy
 HOST-SUFFIX,sbnation.com,Proxy
 HOST-SUFFIX,scdn.co,Proxy
 HOST-SUFFIX,screens-lab.jp,Proxy
+HOST-SUFFIX,searchlightpictures.com,Proxy
 HOST-SUFFIX,seattlespheres.com,Proxy
 HOST-SUFFIX,sentry.io,Proxy
 HOST-SUFFIX,sgpstatp.com,Proxy
+HOST-SUFFIX,shanghaidisneyresort.com,Proxy
 HOST-SUFFIX,sho.com,Proxy
 HOST-SUFFIX,shopdisney.com,Proxy
 HOST-SUFFIX,shops-disney.com,Proxy
@@ -1057,16 +1139,20 @@ HOST-SUFFIX,spotify-everywhere.com,Proxy
 HOST-SUFFIX,spotify.app.link,Proxy
 HOST-SUFFIX,spotify.com,Proxy
 HOST-SUFFIX,spotify.design,Proxy
+HOST-SUFFIX,spotify.link,Proxy
 HOST-SUFFIX,spotifycdn.com,Proxy
 HOST-SUFFIX,spotifycdn.net,Proxy
 HOST-SUFFIX,spotifycharts.com,Proxy
 HOST-SUFFIX,spotifycodes.com,Proxy
 HOST-SUFFIX,spotifyforbrands.com,Proxy
+HOST-SUFFIX,spotifyforvendors.com,Proxy
 HOST-SUFFIX,spotifyjobs.com,Proxy
 HOST-SUFFIX,spotifynewsroom.jp,Proxy
 HOST-SUFFIX,spotilocal.com,Proxy
 HOST-SUFFIX,star-brasil.com,Proxy
 HOST-SUFFIX,star-latam.com,Proxy
+HOST-SUFFIX,starott.com,Proxy
+HOST-SUFFIX,starplus.com,Proxy
 HOST-SUFFIX,starwars.com,Proxy
 HOST-SUFFIX,starwarsgalacticstarcruiser.com,Proxy
 HOST-SUFFIX,starwarskids.com,Proxy
@@ -1092,17 +1178,41 @@ HOST-SUFFIX,thisispolaris.com,Proxy
 HOST-SUFFIX,tidal.com,Proxy
 HOST-SUFFIX,tidalhifi.com,Proxy
 HOST-SUFFIX,tik-tokapi.com,Proxy
+HOST-SUFFIX,tiktok-minis.com,Proxy
+HOST-SUFFIX,tiktok-row.net,Proxy
 HOST-SUFFIX,tiktok.com,Proxy
 HOST-SUFFIX,tiktok.us,Proxy
+HOST-SUFFIX,tiktokcdn-eu.com,Proxy
 HOST-SUFFIX,tiktokcdn-us.com,Proxy
 HOST-SUFFIX,tiktokcdn.com,Proxy
+HOST-SUFFIX,tiktokd.net,Proxy
+HOST-SUFFIX,tiktokd.org,Proxy
+HOST-SUFFIX,tiktokeu-cdn.com,Proxy
+HOST-SUFFIX,tiktokglobalshopv.com,Proxy
+HOST-SUFFIX,tiktokminis.us,Proxy
+HOST-SUFFIX,tiktokrow-cdn.com,Proxy
+HOST-SUFFIX,tiktokshop.com,Proxy
+HOST-SUFFIX,tiktokstaticb.com,Proxy
 HOST-SUFFIX,tiktokv.com,Proxy
+HOST-SUFFIX,tiktokv.eu,Proxy
 HOST-SUFFIX,tiktokv.us,Proxy
+HOST-SUFFIX,tiktokvapp.com,Proxy
+HOST-SUFFIX,tiktokw.eu,Proxy
+HOST-SUFFIX,tiktokw.us,Proxy
 HOST-SUFFIX,timestalks.com,Proxy
+HOST-SUFFIX,tokyodisneyresort.jp,Proxy
 HOST-SUFFIX,tospotify.com,Proxy
 HOST-SUFFIX,trae.ai,Proxy
+HOST-SUFFIX,ttcdn-us.com,Proxy
+HOST-SUFFIX,ttlivecdn.com,Proxy
+HOST-SUFFIX,ttoverseaus.net,Proxy
 HOST-SUFFIX,ttvnw.net,Proxy
 HOST-SUFFIX,ttwebview.com,Proxy
+HOST-SUFFIX,ttwstatic.com,Proxy
+HOST-SUFFIX,tubi.io,Proxy
+HOST-SUFFIX,tubi.tv,Proxy
+HOST-SUFFIX,tubi.video,Proxy
+HOST-SUFFIX,tubitv.com,Proxy
 HOST-SUFFIX,tv.apple.com,Proxy
 HOST-SUFFIX,tvb.com,Proxy
 HOST-SUFFIX,tvb.com.au,Proxy
@@ -1121,10 +1231,24 @@ HOST-SUFFIX,twitch.tv,Proxy
 HOST-SUFFIX,twitchcdn.net,Proxy
 HOST-SUFFIX,twitchsvc.net,Proxy
 HOST-SUFFIX,tynt.com,Proxy
+HOST-SUFFIX,udxfpp.com,Proxy
+HOST-SUFFIX,universalbeijingresort.com,Proxy
+HOST-SUFFIX,universalhorrorunleashed.com,Proxy
 HOST-SUFFIX,universalkids.com,Proxy
+HOST-SUFFIX,universalkidsresort.com,Proxy
+HOST-SUFFIX,universalorlando.com,Proxy
+HOST-SUFFIX,universalpictures.co.uk,Proxy
+HOST-SUFFIX,universalpictures.com,Proxy
+HOST-SUFFIX,universalpicturesathome.com,Proxy
+HOST-SUFFIX,universalpicturesinternational.com,Proxy
+HOST-SUFFIX,universalproductsexperiences.com,Proxy
+HOST-SUFFIX,universalstudioshollywood.com,Proxy
+HOST-SUFFIX,universalukproject.co.uk,Proxy
+HOST-SUFFIX,uphe.com,Proxy
 HOST-SUFFIX,uplynk.com,Proxy
 HOST-SUFFIX,urduvoa.com,Proxy
 HOST-SUFFIX,usanetwork.com,Proxy
+HOST-SUFFIX,usj.co.jp,Proxy
 HOST-SUFFIX,v.smtcdns.com,Proxy
 HOST-SUFFIX,v.smtcdns.net,Proxy
 HOST-SUFFIX,vhx.tv,Proxy
@@ -1197,6 +1321,7 @@ HOST-SUFFIX,voxfieldguide.com,Proxy
 HOST-SUFFIX,voxmedia.com,Proxy
 HOST-SUFFIX,voxops.net,Proxy
 HOST-SUFFIX,vv.video.qq.com,Proxy
+HOST-SUFFIX,waltdisneystudios.com,Proxy
 HOST-SUFFIX,warnermediacdn.com,Proxy
 HOST-SUFFIX,watchdisneyfe.com,Proxy
 HOST-SUFFIX,watchespn.com,Proxy
@@ -1220,6 +1345,7 @@ HOST-SUFFIX,yb.uncn.jp,Proxy
 HOST-SUFFIX,youboranqs01.com,Proxy
 HOST-SUFFIX,youtu.be,Proxy
 HOST-SUFFIX,youtube,Proxy
+HOST-SUFFIX,youtube-3rd-party.com,Proxy
 HOST-SUFFIX,youtube-nocookie.com,Proxy
 HOST-SUFFIX,youtube-ui.l.google.com,Proxy
 HOST-SUFFIX,youtube.ae,Proxy
@@ -1389,6 +1515,7 @@ HOST-SUFFIX,youtubekids.com,Proxy
 HOST-SUFFIX,youtubemobilesupport.com,Proxy
 HOST-SUFFIX,yt.be,Proxy
 HOST-SUFFIX,ytimg.com,Proxy
+HOST-SUFFIX,z18r.com,Proxy
 HOST-SUFFIX,z5.app,Proxy
 HOST-SUFFIX,z5.com,Proxy
 HOST-SUFFIX,zee5.com,Proxy

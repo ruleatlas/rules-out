@@ -1,20 +1,18 @@
 # NAME: PrivateTracker
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-10 00:38:09
-# DOMAIN: 79
+# UPDATED: 2026-12-17 00:39:20
+# DOMAIN: 80
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 119
-# TOTAL: 201
+# TOTAL: 202
 HOST,004430.xyz,Proxy
 HOST,1337.abcvg.info,Proxy
 HOST,admin.52ywp.com,Proxy
 HOST,anime-tracker.aruku.kro.kr,Proxy
-HOST,archive.torrentonline.cc,Proxy
 HOST,bittorrent-tracker.e-n-c-r-y-p-t.net,Proxy
 HOST,edgev.duckdns.org,Proxy
 HOST,evan.im,Proxy
-HOST,exodus.desync.com,Proxy
 HOST,explodie.org,Proxy
 HOST,ht.therarbg.to,Proxy
 HOST,ipv4announce.sktorrent.eu,Proxy
@@ -27,6 +25,7 @@ HOST,open.ftorrent.com,Proxy
 HOST,open.stealth.si,Proxy
 HOST,open.tracker.cl,Proxy
 HOST,opentracker.lain.moscow,Proxy
+HOST,retracker01-msk-virt.corbina.net,Proxy
 HOST,seedpeer.net,Proxy
 HOST,t.213891.xyz,Proxy
 HOST,t.overflow.biz,Proxy
@@ -45,6 +44,7 @@ HOST,tracker.23794.top,Proxy
 HOST,tracker.7471.top,Proxy
 HOST,tracker.aburaya.live,Proxy
 HOST,tracker.bittor.pw,Proxy
+HOST,tracker.bunk.im,Proxy
 HOST,tracker.cn.nyaa.net,Proxy
 HOST,tracker.corpscorp.online,Proxy
 HOST,tracker.dhitechnical.com,Proxy
@@ -53,16 +53,14 @@ HOST,tracker.dler.org,Proxy
 HOST,tracker.ducks.party,Proxy
 HOST,tracker.edkj.club,Proxy
 HOST,tracker.evergarden.uk,Proxy
-HOST,tracker.farted.net,Proxy
 HOST,tracker.filemail.com,Proxy
-HOST,tracker.flatuslifir.is,Proxy
 HOST,tracker.fnix.net,Proxy
 HOST,tracker.foreverpirates.co,Proxy
 HOST,tracker.gcrenwp.top,Proxy
 HOST,tracker.gmi.gd,Proxy
 HOST,tracker.ilibr.org,Proxy
 HOST,tracker.ixuexi.click,Proxy
-HOST,tracker.k.vu,Proxy
+HOST,tracker.linvk.com,Proxy
 HOST,tracker.mywaifu.best,Proxy
 HOST,tracker.nekomi.cn,Proxy
 HOST,tracker.nyaa.net,Proxy
@@ -82,8 +80,11 @@ HOST,tracker.torrent.eu.org,Proxy
 HOST,tracker.torrents.observer,Proxy
 HOST,tracker.tryhackx.org,Proxy
 HOST,tracker.wildkat.net,Proxy
+HOST,tracker.zhuqiy.com,Proxy
 HOST,tracker.zhuqiy.dgj055.icu,Proxy
 HOST,tracker2.dler.org,Proxy
+HOST,tycho.sytes.net,Proxy
+HOST,udp.tracker.linvk.com,Proxy
 HOST,whybother.torrentonline.cc,Proxy
 HOST-SUFFIX,1ptba.com,Proxy
 HOST-SUFFIX,52pt.site,Proxy

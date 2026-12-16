@@ -1,10 +1,10 @@
 ! NAME: Game
 ! AUTHOR: ruleatlas
 ! REPO: https://github.com/ruleatlas/rules
-! UPDATED: 2026-12-07 00:35:55
-! DOMAIN: 13
-! DOMAIN-SUFFIX: 109
-! TOTAL: 122
+! UPDATED: 2026-12-17 00:39:13
+! DOMAIN: 14
+! DOMAIN-SUFFIX: 118
+! TOTAL: 132
 ||assets1.xboxlive.com^
 ||assets2.xboxlive.com^
 ||client.hikarifield.co.jp^
@@ -12,6 +12,7 @@
 ||download.hikarifield.co.jp^
 ||epicgames-download1.akamaized.net^
 ||gog-cdn-lumen.secure2.footprint.net^
+||lv.queniujq.cn^
 ||origin-a.akamaihd.net^
 ||packagespc.xboxlive.com^
 ||ssl-lvlt.cdn.ea.com^
@@ -38,18 +39,20 @@
 ||bnetcmsus-a.akamaihd.net^
 ||bnetproduct-a.akamaihd.net^
 ||bnetshopus.akamaized.net^
-||cdn-ali.content.steamchina.com^
-||cdn-qc.content.steamchina.com^
-||cdn-ws.content.steamchina.com^
 ||cdn.ubi.com^
 ||cdp.cloud.unity3d.com^
+||client-update.queniuqe.com^
 ||csgo.wmsj.cn^
 ||di.res.netease.com^
+||diablo.com^
 ||diablo3.com^
 ||diablo3.nosdn.127.net^
+||diablo4.com^
 ||diabloimmortal.com^
 ||dl.steam.clngaa.com^
 ||dl.steam.ksyna.com^
+||dota2.com^
+||dota2.com.cn^
 ||dota2.wmsj.cn^
 ||dyn.riotcdn.net^
 ||edge.steam-dns.top.comcast.net^
@@ -59,6 +62,7 @@
 ||fanatical.com^
 ||firesidegatherings.com^
 ||gamedownloads-rockstargames-com.akamaized.net^
+||gstore.val.manlaxy.com^
 ||hearthstone.nosdn.127.net^
 ||helpshift.com^
 ||heroes.nos.netease.com^
@@ -75,6 +79,8 @@
 ||playstationnetwork.com^
 ||playwarcraft3.com^
 ||rockstargames.com^
+||rockstarnorth.com^
+||rsg.ms^
 ||rsg.sc^
 ||s.team^
 ||sc2.nosdn.127.net^
@@ -97,13 +103,16 @@
 ||steam.tv^
 ||steambroadcast.akamaized.net^
 ||steamcdn-a.akamaihd.net^
+||steamchina.com^
 ||steamcommunity-a.akamaihd.net^
 ||steamcommunity.com^
+||steamconnecttest.com^
 ||steamcontent.com^
 ||steamcontent.tnkjmec.com^
 ||steamdeck.com^
 ||steamgames.com^
 ||steammobile.akamaized.net^
+||steamos.cloud^
 ||steampipe-kr.akamaized.net^
 ||steampipe-partner.akamaized.net^
 ||steampipe.akamaized.net^
@@ -121,6 +130,7 @@
 ||steamvideo-a.akamaihd.net^
 ||underlords.com^
 ||unrealengine.com^
+||valve.net^
 ||valvesoftware.com^
 ||videos-rockstargames-com.akamaized.net^
 ||wmsjsteam.com^

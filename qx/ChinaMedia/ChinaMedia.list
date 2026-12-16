@@ -1,15 +1,15 @@
 # NAME: ChinaMedia
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:35:37
+# UPDATED: 2026-12-17 00:38:50
 # DOMAIN: 71
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 243
+# DOMAIN-SUFFIX: 250
 # IP-CIDR: 55
 # IP-CIDR6: 29
 # URL-REGEX: 1
 # USER-AGENT: 35
-# TOTAL: 436
+# TOTAL: 443
 HOST,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net,Proxy
 HOST,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com,Proxy
 HOST,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com,Proxy
@@ -157,6 +157,8 @@ HOST-SUFFIX,bilivideo.net,Proxy
 HOST-SUFFIX,bytefcdnrd.com,Proxy
 HOST-SUFFIX,cctv.cn,Proxy
 HOST-SUFFIX,cctv.com,Proxy
+HOST-SUFFIX,cctv.com.cn,Proxy
+HOST-SUFFIX,cctv4g.com,Proxy
 HOST-SUFFIX,cctvlib.cn,Proxy
 HOST-SUFFIX,cctvlib.com.cn,Proxy
 HOST-SUFFIX,cctvlibrary.cn,Proxy
@@ -167,9 +169,11 @@ HOST-SUFFIX,cctvpro.com.cn,Proxy
 HOST-SUFFIX,cdn.zampdsp.com,Proxy
 HOST-SUFFIX,chinaepg.cn,Proxy
 HOST-SUFFIX,chinalive.com,Proxy
+HOST-SUFFIX,chinaott.com,Proxy
 HOST-SUFFIX,cibntv.net,Proxy
 HOST-SUFFIX,citv.net.cn,Proxy
 HOST-SUFFIX,cm.fancyapi.com,Proxy
+HOST-SUFFIX,cmgadx.com,Proxy
 HOST-SUFFIX,cmvideo.cn,Proxy
 HOST-SUFFIX,cnms.net.cn,Proxy
 HOST-SUFFIX,cntv.cn,Proxy
@@ -203,6 +207,7 @@ HOST-SUFFIX,hunaniptv.com,Proxy
 HOST-SUFFIX,hunantv.com,Proxy
 HOST-SUFFIX,i.qq.com,Proxy
 HOST-SUFFIX,ibkstore.com,Proxy
+HOST-SUFFIX,icntvcdn.com,Proxy
 HOST-SUFFIX,im9.com,Proxy
 HOST-SUFFIX,imgo.tv,Proxy
 HOST-SUFFIX,ipanda.cn,Proxy
@@ -301,6 +306,7 @@ HOST-SUFFIX,xn--fiq53l90et9fpncc7joo6apn8a.cn,Proxy
 HOST-SUFFIX,xn--kprv4ewxfr9cpxcc7joo6apn8a.cn,Proxy
 HOST-SUFFIX,xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s,Proxy
 HOST-SUFFIX,y.qq.com,Proxy
+HOST-SUFFIX,yangshipin.cn,Proxy
 HOST-SUFFIX,ykimg.com,Proxy
 HOST-SUFFIX,yo9.com,Proxy
 HOST-SUFFIX,yodou.com,Proxy
@@ -313,6 +319,7 @@ HOST-SUFFIX,youku.com,Proxy
 HOST-SUFFIX,youku.com.cn,Proxy
 HOST-SUFFIX,youku.org,Proxy
 HOST-SUFFIX,youqoo.net,Proxy
+HOST-SUFFIX,yspapp.cn,Proxy
 HOST-SUFFIX,zamplus.com,Proxy
 HOST-SUFFIX,zggbdszt.cn,Proxy
 HOST-SUFFIX,zggbdszt.com.cn,Proxy

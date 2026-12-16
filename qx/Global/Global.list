@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:35:57
+# UPDATED: 2026-12-17 00:39:15
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 33
-# DOMAIN-SUFFIX: 27236
+# DOMAIN-SUFFIX: 27247
 # IP-CIDR: 111
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 27395
+# TOTAL: 27406
 HOST,api.together.xyz,Proxy
 HOST,api.waqi.info,Proxy
 HOST,aqi.aqicn.org,Proxy
@@ -1358,6 +1358,7 @@ HOST-SUFFIX,alexanderstreet.com,Proxy
 HOST-SUFFIX,alexlur.org,Proxy
 HOST-SUFFIX,alfa.me,Proxy
 HOST-SUFFIX,alfabank.ru,Proxy
+HOST-SUFFIX,alfabank.sale,Proxy
 HOST-SUFFIX,alfabank.st,Proxy
 HOST-SUFFIX,alfadirect.ru,Proxy
 HOST-SUFFIX,alfera.com.my,Proxy
@@ -4711,6 +4712,7 @@ HOST-SUFFIX,buycheapbeatsbydreshop.com,Proxy
 HOST-SUFFIX,buycheapbeatsdreuk.com,Proxy
 HOST-SUFFIX,buydrdrebeatbox.com,Proxy
 HOST-SUFFIX,buyfast-paysmart.net,Proxy
+HOST-SUFFIX,buygpt.pro,Proxy
 HOST-SUFFIX,buyingfacebooklikes.com,Proxy
 HOST-SUFFIX,buyitnow.com,Proxy
 HOST-SUFFIX,buyitnow.net,Proxy
@@ -17386,7 +17388,6 @@ HOST-SUFFIX,ntdvn.com,Proxy
 HOST-SUFFIX,nthlink.com,Proxy
 HOST-SUFFIX,ntl.fyi,Proxy
 HOST-SUFFIX,ntnews.com.au,Proxy
-HOST-SUFFIX,ntp-c.colorado.edu,Proxy
 HOST-SUFFIX,ntp.fiord.ru,Proxy
 HOST-SUFFIX,ntp.nat.ms,Proxy
 HOST-SUFFIX,ntp.nic.cz,Proxy
@@ -19692,6 +19693,9 @@ HOST-SUFFIX,qwant.com,Proxy
 HOST-SUFFIX,qwant.de,Proxy
 HOST-SUFFIX,qwant.fr,Proxy
 HOST-SUFFIX,qwant.it,Proxy
+HOST-SUFFIX,qwen.ai,Proxy
+HOST-SUFFIX,qwen.com,Proxy
+HOST-SUFFIX,qwenlm.ai,Proxy
 HOST-SUFFIX,qx.net,Proxy
 HOST-SUFFIX,qxbbs.org,Proxy
 HOST-SUFFIX,qysg.cc,Proxy
@@ -22368,6 +22372,7 @@ HOST-SUFFIX,t-msedge.net,Proxy
 HOST-SUFFIX,t-ofp.ru,Proxy
 HOST-SUFFIX,t-pulse.ru,Proxy
 HOST-SUFFIX,t-splines.com,Proxy
+HOST-SUFFIX,t-static-wv.ru,Proxy
 HOST-SUFFIX,t-static.ru,Proxy
 HOST-SUFFIX,t-stekovka.ru,Proxy
 HOST-SUFFIX,t-tech.dev,Proxy
@@ -22493,6 +22498,7 @@ HOST-SUFFIX,taylorandfrancis.com,Proxy
 HOST-SUFFIX,taylorfrancis.com,Proxy
 HOST-SUFFIX,tb-esim.ru,Proxy
 HOST-SUFFIX,tb.pro,Proxy
+HOST-SUFFIX,tb.ru,Proxy
 HOST-SUFFIX,tbank-online.com,Proxy
 HOST-SUFFIX,tbank.ru,Proxy
 HOST-SUFFIX,tbcollege.org,Proxy
@@ -23057,6 +23063,8 @@ HOST-SUFFIX,timdir.com,Proxy
 HOST-SUFFIX,time-messenger.ru,Proxy
 HOST-SUFFIX,time.com,Proxy
 HOST-SUFFIX,time.gov,Proxy
+HOST-SUFFIX,time.smg.gov.mo,Proxy
+HOST-SUFFIX,time.ufe.cz,Proxy
 HOST-SUFFIX,timefxapp.com,Proxy
 HOST-SUFFIX,timeinc.net,Proxy
 HOST-SUFFIX,timelinestoryteller.com,Proxy
@@ -23066,6 +23074,7 @@ HOST-SUFFIX,timesnownews.com,Proxy
 HOST-SUFFIX,timestalks.com,Proxy
 HOST-SUFFIX,timeweb.cloud,Proxy
 HOST-SUFFIX,timeweb.com,Proxy
+HOST-SUFFIX,timeweb.org,Proxy
 HOST-SUFFIX,timeweb.tech,Proxy
 HOST-SUFFIX,timewebcloud.kz,Proxy
 HOST-SUFFIX,timi1.me,Proxy
@@ -23572,6 +23581,8 @@ HOST-SUFFIX,tw-npo.org,Proxy
 HOST-SUFFIX,tw.hao123.com,Proxy
 HOST-SUFFIX,tw.iqiyi.com,Proxy
 HOST-SUFFIX,tw01.org,Proxy
+HOST-SUFFIX,tw1.ru,Proxy
+HOST-SUFFIX,tw1.su,Proxy
 HOST-SUFFIX,tw985.com,Proxy
 HOST-SUFFIX,twaitter.com,Proxy
 HOST-SUFFIX,twapperkeeper.com,Proxy
@@ -23580,6 +23591,7 @@ HOST-SUFFIX,twavi.com,Proxy
 HOST-SUFFIX,twavking.com,Proxy
 HOST-SUFFIX,twbbs.org,Proxy
 HOST-SUFFIX,twblogger.com,Proxy
+HOST-SUFFIX,twc1.net,Proxy
 HOST-SUFFIX,twcomix.com,Proxy
 HOST-SUFFIX,twcstorage.ru,Proxy
 HOST-SUFFIX,twdvd.com,Proxy
@@ -23872,6 +23884,7 @@ HOST-SUFFIX,uncyclomedia.org,Proxy
 HOST-SUFFIX,underhentai.net,Proxy
 HOST-SUFFIX,underlords.com,Proxy
 HOST-SUFFIX,underwoodammo.com,Proxy
+HOST-SUFFIX,undetectable.ai,Proxy
 HOST-SUFFIX,unfiltered.news,Proxy
 HOST-SUFFIX,unholyknight.com,Proxy
 HOST-SUFFIX,uni.cc,Proxy
@@ -23999,10 +24012,6 @@ HOST-SUFFIX,usunitednews.com,Proxy
 HOST-SUFFIX,usus.cc,Proxy
 HOST-SUFFIX,usvimosquito.com,Proxy
 HOST-SUFFIX,usvimosquitoproject.com,Proxy
-HOST-SUFFIX,ut1-time.colorado.edu,Proxy
-HOST-SUFFIX,utcnist.colorado.edu,Proxy
-HOST-SUFFIX,utcnist2.colorado.edu,Proxy
-HOST-SUFFIX,utcnist3.colorado.edu,Proxy
 HOST-SUFFIX,utdstc.com,Proxy
 HOST-SUFFIX,utopianpal.com,Proxy
 HOST-SUFFIX,uu-gg.com,Proxy
@@ -25245,6 +25254,7 @@ HOST-SUFFIX,website-files.com,Proxy
 HOST-SUFFIX,website.new,Proxy
 HOST-SUFFIX,websitepulse.com,Proxy
 HOST-SUFFIX,websnapr.com,Proxy
+HOST-SUFFIX,webtm.ru,Proxy
 HOST-SUFFIX,webtoons.com,Proxy
 HOST-SUFFIX,webtoonscorp.com,Proxy
 HOST-SUFFIX,webtype.com,Proxy
@@ -26792,6 +26802,7 @@ HOST-SUFFIX,youtrack.cloud,Proxy
 HOST-SUFFIX,youtrannytube.com,Proxy
 HOST-SUFFIX,youtu.be,Proxy
 HOST-SUFFIX,youtube,Proxy
+HOST-SUFFIX,youtube-3rd-party.com,Proxy
 HOST-SUFFIX,youtube-nocookie.com,Proxy
 HOST-SUFFIX,youtube.ae,Proxy
 HOST-SUFFIX,youtube.al,Proxy

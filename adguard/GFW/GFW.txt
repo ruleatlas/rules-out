@@ -1,9 +1,9 @@
 ! NAME: GFW
 ! AUTHOR: ruleatlas
 ! REPO: https://github.com/ruleatlas/rules
-! UPDATED: 2026-12-07 00:35:55
-! DOMAIN-SUFFIX: 4468
-! TOTAL: 4468
+! UPDATED: 2026-12-17 00:39:13
+! DOMAIN-SUFFIX: 4470
+! TOTAL: 4470
 ||000webhost.com^
 ||0rz.tw^
 ||1-apple.com.tw^
@@ -614,6 +614,7 @@
 ||businessinsider.com^
 ||businesstoday.com.tw^
 ||busu.org^
+||buygpt.pro^
 ||buzzorange.com^
 ||buzzsprout.com^
 ||bvpn.com^
@@ -853,6 +854,7 @@
 ||codeskulptor.org^
 ||cofacts.tw^
 ||coffeemanga.to^
+||cohere.com^
 ||coinbase.com^
 ||coinbene.com^
 ||coinex.com^

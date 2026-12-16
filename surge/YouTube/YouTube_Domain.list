@@ -1,10 +1,10 @@
 # NAME: YouTube
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:36:02
+# UPDATED: 2026-12-17 00:39:22
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 176
-# TOTAL: 177
+# DOMAIN-SUFFIX: 177
+# TOTAL: 178
 yt3.googleusercontent.com
 .ggpht.cn
 .ggpht.com
@@ -13,6 +13,7 @@ yt3.googleusercontent.com
 .withyoutube.com
 .youtu.be
 .youtube
+.youtube-3rd-party.com
 .youtube-nocookie.com
 .youtube-ui.l.google.com
 .youtube.ae

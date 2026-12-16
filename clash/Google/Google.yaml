@@ -1,10 +1,10 @@
 # NAME: Google
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:35:58
+# UPDATED: 2026-12-17 00:39:17
 # DOMAIN: 21
-# DOMAIN-SUFFIX: 529
-# TOTAL: 550
+# DOMAIN-SUFFIX: 530
+# TOTAL: 551
 payload:
   - DOMAIN,apps5.oingo.com
   - DOMAIN,avail.googleflights.net
@@ -115,6 +115,7 @@ payload:
   - DOMAIN-SUFFIX,doubleclick-cn.net
   - DOMAIN-SUFFIX,doubleclick.cn
   - DOMAIN-SUFFIX,doubleclick.com
+  - DOMAIN-SUFFIX,doubleclick.ne.jp
   - DOMAIN-SUFFIX,doubleclick.net
   - DOMAIN-SUFFIX,episodic.com
   - DOMAIN-SUFFIX,feedburner.com

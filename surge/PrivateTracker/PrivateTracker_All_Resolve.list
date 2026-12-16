@@ -1,20 +1,18 @@
 # NAME: PrivateTracker
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-10 00:38:09
-# DOMAIN: 79
+# UPDATED: 2026-12-17 00:39:20
+# DOMAIN: 80
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 119
-# TOTAL: 201
+# TOTAL: 202
 DOMAIN,004430.xyz
 DOMAIN,1337.abcvg.info
 DOMAIN,admin.52ywp.com
 DOMAIN,anime-tracker.aruku.kro.kr
-DOMAIN,archive.torrentonline.cc
 DOMAIN,bittorrent-tracker.e-n-c-r-y-p-t.net
 DOMAIN,edgev.duckdns.org
 DOMAIN,evan.im
-DOMAIN,exodus.desync.com
 DOMAIN,explodie.org
 DOMAIN,ht.therarbg.to
 DOMAIN,ipv4announce.sktorrent.eu
@@ -27,6 +25,7 @@ DOMAIN,open.ftorrent.com
 DOMAIN,open.stealth.si
 DOMAIN,open.tracker.cl
 DOMAIN,opentracker.lain.moscow
+DOMAIN,retracker01-msk-virt.corbina.net
 DOMAIN,seedpeer.net
 DOMAIN,t.213891.xyz
 DOMAIN,t.overflow.biz
@@ -45,6 +44,7 @@ DOMAIN,tracker.23794.top
 DOMAIN,tracker.7471.top
 DOMAIN,tracker.aburaya.live
 DOMAIN,tracker.bittor.pw
+DOMAIN,tracker.bunk.im
 DOMAIN,tracker.cn.nyaa.net
 DOMAIN,tracker.corpscorp.online
 DOMAIN,tracker.dhitechnical.com
@@ -53,16 +53,14 @@ DOMAIN,tracker.dler.org
 DOMAIN,tracker.ducks.party
 DOMAIN,tracker.edkj.club
 DOMAIN,tracker.evergarden.uk
-DOMAIN,tracker.farted.net
 DOMAIN,tracker.filemail.com
-DOMAIN,tracker.flatuslifir.is
 DOMAIN,tracker.fnix.net
 DOMAIN,tracker.foreverpirates.co
 DOMAIN,tracker.gcrenwp.top
 DOMAIN,tracker.gmi.gd
 DOMAIN,tracker.ilibr.org
 DOMAIN,tracker.ixuexi.click
-DOMAIN,tracker.k.vu
+DOMAIN,tracker.linvk.com
 DOMAIN,tracker.mywaifu.best
 DOMAIN,tracker.nekomi.cn
 DOMAIN,tracker.nyaa.net
@@ -82,8 +80,11 @@ DOMAIN,tracker.torrent.eu.org
 DOMAIN,tracker.torrents.observer
 DOMAIN,tracker.tryhackx.org
 DOMAIN,tracker.wildkat.net
+DOMAIN,tracker.zhuqiy.com
 DOMAIN,tracker.zhuqiy.dgj055.icu
 DOMAIN,tracker2.dler.org
+DOMAIN,tycho.sytes.net
+DOMAIN,udp.tracker.linvk.com
 DOMAIN,whybother.torrentonline.cc
 DOMAIN-SUFFIX,1ptba.com
 DOMAIN-SUFFIX,52pt.site

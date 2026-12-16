@@ -1,10 +1,10 @@
 # NAME: Google
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:35:58
+# UPDATED: 2026-12-17 00:39:17
 # DOMAIN: 21
-# DOMAIN-SUFFIX: 529
-# TOTAL: 550
+# DOMAIN-SUFFIX: 530
+# TOTAL: 551
 HOST,apps5.oingo.com,Proxy
 HOST,avail.googleflights.net,Proxy
 HOST,clickserve.cc-dt.com,Proxy
@@ -114,6 +114,7 @@ HOST-SUFFIX,docs.new,Proxy
 HOST-SUFFIX,doubleclick-cn.net,Proxy
 HOST-SUFFIX,doubleclick.cn,Proxy
 HOST-SUFFIX,doubleclick.com,Proxy
+HOST-SUFFIX,doubleclick.ne.jp,Proxy
 HOST-SUFFIX,doubleclick.net,Proxy
 HOST-SUFFIX,episodic.com,Proxy
 HOST-SUFFIX,feedburner.com,Proxy

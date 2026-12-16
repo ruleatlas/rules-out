@@ -1,10 +1,10 @@
 # NAME: OpenAI
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:35:59
+# UPDATED: 2026-12-17 00:39:17
 # DOMAIN: 12
-# DOMAIN-SUFFIX: 16
-# TOTAL: 28
+# DOMAIN-SUFFIX: 17
+# TOTAL: 29
 payload:
   - DOMAIN,browser-intake-datadoghq.com
   - DOMAIN,o207216.ingest.sentry.io
@@ -30,6 +30,7 @@ payload:
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,sora.com

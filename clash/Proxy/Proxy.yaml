@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:36:01
+# UPDATED: 2026-12-17 00:39:20
 # DOMAIN: 1
 # DOMAIN-KEYWORD: 29
-# DOMAIN-SUFFIX: 26985
+# DOMAIN-SUFFIX: 26996
 # IP-CIDR: 80
 # IP-CIDR6: 3
-# TOTAL: 27098
+# TOTAL: 27109
 payload:
   - DOMAIN,api.together.xyz
   - DOMAIN-SUFFIX,000webhost.com
@@ -1345,6 +1345,7 @@ payload:
   - DOMAIN-SUFFIX,alexlur.org
   - DOMAIN-SUFFIX,alfa.me
   - DOMAIN-SUFFIX,alfabank.ru
+  - DOMAIN-SUFFIX,alfabank.sale
   - DOMAIN-SUFFIX,alfabank.st
   - DOMAIN-SUFFIX,alfadirect.ru
   - DOMAIN-SUFFIX,alfera.com.my
@@ -4692,6 +4693,7 @@ payload:
   - DOMAIN-SUFFIX,buycheapbeatsdreuk.com
   - DOMAIN-SUFFIX,buydrdrebeatbox.com
   - DOMAIN-SUFFIX,buyfast-paysmart.net
+  - DOMAIN-SUFFIX,buygpt.pro
   - DOMAIN-SUFFIX,buyingfacebooklikes.com
   - DOMAIN-SUFFIX,buyitnow.com
   - DOMAIN-SUFFIX,buyitnow.net
@@ -17238,7 +17240,6 @@ payload:
   - DOMAIN-SUFFIX,nthlink.com
   - DOMAIN-SUFFIX,ntl.fyi
   - DOMAIN-SUFFIX,ntnews.com.au
-  - DOMAIN-SUFFIX,ntp-c.colorado.edu
   - DOMAIN-SUFFIX,ntp.fiord.ru
   - DOMAIN-SUFFIX,ntp.nat.ms
   - DOMAIN-SUFFIX,ntp.nic.cz
@@ -19510,6 +19511,9 @@ payload:
   - DOMAIN-SUFFIX,qwant.de
   - DOMAIN-SUFFIX,qwant.fr
   - DOMAIN-SUFFIX,qwant.it
+  - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwen.com
+  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,qxbbs.org
   - DOMAIN-SUFFIX,qysg.cc
   - DOMAIN-SUFFIX,qysg7.buzz
@@ -22157,6 +22161,7 @@ payload:
   - DOMAIN-SUFFIX,t-ofp.ru
   - DOMAIN-SUFFIX,t-pulse.ru
   - DOMAIN-SUFFIX,t-splines.com
+  - DOMAIN-SUFFIX,t-static-wv.ru
   - DOMAIN-SUFFIX,t-static.ru
   - DOMAIN-SUFFIX,t-stekovka.ru
   - DOMAIN-SUFFIX,t-tech.dev
@@ -22280,6 +22285,7 @@ payload:
   - DOMAIN-SUFFIX,taylorfrancis.com
   - DOMAIN-SUFFIX,tb-esim.ru
   - DOMAIN-SUFFIX,tb.pro
+  - DOMAIN-SUFFIX,tb.ru
   - DOMAIN-SUFFIX,tbank-online.com
   - DOMAIN-SUFFIX,tbank.ru
   - DOMAIN-SUFFIX,tbcollege.org
@@ -22839,6 +22845,8 @@ payload:
   - DOMAIN-SUFFIX,time-messenger.ru
   - DOMAIN-SUFFIX,time.com
   - DOMAIN-SUFFIX,time.gov
+  - DOMAIN-SUFFIX,time.smg.gov.mo
+  - DOMAIN-SUFFIX,time.ufe.cz
   - DOMAIN-SUFFIX,timefxapp.com
   - DOMAIN-SUFFIX,timelinestoryteller.com
   - DOMAIN-SUFFIX,timerbank.ru
@@ -22847,6 +22855,7 @@ payload:
   - DOMAIN-SUFFIX,timestalks.com
   - DOMAIN-SUFFIX,timeweb.cloud
   - DOMAIN-SUFFIX,timeweb.com
+  - DOMAIN-SUFFIX,timeweb.org
   - DOMAIN-SUFFIX,timeweb.tech
   - DOMAIN-SUFFIX,timewebcloud.kz
   - DOMAIN-SUFFIX,timi1.me
@@ -23343,6 +23352,8 @@ payload:
   - DOMAIN-SUFFIX,tw-npo.org
   - DOMAIN-SUFFIX,tw.streetvoice.com
   - DOMAIN-SUFFIX,tw01.org
+  - DOMAIN-SUFFIX,tw1.ru
+  - DOMAIN-SUFFIX,tw1.su
   - DOMAIN-SUFFIX,tw985.com
   - DOMAIN-SUFFIX,twaitter.com
   - DOMAIN-SUFFIX,twapperkeeper.com
@@ -23351,6 +23362,7 @@ payload:
   - DOMAIN-SUFFIX,twavking.com
   - DOMAIN-SUFFIX,twbbs.org
   - DOMAIN-SUFFIX,twblogger.com
+  - DOMAIN-SUFFIX,twc1.net
   - DOMAIN-SUFFIX,twcomix.com
   - DOMAIN-SUFFIX,twcstorage.ru
   - DOMAIN-SUFFIX,twdvd.com
@@ -23632,6 +23644,7 @@ payload:
   - DOMAIN-SUFFIX,underhentai.net
   - DOMAIN-SUFFIX,underlords.com
   - DOMAIN-SUFFIX,underwoodammo.com
+  - DOMAIN-SUFFIX,undetectable.ai
   - DOMAIN-SUFFIX,unfiltered.news
   - DOMAIN-SUFFIX,unholyknight.com
   - DOMAIN-SUFFIX,uni.cc
@@ -23759,10 +23772,6 @@ payload:
   - DOMAIN-SUFFIX,usus.cc
   - DOMAIN-SUFFIX,usvimosquito.com
   - DOMAIN-SUFFIX,usvimosquitoproject.com
-  - DOMAIN-SUFFIX,ut1-time.colorado.edu
-  - DOMAIN-SUFFIX,utcnist.colorado.edu
-  - DOMAIN-SUFFIX,utcnist2.colorado.edu
-  - DOMAIN-SUFFIX,utcnist3.colorado.edu
   - DOMAIN-SUFFIX,utdstc.com
   - DOMAIN-SUFFIX,utopianpal.com
   - DOMAIN-SUFFIX,uu-gg.com
@@ -24999,6 +25008,7 @@ payload:
   - DOMAIN-SUFFIX,website.new
   - DOMAIN-SUFFIX,websitepulse.com
   - DOMAIN-SUFFIX,websnapr.com
+  - DOMAIN-SUFFIX,webtm.ru
   - DOMAIN-SUFFIX,webtoons.com
   - DOMAIN-SUFFIX,webtoonscorp.com
   - DOMAIN-SUFFIX,webtype.com
@@ -26545,6 +26555,7 @@ payload:
   - DOMAIN-SUFFIX,youtrannytube.com
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube
+  - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,youtube.ae
   - DOMAIN-SUFFIX,youtube.al
