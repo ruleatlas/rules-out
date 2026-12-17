@@ -1,15 +1,15 @@
 # NAME: China
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-17 00:38:10
+# UPDATED: 2026-12-18 00:40:05
 # DOMAIN-KEYWORD: 24
 # DOMAIN-SUFFIX: 50
-# IP-CIDR: 13013
+# IP-CIDR: 13019
 # IP-CIDR6: 5805
 # PROCESS-NAME: 2
 # URL-REGEX: 1
 # USER-AGENT: 62
-# TOTAL: 18957
+# TOTAL: 18963
 DOMAIN-SUFFIX,alibaba
 DOMAIN-SUFFIX,alipay
 DOMAIN-SUFFIX,anquan
@@ -364,6 +364,7 @@ IP-CIDR,101.36.88.0/21,no-resolve
 IP-CIDR,101.37.0.0/16,no-resolve
 IP-CIDR,101.38.0.0/15,no-resolve
 IP-CIDR,101.39.0.0/16,no-resolve
+IP-CIDR,101.39.224.0/20,no-resolve
 IP-CIDR,101.4.0.0/14,no-resolve
 IP-CIDR,101.40.0.0/14,no-resolve
 IP-CIDR,101.40.0.0/16,no-resolve
@@ -8118,6 +8119,8 @@ IP-CIDR,202.111.230.0/24,no-resolve
 IP-CIDR,202.111.240.0/23,no-resolve
 IP-CIDR,202.111.242.0/24,no-resolve
 IP-CIDR,202.111.244.0/22,no-resolve
+IP-CIDR,202.111.244.0/24,no-resolve
+IP-CIDR,202.111.246.0/23,no-resolve
 IP-CIDR,202.111.248.0/24,no-resolve
 IP-CIDR,202.111.32.0/24,no-resolve
 IP-CIDR,202.111.33.0/25,no-resolve
@@ -10946,10 +10949,13 @@ IP-CIDR,222.126.174.144/28,no-resolve
 IP-CIDR,222.126.174.40/29,no-resolve
 IP-CIDR,222.126.174.76/30,no-resolve
 IP-CIDR,222.126.174.88/29,no-resolve
+IP-CIDR,222.126.175.0/24,no-resolve
+IP-CIDR,222.126.176.0/20,no-resolve
 IP-CIDR,222.126.176.0/29,no-resolve
 IP-CIDR,222.126.178.0/23,no-resolve
 IP-CIDR,222.126.180.0/22,no-resolve
 IP-CIDR,222.126.184.0/21,no-resolve
+IP-CIDR,222.126.192.0/18,no-resolve
 IP-CIDR,222.126.192.0/21,no-resolve
 IP-CIDR,222.126.200.100/30,no-resolve
 IP-CIDR,222.126.200.104/29,no-resolve
