@@ -1,10 +1,10 @@
 ! NAME: Proxy
 ! AUTHOR: ruleatlas
 ! REPO: https://github.com/ruleatlas/rules
-! UPDATED: 2026-12-17 00:39:20
+! UPDATED: 2026-12-19 00:41:41
 ! DOMAIN: 1
-! DOMAIN-SUFFIX: 26996
-! TOTAL: 26997
+! DOMAIN-SUFFIX: 27050
+! TOTAL: 27051
 ||api.together.xyz^
 ||000webhost.com^
 ||01.org^
@@ -808,6 +808,7 @@
 ||addyoutube.com^
 ||adelaidebbs.com^
 ||adelaidenow.com.au^
+||adfox.ru^
 ||adgoogle.net^
 ||adguard-dns.com^
 ||adguard-dns.io^
@@ -899,6 +900,7 @@
 ||adidasusnews.com^
 ||adinst.com^
 ||admeld.com^
+||admetrica.ru^
 ||admob-cn.com^
 ||admob.com^
 ||adobe-aemassets-value.com^
@@ -948,8 +950,13 @@
 ||adorevids.com^
 ||adporn.cc^
 ||adpornu.xyz^
+||ads-pixiv.net^
 ||ads-twitter.com^
+||adsadvisor.io^
 ||adsense.com^
+||adsensecustomsearchads.com^
+||adsenseformobileapps.com^
+||adsgram.ai^
 ||adskcloud.com^
 ||adskcloud.net^
 ||adskeng.net^
@@ -1020,6 +1027,10 @@
 ||adventuresbydisney.com^
 ||advertfan.com^
 ||advertisercommunity.com^
+||advertiserscommunity.com^
+||adwords-community.com^
+||adwords.com^
+||adwordsexpress.com^
 ||adx.promo^
 ||ae.org^
 ||aebn.com^
@@ -1569,6 +1580,7 @@
 ||amatura.com^
 ||amazingcuckold.com^
 ||amazon^
+||amazon-adsystem.com^
 ||amazon-fashions.com^
 ||amazon-jp-recruiting.com^
 ||amazon-lantern.com^
@@ -1876,6 +1888,8 @@
 ||apornotube.net^
 ||aporntv.com^
 ||apornvideo.com^
+||app-ads-services.com^
+||app-analytics-services-att.com^
 ||app-analytics-services.com^
 ||app-dynamics.com^
 ||app-measurement-cn.com^
@@ -2189,6 +2203,7 @@
 ||appstore.co.id^
 ||appstore.my^
 ||appstore.ph^
+||apptracer.ru^
 ||appule.com^
 ||appye.com^
 ||appyq.com^
@@ -3636,6 +3651,7 @@
 ||bing.com^
 ||bing.net^
 ||bing123.com^
+||bingads.com^
 ||bingagencyawards.com^
 ||bingapis.com^
 ||bingapistatistics.com^
@@ -3910,6 +3926,7 @@
 ||bluefootcms.com^
 ||bluehatil.com^
 ||bluehatnights.com^
+||bluekai.com^
 ||bluemix.com^
 ||bluemix.net^
 ||bluestacks.com^
@@ -4552,6 +4569,8 @@
 ||brookings.edu^
 ||brotli.org^
 ||brourou.com^
+||browser-intake-datadoghq.com^
+||browser.events.data.msn.cn^
 ||browser.kagi.com^
 ||browser.run^
 ||browserleaks.com^
@@ -5565,6 +5584,7 @@
 ||clamwin.com^
 ||claravenger.com^
 ||clarionproject.org^
+||clarity.ms^
 ||clarivate.com^
 ||clash.com^
 ||clashmi.app^
@@ -5606,7 +5626,6 @@
 ||click-sec.com^
 ||click-url.com^
 ||clickserve.cc-dt.com^
-||clickserver.googleads.com^
 ||client-api.arkoselabs.com^
 ||climate-server.com^
 ||cline.bot^
@@ -6173,6 +6192,7 @@
 ||cwcams.com^
 ||cws.conviva.com^
 ||cxacg.com^
+||cxhub.ru^
 ||cy22.tv^
 ||cyber-bay.info^
 ||cyber-bay.org^
@@ -6604,6 +6624,7 @@
 ||deltacredit.ru^
 ||delvenetworks.com^
 ||demandware.com^
+||demdex.net^
 ||demo.opera-mini.net^
 ||democracy.earth^
 ||democrats.org^
@@ -7141,6 +7162,8 @@
 ||doubibackup.com^
 ||doubiyunbackup.com^
 ||doubleclick-cn.net^
+||doubleclick.cn^
+||doubleclick.com^
 ||doubleclick.net^
 ||doublethinklab.org^
 ||doubmirror.cf^
@@ -8364,6 +8387,7 @@
 ||facebook30.net^
 ||facebook30.org^
 ||facebook4business.com^
+||facebookads.com^
 ||facebookadvertisingsecrets.com^
 ||facebookappcenter.info^
 ||facebookappcenter.net^
@@ -10620,8 +10644,12 @@
 ||google.vu^
 ||google.ws^
 ||googleacquisitionmigration.com^
+||googleadapis.com^
+||googleads-cn.com^
+||googleads.com^
 ||googleadservices-cn.com^
 ||googleadservices.com^
+||googleadsserving.cn^
 ||googleanalytics.com^
 ||googleapis-cn.com^
 ||googleapis.cn^
@@ -12445,6 +12473,7 @@
 ||iloveinterracial.com^
 ||ilovelongtoes.com^
 ||ilovexs.com^
+||im-apps.net^
 ||im.tv^
 ||imac-apple.com^
 ||imac-applecomputer.com^
@@ -14094,6 +14123,7 @@
 ||lacomics.org^
 ||ladbrokes.com^
 ||ladies.com^
+||ladsp.com^
 ||ladybaba.net^
 ||ladyboygold.com^
 ||ladyboypornonly.com^
@@ -15348,6 +15378,7 @@
 ||microsoft365.com^
 ||microsoftaccountguard.com^
 ||microsoftadc.com^
+||microsoftads.com^
 ||microsoftadvertising.com^
 ||microsoftadvertisingregionalawards.com^
 ||microsoftaffiliates.com^
@@ -15814,6 +15845,7 @@
 ||mobileview.page^
 ||mobilevrxxx.com^
 ||mobileways.de^
+||mobilism.org^
 ||mobmyanmar.com^
 ||moby.to^
 ||mobypicture.com^
@@ -16128,6 +16160,7 @@
 ||ms365surfaceoffer.com^
 ||ms4dre.com^
 ||msa-it.org^
+||msads.net^
 ||msauth.net^
 ||mschallenge2018.com^
 ||msdn.com^
@@ -16274,6 +16307,7 @@
 ||my9nj.com^
 ||myaccountglobalcash.com^
 ||myactimes.com^
+||myadx.net^
 ||myamateurgirls.net^
 ||myamateurtv.com^
 ||myanniu.com^
@@ -16636,6 +16670,7 @@
 ||nejm.org^
 ||nekoslovakia.net^
 ||nekoxxx.com^
+||nelreports.net^
 ||nemesis2.qx.net^
 ||nenastran.com^
 ||nenitas.club^
@@ -17696,6 +17731,8 @@
 ||op7979.com^
 ||openai.com^
 ||openai.org^
+||openai.qualtrics.com^
+||openaifoundation.org^
 ||openaimerge.com^
 ||openallweb.com^
 ||openamt.com^
@@ -19507,6 +19544,7 @@
 ||qwant.de^
 ||qwant.fr^
 ||qwant.it^
+||qwapi.com^
 ||qwen.ai^
 ||qwen.com^
 ||qwenlm.ai^
@@ -19845,6 +19883,7 @@
 ||replit.com^
 ||repo.new^
 ||report-megafon.ru^
+||report.ap.yandex-net.ru^
 ||repotama.com^
 ||repsils.no^
 ||resao.com^
@@ -20273,6 +20312,8 @@
 ||sambhota.org^
 ||samsung^
 ||samsung.com^
+||samsungadhub.com^
+||samsungads.com^
 ||samsungapps.com^
 ||samsungcloud.com^
 ||samsungconsent.com^
@@ -20579,6 +20620,7 @@
 ||services-exchange.com^
 ||serviceshp.com^
 ||servicetalk.io^
+||serving-sys.com^
 ||serviporno.com^
 ||sesawe.net^
 ||sesawe.org^
@@ -21261,6 +21303,7 @@
 ||snap-dev.net^
 ||snap-telemetry.io^
 ||snap.com^
+||snapads.com^
 ||snapchat.com^
 ||snapcraft.io^
 ||snapdragon.cn^
@@ -21291,6 +21334,7 @@
 ||socalbmw.com^
 ||soccerfanz.com.my^
 ||soccermatchpass.com^
+||socdm.com^
 ||social.com^
 ||social.edu.ci^
 ||socialblade.com^
@@ -22174,6 +22218,7 @@
 ||t66y.com^
 ||t91y.com^
 ||taa-usa.org^
+||tabbit.ai^
 ||tablesgenerator.com^
 ||taboola.com^
 ||tabooporn.tv^
@@ -23059,6 +23104,7 @@
 ||tpension.ru^
 ||tpornstars.com^
 ||tr.com^
+||trace-flow.ru^
 ||tracfone.com^
 ||tracker.gg^
 ||tracker.network^
@@ -23245,6 +23291,7 @@
 ||tubeislam.com^
 ||tubelombia.net^
 ||tubemature.tv^
+||tubemogul.com^
 ||tubemovies4k.com^
 ||tubeorigin.com^
 ||tubepatrol.org^
@@ -24368,6 +24415,7 @@
 ||vixvids.to^
 ||vizvaz.com^
 ||vjav.com^
+||vk-analytics.ru^
 ||vk-apps.com^
 ||vk-apps.ru^
 ||vk-cdn.me^
@@ -25008,6 +25056,8 @@
 ||webtoons.com^
 ||webtoonscorp.com^
 ||webtype.com^
+||webvisor.com^
+||webvisor.org^
 ||webwarper.net^
 ||webworkerdaily.com^
 ||wechatlawsuit.com^
@@ -26143,6 +26193,7 @@
 ||yaddal.tv^
 ||yadi.sk^
 ||yadori.club^
+||yads.tech^
 ||yaeby.info^
 ||yaeby.pro^
 ||yahoo^
@@ -26303,6 +26354,7 @@
 ||yande.re^
 ||yandex^
 ||yandex-bank.net^
+||yandex-metrica.ru^
 ||yandex-team.com^
 ||yandex-team.ru^
 ||yandex.aero^
@@ -26352,9 +26404,11 @@
 ||yandexdataschool.ru^
 ||yandexgo.com^
 ||yandexlyceum.ru^
+||yandexmetrica.com^
 ||yandexwebcache.net^
 ||yanghengjun.com^
 ||yangjianli.com^
+||yango-ads.com^
 ||yango-b2b.com^
 ||yango-team.com^
 ||yango-tech.com^

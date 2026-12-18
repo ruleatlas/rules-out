@@ -1,9 +1,9 @@
 # NAME: GFW
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-17 00:39:13
-# DOMAIN-SUFFIX: 4470
-# TOTAL: 4470
+# UPDATED: 2026-12-19 00:41:33
+# DOMAIN-SUFFIX: 4471
+# TOTAL: 4471
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,0rz.tw,Proxy
 HOST-SUFFIX,1-apple.com.tw,Proxy
@@ -2554,6 +2554,7 @@ HOST-SUFFIX,mo.nightlife141.com,Proxy
 HOST-SUFFIX,mobatek.net,Proxy
 HOST-SUFFIX,mobile01.com,Proxy
 HOST-SUFFIX,mobileways.de,Proxy
+HOST-SUFFIX,mobilism.org,Proxy
 HOST-SUFFIX,moby.to,Proxy
 HOST-SUFFIX,mod.io,Proxy
 HOST-SUFFIX,modernchinastudies.org,Proxy
