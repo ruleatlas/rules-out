@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-19 00:41:41
+# UPDATED: 2026-12-20 00:42:45
 # DOMAIN: 1
 # DOMAIN-KEYWORD: 29
-# DOMAIN-SUFFIX: 27050
+# DOMAIN-SUFFIX: 27051
 # IP-CIDR: 80
 # IP-CIDR6: 3
-# TOTAL: 27163
+# TOTAL: 27164
 HOST,api.together.xyz,Proxy
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -13181,6 +13181,7 @@ HOST-SUFFIX,itisatrap.org,Proxy
 HOST-SUFFIX,itnel.com,Proxy
 HOST-SUFFIX,itools.info,Proxy
 HOST-SUFFIX,itripto.com,Proxy
+HOST-SUFFIX,itsacg.com,Proxy
 HOST-SUFFIX,itsaol.com,Proxy
 HOST-SUFFIX,itsbetterwhenyouwinit.com,Proxy
 HOST-SUFFIX,itsfuck.com,Proxy

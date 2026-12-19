@@ -1,13 +1,13 @@
 # NAME: Global
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-19 00:41:36
+# UPDATED: 2026-12-20 00:42:40
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 33
-# DOMAIN-SUFFIX: 27300
+# DOMAIN-SUFFIX: 27301
 # IP-CIDR: 111
 # IP-CIDR6: 4
-# TOTAL: 27451
+# TOTAL: 27452
 payload:
   - DOMAIN,api.together.xyz
   - DOMAIN,api.waqi.info
@@ -13264,6 +13264,7 @@ payload:
   - DOMAIN-SUFFIX,itnel.com
   - DOMAIN-SUFFIX,itools.info
   - DOMAIN-SUFFIX,itripto.com
+  - DOMAIN-SUFFIX,itsacg.com
   - DOMAIN-SUFFIX,itsaol.com
   - DOMAIN-SUFFIX,itsbetterwhenyouwinit.com
   - DOMAIN-SUFFIX,itsfuck.com

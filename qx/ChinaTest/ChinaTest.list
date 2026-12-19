@@ -1,15 +1,15 @@
 # NAME: ChinaTest
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-19 00:41:20
+# UPDATED: 2026-12-20 00:42:25
 # DOMAIN: 15
 # DOMAIN-KEYWORD: 24
-# DOMAIN-SUFFIX: 108405
-# IP-CIDR: 12986
-# IP-CIDR6: 5860
+# DOMAIN-SUFFIX: 108377
+# IP-CIDR: 12990
+# IP-CIDR6: 5844
 # URL-REGEX: 1
 # USER-AGENT: 62
-# TOTAL: 127353
+# TOTAL: 127313
 HOST,analytics.strava.com,Proxy
 HOST,blzddist1-a.akamaihd.net,Proxy
 HOST,cdn.angruo.com,Proxy
@@ -157,7 +157,6 @@ HOST-SUFFIX,011.xin,Proxy
 HOST-SUFFIX,0123.xin,Proxy
 HOST-SUFFIX,0123456789.com,Proxy
 HOST-SUFFIX,0123f.xin,Proxy
-HOST-SUFFIX,0127.xin,Proxy
 HOST-SUFFIX,0135135.com,Proxy
 HOST-SUFFIX,01368.com,Proxy
 HOST-SUFFIX,0138.com,Proxy
@@ -241,7 +240,6 @@ HOST-SUFFIX,021zhuang.com,Proxy
 HOST-SUFFIX,021zsb.com,Proxy
 HOST-SUFFIX,022003.com,Proxy
 HOST-SUFFIX,0222.xin,Proxy
-HOST-SUFFIX,0229.xin,Proxy
 HOST-SUFFIX,022china.com,Proxy
 HOST-SUFFIX,022meishu.com,Proxy
 HOST-SUFFIX,022s.com,Proxy
@@ -849,9 +847,7 @@ HOST-SUFFIX,0952xh.com,Proxy
 HOST-SUFFIX,096.xin,Proxy
 HOST-SUFFIX,0962xb24260.xin,Proxy
 HOST-SUFFIX,0972xxg.com,Proxy
-HOST-SUFFIX,0979.xin,Proxy
 HOST-SUFFIX,0991dj.com,Proxy
-HOST-SUFFIX,0992.cc,Proxy
 HOST-SUFFIX,09aag016266.xin,Proxy
 HOST-SUFFIX,09e12x16370.xin,Proxy
 HOST-SUFFIX,09game.com,Proxy
@@ -6474,7 +6470,6 @@ HOST-SUFFIX,699pic.com,Proxy
 HOST-SUFFIX,69fd4a3dbd02f66c.com,Proxy
 HOST-SUFFIX,69g.com,Proxy
 HOST-SUFFIX,69mok.com,Proxy
-HOST-SUFFIX,69shu.org,Proxy
 HOST-SUFFIX,69shuba.cc,Proxy
 HOST-SUFFIX,69tianqi.com,Proxy
 HOST-SUFFIX,69xiu.com,Proxy
@@ -6774,7 +6769,6 @@ HOST-SUFFIX,7663.com,Proxy
 HOST-SUFFIX,76642464.cfd,Proxy
 HOST-SUFFIX,766vd.com,Proxy
 HOST-SUFFIX,7676.com,Proxy
-HOST-SUFFIX,767qkdj34u.com,Proxy
 HOST-SUFFIX,767stock.com,Proxy
 HOST-SUFFIX,76868.com,Proxy
 HOST-SUFFIX,7688.net,Proxy
@@ -13158,7 +13152,6 @@ HOST-SUFFIX,baoge.net,Proxy
 HOST-SUFFIX,baoguangtai.com,Proxy
 HOST-SUFFIX,baohanghr.com,Proxy
 HOST-SUFFIX,baohebao.com,Proxy
-HOST-SUFFIX,baohongbao.net,Proxy
 HOST-SUFFIX,baohuagroup.com,Proxy
 HOST-SUFFIX,baohuatravel.com,Proxy
 HOST-SUFFIX,baohuaxia.com,Proxy
@@ -16188,7 +16181,6 @@ HOST-SUFFIX,broadon.net,Proxy
 HOST-SUFFIX,broadskytech.com,Proxy
 HOST-SUFFIX,broadview-auto.com,Proxy
 HOST-SUFFIX,broccoli.hk,Proxy
-HOST-SUFFIX,brochef.com,Proxy
 HOST-SUFFIX,bronzesoft.com,Proxy
 HOST-SUFFIX,broqiang.com,Proxy
 HOST-SUFFIX,brosmed.com,Proxy
@@ -20984,7 +20976,6 @@ HOST-SUFFIX,chuangxin.com,Proxy
 HOST-SUFFIX,chuangxinapi.com,Proxy
 HOST-SUFFIX,chuangxinoa.com,Proxy
 HOST-SUFFIX,chuangxuan.xyz,Proxy
-HOST-SUFFIX,chuangyebaba.com,Proxy
 HOST-SUFFIX,chuangyehai.com,Proxy
 HOST-SUFFIX,chuangyejia.com,Proxy
 HOST-SUFFIX,chuangyetv.com,Proxy
@@ -25978,7 +25969,6 @@ HOST-SUFFIX,daqiguanli.com,Proxy
 HOST-SUFFIX,daqihui.com,Proxy
 HOST-SUFFIX,daqing8080.com,Proxy
 HOST-SUFFIX,daqinnc.com,Proxy
-HOST-SUFFIX,daqiso.com,Proxy
 HOST-SUFFIX,daqizhong.com,Proxy
 HOST-SUFFIX,daqo.com,Proxy
 HOST-SUFFIX,daqqd.com,Proxy
@@ -26812,7 +26802,6 @@ HOST-SUFFIX,devops-dev.com,Proxy
 HOST-SUFFIX,devotiongroup.com,Proxy
 HOST-SUFFIX,devourad.com,Proxy
 HOST-SUFFIX,devsapp.net,Proxy
-HOST-SUFFIX,devsiki.com,Proxy
 HOST-SUFFIX,devskyr.com,Proxy
 HOST-SUFFIX,devui.design,Proxy
 HOST-SUFFIX,devweixin.com,Proxy
@@ -29950,7 +29939,6 @@ HOST-SUFFIX,ecnpl.net,Proxy
 HOST-SUFFIX,ecnu.net,Proxy
 HOST-SUFFIX,ecnuas.com,Proxy
 HOST-SUFFIX,ecnudec.com,Proxy
-HOST-SUFFIX,eco-seavol.com,Proxy
 HOST-SUFFIX,eco-system.xyz,Proxy
 HOST-SUFFIX,ecodreamers.com,Proxy
 HOST-SUFFIX,ecoland-plan.com,Proxy
@@ -30830,7 +30818,6 @@ HOST-SUFFIX,eonlytech.com,Proxy
 HOST-SUFFIX,eonun.com,Proxy
 HOST-SUFFIX,eoof.net,Proxy
 HOST-SUFFIX,eooioo.com,Proxy
-HOST-SUFFIX,eoopoo.com,Proxy
 HOST-SUFFIX,eooqoo.com,Proxy
 HOST-SUFFIX,eoouoo.com,Proxy
 HOST-SUFFIX,eoovoo.com,Proxy
@@ -35706,6 +35693,7 @@ HOST-SUFFIX,geohey.com,Proxy
 HOST-SUFFIX,geoidc.com,Proxy
 HOST-SUFFIX,geolong.com,Proxy
 HOST-SUFFIX,geometryauto.com,Proxy
+HOST-SUFFIX,geometryworkshopgames.com,Proxy
 HOST-SUFFIX,geons.host,Proxy
 HOST-SUFFIX,geosheen.com,Proxy
 HOST-SUFFIX,geospatialsmart.com,Proxy
@@ -35768,7 +35756,6 @@ HOST-SUFFIX,gewuzhixiang.com,Proxy
 HOST-SUFFIX,gexiaocloud.com,Proxy
 HOST-SUFFIX,gexinda.com,Proxy
 HOST-SUFFIX,gexing.com,Proxy
-HOST-SUFFIX,gexing.me,Proxy
 HOST-SUFFIX,gexings.com,Proxy
 HOST-SUFFIX,gexingshuo.com,Proxy
 HOST-SUFFIX,gexingzipai.com,Proxy
@@ -41162,7 +41149,6 @@ HOST-SUFFIX,hao695.com,Proxy
 HOST-SUFFIX,hao7188.com,Proxy
 HOST-SUFFIX,hao76.com,Proxy
 HOST-SUFFIX,hao774.com,Proxy
-HOST-SUFFIX,haoad.org,Proxy
 HOST-SUFFIX,haoamc.com,Proxy
 HOST-SUFFIX,haoappa.com,Proxy
 HOST-SUFFIX,haoayi.xyz,Proxy
@@ -41304,7 +41290,6 @@ HOST-SUFFIX,haomaitong.com,Proxy
 HOST-SUFFIX,haomaizhizao.com,Proxy
 HOST-SUFFIX,haomaku.com,Proxy
 HOST-SUFFIX,haomei-alu.com,Proxy
-HOST-SUFFIX,haomenke.com,Proxy
 HOST-SUFFIX,haomifi.com,Proxy
 HOST-SUFFIX,haomingguan.com,Proxy
 HOST-SUFFIX,haomo-tech.com,Proxy
@@ -42766,7 +42751,6 @@ HOST-SUFFIX,heydayinfo.com,Proxy
 HOST-SUFFIX,heygears.com,Proxy
 HOST-SUFFIX,heyi.com,Proxy
 HOST-SUFFIX,heyiguoyuan.com,Proxy
-HOST-SUFFIX,heyimiao.com,Proxy
 HOST-SUFFIX,heyingcn.com,Proxy
 HOST-SUFFIX,heyingedu.com,Proxy
 HOST-SUFFIX,heyinshiliu.com,Proxy
@@ -47991,7 +47975,6 @@ HOST-SUFFIX,ieeod0.com,Proxy
 HOST-SUFFIX,ieepa.org,Proxy
 HOST-SUFFIX,ieevchina.com,Proxy
 HOST-SUFFIX,iefang.com,Proxy
-HOST-SUFFIX,iefans.net,Proxy
 HOST-SUFFIX,ieforever.com,Proxy
 HOST-SUFFIX,iegcom.com,Proxy
 HOST-SUFFIX,iegourl.com,Proxy
@@ -51101,7 +51084,6 @@ HOST-SUFFIX,jianpaimeiye.com,Proxy
 HOST-SUFFIX,jianpeicn.com,Proxy
 HOST-SUFFIX,jianpian.info,Proxy
 HOST-SUFFIX,jianpu.net,Proxy
-HOST-SUFFIX,jianpu6.com,Proxy
 HOST-SUFFIX,jianpu8.com,Proxy
 HOST-SUFFIX,jianpu99.net,Proxy
 HOST-SUFFIX,jianq.com,Proxy
@@ -52957,7 +52939,6 @@ HOST-SUFFIX,joyhc.com,Proxy
 HOST-SUFFIX,joyi.com,Proxy
 HOST-SUFFIX,joyinchem.com,Proxy
 HOST-SUFFIX,joying.com,Proxy
-HOST-SUFFIX,joyingbox.com,Proxy
 HOST-SUFFIX,joyingtrip.com,Proxy
 HOST-SUFFIX,joyinpharma.com,Proxy
 HOST-SUFFIX,joyintour.com,Proxy
@@ -53406,7 +53387,6 @@ HOST-SUFFIX,jskpcg.org,Proxy
 HOST-SUFFIX,jskuajing.com,Proxy
 HOST-SUFFIX,jskunquan.com,Proxy
 HOST-SUFFIX,jskwt.com,Proxy
-HOST-SUFFIX,jskxjl.com,Proxy
 HOST-SUFFIX,jslcjt.com,Proxy
 HOST-SUFFIX,jsldweb.com,Proxy
 HOST-SUFFIX,jsldxcl.com,Proxy
@@ -55850,7 +55830,6 @@ HOST-SUFFIX,kkk5.com,Proxy
 HOST-SUFFIX,kkkwww.com,Proxy
 HOST-SUFFIX,kkkxj.com,Proxy
 HOST-SUFFIX,kklxj.com,Proxy
-HOST-SUFFIX,kkmar.com,Proxy
 HOST-SUFFIX,kkmh.com,Proxy
 HOST-SUFFIX,kkmicro.com,Proxy
 HOST-SUFFIX,kkmm.com,Proxy
@@ -59878,7 +59857,6 @@ HOST-SUFFIX,loocode.com,Proxy
 HOST-SUFFIX,loodd.com,Proxy
 HOST-SUFFIX,looeen.com,Proxy
 HOST-SUFFIX,looeo.com,Proxy
-HOST-SUFFIX,looeoo.com,Proxy
 HOST-SUFFIX,loogoo.com,Proxy
 HOST-SUFFIX,loohuo.com,Proxy
 HOST-SUFFIX,looioo.com,Proxy
@@ -67129,7 +67107,6 @@ HOST-SUFFIX,nntzgz.com,Proxy
 HOST-SUFFIX,nnwb.com,Proxy
 HOST-SUFFIX,nnwhg.com,Proxy
 HOST-SUFFIX,nnwilking.com,Proxy
-HOST-SUFFIX,nnwitkey.com,Proxy
 HOST-SUFFIX,nnwk.net,Proxy
 HOST-SUFFIX,nnwow.com,Proxy
 HOST-SUFFIX,nnwrxd.com,Proxy
@@ -70380,7 +70357,6 @@ HOST-SUFFIX,ponytestsh.com,Proxy
 HOST-SUFFIX,ponytestsz.com,Proxy
 HOST-SUFFIX,pooban.com,Proxy
 HOST-SUFFIX,pooeoo.com,Proxy
-HOST-SUFFIX,poofoo.com,Proxy
 HOST-SUFFIX,pooioo.com,Proxy
 HOST-SUFFIX,pook.com,Proxy
 HOST-SUFFIX,pookcdn.com,Proxy
@@ -70759,7 +70735,6 @@ HOST-SUFFIX,psald.com,Proxy
 HOST-SUFFIX,psb888.com,Proxy
 HOST-SUFFIX,psbc-ubank.com,Proxy
 HOST-SUFFIX,psbc.com,Proxy
-HOST-SUFFIX,psc4d.com,Proxy
 HOST-SUFFIX,pscddos.com,Proxy
 HOST-SUFFIX,psd1403.com,Proxy
 HOST-SUFFIX,psd8.com,Proxy
@@ -71927,7 +71902,6 @@ HOST-SUFFIX,qijishow.com,Proxy
 HOST-SUFFIX,qijishu.com,Proxy
 HOST-SUFFIX,qijiyun.vip,Proxy
 HOST-SUFFIX,qijizuopin.com,Proxy
-HOST-SUFFIX,qijuan.com,Proxy
 HOST-SUFFIX,qijucn.com,Proxy
 HOST-SUFFIX,qikan.com,Proxy
 HOST-SUFFIX,qikanchina.com,Proxy
@@ -72054,7 +72028,6 @@ HOST-SUFFIX,qinggonggroup.com,Proxy
 HOST-SUFFIX,qingguo.com,Proxy
 HOST-SUFFIX,qinghaigames.com,Proxy
 HOST-SUFFIX,qinghaihuaer.com,Proxy
-HOST-SUFFIX,qinghe-sh.com,Proxy
 HOST-SUFFIX,qinghe.tv,Proxy
 HOST-SUFFIX,qinghedaxue.com,Proxy
 HOST-SUFFIX,qinghua.cc,Proxy
@@ -73786,6 +73759,7 @@ HOST-SUFFIX,radius-america.com,Proxy
 HOST-SUFFIX,radleybagssaleuk.org,Proxy
 HOST-SUFFIX,radnova.com,Proxy
 HOST-SUFFIX,rafflesmedicalchina.com,Proxy
+HOST-SUFFIX,ragbear.com,Proxy
 HOST-SUFFIX,ragdgs.com,Proxy
 HOST-SUFFIX,rahisystems-cn.com,Proxy
 HOST-SUFFIX,raidc.com,Proxy
@@ -78790,7 +78764,6 @@ HOST-SUFFIX,shopin.net,Proxy
 HOST-SUFFIX,shoplazza.com,Proxy
 HOST-SUFFIX,shopnc.net,Proxy
 HOST-SUFFIX,shoppkk.com,Proxy
-HOST-SUFFIX,shopplus.vip,Proxy
 HOST-SUFFIX,shoprobam.com,Proxy
 HOST-SUFFIX,shopscrm.com,Proxy
 HOST-SUFFIX,shopss.com,Proxy
@@ -90319,7 +90292,6 @@ HOST-SUFFIX,voto.cc,Proxy
 HOST-SUFFIX,voxlearning.com,Proxy
 HOST-SUFFIX,voxpie.com,Proxy
 HOST-SUFFIX,voycn.com,Proxy
-HOST-SUFFIX,vp6.co,Proxy
 HOST-SUFFIX,vpabrand.com,Proxy
 HOST-SUFFIX,vpal.com,Proxy
 HOST-SUFFIX,vpalstatic.com,Proxy
@@ -92514,6 +92486,7 @@ HOST-SUFFIX,whmvc.net,Proxy
 HOST-SUFFIX,whmxrj.com,Proxy
 HOST-SUFFIX,whmylike.cc,Proxy
 HOST-SUFFIX,whmzkf.com,Proxy
+HOST-SUFFIX,whmzwltech.com,Proxy
 HOST-SUFFIX,whnewcando.com,Proxy
 HOST-SUFFIX,whnfc.com,Proxy
 HOST-SUFFIX,whnyd.com,Proxy
@@ -100267,7 +100240,6 @@ HOST-SUFFIX,yijia.ink,Proxy
 HOST-SUFFIX,yijia5.com,Proxy
 HOST-SUFFIX,yijiakao.com,Proxy
 HOST-SUFFIX,yijian-app.com,Proxy
-HOST-SUFFIX,yijian119.com,Proxy
 HOST-SUFFIX,yijianjiexi.com,Proxy
 HOST-SUFFIX,yijianlogo.com,Proxy
 HOST-SUFFIX,yijianqutu.com,Proxy
@@ -104254,7 +104226,6 @@ HOST-SUFFIX,zerseager.com,Proxy
 HOST-SUFFIX,zeruns.com,Proxy
 HOST-SUFFIX,zerustech.com,Proxy
 HOST-SUFFIX,zesee.com,Proxy
-HOST-SUFFIX,zeshengproject.com,Proxy
 HOST-SUFFIX,zeshengshun.online,Proxy
 HOST-SUFFIX,zeshengtecphar.com,Proxy
 HOST-SUFFIX,zesidasi.com,Proxy
@@ -107384,6 +107355,7 @@ HOST-SUFFIX,zp365.com,Proxy
 HOST-SUFFIX,zp515.com,Proxy
 HOST-SUFFIX,zparking-tech.com,Proxy
 HOST-SUFFIX,zpascal.net,Proxy
+HOST-SUFFIX,zpath.vip,Proxy
 HOST-SUFFIX,zpb365.com,Proxy
 HOST-SUFFIX,zpc-cn.com,Proxy
 HOST-SUFFIX,zpcdi.com,Proxy
@@ -109814,6 +109786,7 @@ IP-CIDR,103.198.240.0/23,Proxy,no-resolve
 IP-CIDR,103.198.243.0/24,Proxy,no-resolve
 IP-CIDR,103.198.244.0/22,Proxy,no-resolve
 IP-CIDR,103.198.60.0/22,Proxy,no-resolve
+IP-CIDR,103.198.60.0/23,Proxy,no-resolve
 IP-CIDR,103.198.64.0/22,Proxy,no-resolve
 IP-CIDR,103.198.72.0/22,Proxy,no-resolve
 IP-CIDR,103.199.164.0/22,Proxy,no-resolve
@@ -119370,6 +119343,9 @@ IP-CIDR,223.122.5.0/24,Proxy,no-resolve
 IP-CIDR,223.122.6.0/23,Proxy,no-resolve
 IP-CIDR,223.123.128.0/17,Proxy,no-resolve
 IP-CIDR,223.123.176.0/21,Proxy,no-resolve
+IP-CIDR,223.123.176.0/22,Proxy,no-resolve
+IP-CIDR,223.123.180.0/23,Proxy,no-resolve
+IP-CIDR,223.123.182.0/24,Proxy,no-resolve
 IP-CIDR,223.123.198.0/23,Proxy,no-resolve
 IP-CIDR,223.123.206.0/23,Proxy,no-resolve
 IP-CIDR,223.123.208.0/20,Proxy,no-resolve
@@ -121739,6 +121715,7 @@ IP6-CIDR,2400:76c0::/32,Proxy,no-resolve
 IP6-CIDR,2400:7740::/32,Proxy,no-resolve
 IP6-CIDR,2400:77c0::/32,Proxy,no-resolve
 IP6-CIDR,2400:79c0:1600::/48,Proxy,no-resolve
+IP6-CIDR,2400:79c0:1604::/47,Proxy,no-resolve
 IP6-CIDR,2400:79c0:1604::/48,Proxy,no-resolve
 IP6-CIDR,2400:79c0::/32,Proxy,no-resolve
 IP6-CIDR,2400:7ac0::/32,Proxy,no-resolve
@@ -125365,52 +125342,35 @@ IP6-CIDR,240a:a080::/25,Proxy,no-resolve
 IP6-CIDR,240a:a100::/24,Proxy,no-resolve
 IP6-CIDR,240a:a200::/23,Proxy,no-resolve
 IP6-CIDR,240a:a400::/22,Proxy,no-resolve
-IP6-CIDR,240a:a400::/26,Proxy,no-resolve
-IP6-CIDR,240a:a440::/30,Proxy,no-resolve
-IP6-CIDR,240a:a444::/31,Proxy,no-resolve
-IP6-CIDR,240a:a447::/32,Proxy,no-resolve
-IP6-CIDR,240a:a448::/29,Proxy,no-resolve
-IP6-CIDR,240a:a450::/28,Proxy,no-resolve
-IP6-CIDR,240a:a460::/28,Proxy,no-resolve
-IP6-CIDR,240a:a470::/29,Proxy,no-resolve
-IP6-CIDR,240a:a479::/32,Proxy,no-resolve
-IP6-CIDR,240a:a47a::/31,Proxy,no-resolve
-IP6-CIDR,240a:a47c::/30,Proxy,no-resolve
-IP6-CIDR,240a:a480::/25,Proxy,no-resolve
-IP6-CIDR,240a:a500::/25,Proxy,no-resolve
-IP6-CIDR,240a:a580::/27,Proxy,no-resolve
-IP6-CIDR,240a:a5a0::/29,Proxy,no-resolve
-IP6-CIDR,240a:a5a8::/31,Proxy,no-resolve
-IP6-CIDR,240a:a5ab::/32,Proxy,no-resolve
-IP6-CIDR,240a:a5ac::/30,Proxy,no-resolve
-IP6-CIDR,240a:a5b0::/28,Proxy,no-resolve
-IP6-CIDR,240a:a5c0::/30,Proxy,no-resolve
-IP6-CIDR,240a:a5c5::/32,Proxy,no-resolve
-IP6-CIDR,240a:a5c6::/31,Proxy,no-resolve
-IP6-CIDR,240a:a5c8::/29,Proxy,no-resolve
-IP6-CIDR,240a:a5d0::/28,Proxy,no-resolve
-IP6-CIDR,240a:a5e0::/27,Proxy,no-resolve
+IP6-CIDR,240a:a400::/24,Proxy,no-resolve
+IP6-CIDR,240a:a500::/26,Proxy,no-resolve
+IP6-CIDR,240a:a540::/27,Proxy,no-resolve
+IP6-CIDR,240a:a561::/32,Proxy,no-resolve
+IP6-CIDR,240a:a562::/31,Proxy,no-resolve
+IP6-CIDR,240a:a564::/30,Proxy,no-resolve
+IP6-CIDR,240a:a568::/29,Proxy,no-resolve
+IP6-CIDR,240a:a570::/28,Proxy,no-resolve
+IP6-CIDR,240a:a580::/25,Proxy,no-resolve
 IP6-CIDR,240a:a600::/25,Proxy,no-resolve
-IP6-CIDR,240a:a680::/28,Proxy,no-resolve
-IP6-CIDR,240a:a690::/30,Proxy,no-resolve
-IP6-CIDR,240a:a694::/31,Proxy,no-resolve
-IP6-CIDR,240a:a696::/32,Proxy,no-resolve
-IP6-CIDR,240a:a698::/29,Proxy,no-resolve
-IP6-CIDR,240a:a6a0::/27,Proxy,no-resolve
+IP6-CIDR,240a:a680::/27,Proxy,no-resolve
+IP6-CIDR,240a:a6a0::/32,Proxy,no-resolve
+IP6-CIDR,240a:a6a2::/31,Proxy,no-resolve
+IP6-CIDR,240a:a6a4::/30,Proxy,no-resolve
+IP6-CIDR,240a:a6a8::/29,Proxy,no-resolve
+IP6-CIDR,240a:a6b0::/28,Proxy,no-resolve
 IP6-CIDR,240a:a6c0::/26,Proxy,no-resolve
-IP6-CIDR,240a:a700::/30,Proxy,no-resolve
-IP6-CIDR,240a:a705::/32,Proxy,no-resolve
-IP6-CIDR,240a:a706::/31,Proxy,no-resolve
-IP6-CIDR,240a:a708::/29,Proxy,no-resolve
-IP6-CIDR,240a:a710::/28,Proxy,no-resolve
-IP6-CIDR,240a:a720::/27,Proxy,no-resolve
-IP6-CIDR,240a:a740::/27,Proxy,no-resolve
-IP6-CIDR,240a:a760::/29,Proxy,no-resolve
-IP6-CIDR,240a:a768::/30,Proxy,no-resolve
-IP6-CIDR,240a:a76c::/32,Proxy,no-resolve
-IP6-CIDR,240a:a76e::/31,Proxy,no-resolve
-IP6-CIDR,240a:a770::/28,Proxy,no-resolve
-IP6-CIDR,240a:a780::/25,Proxy,no-resolve
+IP6-CIDR,240a:a700::/25,Proxy,no-resolve
+IP6-CIDR,240a:a780::/28,Proxy,no-resolve
+IP6-CIDR,240a:a790::/29,Proxy,no-resolve
+IP6-CIDR,240a:a798::/30,Proxy,no-resolve
+IP6-CIDR,240a:a79d::/32,Proxy,no-resolve
+IP6-CIDR,240a:a79e::/31,Proxy,no-resolve
+IP6-CIDR,240a:a7a0::/28,Proxy,no-resolve
+IP6-CIDR,240a:a7b0::/30,Proxy,no-resolve
+IP6-CIDR,240a:a7b5::/32,Proxy,no-resolve
+IP6-CIDR,240a:a7b6::/31,Proxy,no-resolve
+IP6-CIDR,240a:a7b8::/29,Proxy,no-resolve
+IP6-CIDR,240a:a7c0::/26,Proxy,no-resolve
 IP6-CIDR,240a:a800::/21,Proxy,no-resolve
 IP6-CIDR,240a:a800::/31,Proxy,no-resolve
 IP6-CIDR,240a:a804::/31,Proxy,no-resolve
@@ -125427,14 +125387,14 @@ IP6-CIDR,240a:a840::/26,Proxy,no-resolve
 IP6-CIDR,240a:a880::/25,Proxy,no-resolve
 IP6-CIDR,240a:a900::/24,Proxy,no-resolve
 IP6-CIDR,240a:aa00::/23,Proxy,no-resolve
-IP6-CIDR,240a:aa00::/25,Proxy,no-resolve
-IP6-CIDR,240a:aa80::/26,Proxy,no-resolve
-IP6-CIDR,240a:aac0::/27,Proxy,no-resolve
-IP6-CIDR,240a:aae0::/30,Proxy,no-resolve
-IP6-CIDR,240a:aae4::/32,Proxy,no-resolve
-IP6-CIDR,240a:aae6::/31,Proxy,no-resolve
-IP6-CIDR,240a:aae8::/29,Proxy,no-resolve
-IP6-CIDR,240a:aaf0::/28,Proxy,no-resolve
+IP6-CIDR,240a:aa00::/26,Proxy,no-resolve
+IP6-CIDR,240a:aa40::/27,Proxy,no-resolve
+IP6-CIDR,240a:aa60::/29,Proxy,no-resolve
+IP6-CIDR,240a:aa68::/30,Proxy,no-resolve
+IP6-CIDR,240a:aa6c::/31,Proxy,no-resolve
+IP6-CIDR,240a:aa6f::/32,Proxy,no-resolve
+IP6-CIDR,240a:aa70::/28,Proxy,no-resolve
+IP6-CIDR,240a:aa80::/25,Proxy,no-resolve
 IP6-CIDR,240a:ab00::/24,Proxy,no-resolve
 IP6-CIDR,240a:ac00::/22,Proxy,no-resolve
 IP6-CIDR,240a:c000::/20,Proxy,no-resolve

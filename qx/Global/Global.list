@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-19 00:41:36
+# UPDATED: 2026-12-20 00:42:40
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 33
-# DOMAIN-SUFFIX: 27300
+# DOMAIN-SUFFIX: 27301
 # IP-CIDR: 111
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 27459
+# TOTAL: 27460
 HOST,api.together.xyz,Proxy
 HOST,api.waqi.info,Proxy
 HOST,aqi.aqicn.org,Proxy
@@ -13264,6 +13264,7 @@ HOST-SUFFIX,itisatrap.org,Proxy
 HOST-SUFFIX,itnel.com,Proxy
 HOST-SUFFIX,itools.info,Proxy
 HOST-SUFFIX,itripto.com,Proxy
+HOST-SUFFIX,itsacg.com,Proxy
 HOST-SUFFIX,itsaol.com,Proxy
 HOST-SUFFIX,itsbetterwhenyouwinit.com,Proxy
 HOST-SUFFIX,itsfuck.com,Proxy

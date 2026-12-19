@@ -1,10 +1,10 @@
 ! NAME: Proxy
 ! AUTHOR: ruleatlas
 ! REPO: https://github.com/ruleatlas/rules
-! UPDATED: 2026-12-19 00:41:41
+! UPDATED: 2026-12-20 00:42:45
 ! DOMAIN: 1
-! DOMAIN-SUFFIX: 27050
-! TOTAL: 27051
+! DOMAIN-SUFFIX: 27051
+! TOTAL: 27052
 ||api.together.xyz^
 ||000webhost.com^
 ||01.org^
@@ -13178,6 +13178,7 @@
 ||itnel.com^
 ||itools.info^
 ||itripto.com^
+||itsacg.com^
 ||itsaol.com^
 ||itsbetterwhenyouwinit.com^
 ||itsfuck.com^

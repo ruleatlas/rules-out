@@ -1,9 +1,9 @@
 # NAME: GFW
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-19 00:41:33
-# DOMAIN-SUFFIX: 4471
-# TOTAL: 4471
+# UPDATED: 2026-12-20 00:42:38
+# DOMAIN-SUFFIX: 4474
+# TOTAL: 4474
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,0rz.tw,Proxy
 HOST-SUFFIX,1-apple.com.tw,Proxy
@@ -1137,6 +1137,7 @@ HOST-SUFFIX,eesti.ee,Proxy
 HOST-SUFFIX,eevpn.com,Proxy
 HOST-SUFFIX,efksoft.com,Proxy
 HOST-SUFFIX,efukt.com,Proxy
+HOST-SUFFIX,ehgt.org,Proxy
 HOST-SUFFIX,eic-av.com,Proxy
 HOST-SUFFIX,eireinikotaerukai.com,Proxy
 HOST-SUFFIX,eksisozluk.com,Proxy
@@ -2142,6 +2143,7 @@ HOST-SUFFIX,itch.io,Proxy
 HOST-SUFFIX,itemfix.com,Proxy
 HOST-SUFFIX,itiger.com,Proxy
 HOST-SUFFIX,itigerup.com,Proxy
+HOST-SUFFIX,itsacg.com,Proxy
 HOST-SUFFIX,itshidden.com,Proxy
 HOST-SUFFIX,itweet.net,Proxy
 HOST-SUFFIX,iuhrdf.org,Proxy
@@ -2707,6 +2709,7 @@ HOST-SUFFIX,nfsc.press,Proxy
 HOST-SUFFIX,nfscofficial.com,Proxy
 HOST-SUFFIX,nftstorage.link,Proxy
 HOST-SUFFIX,nga.mil,Proxy
+HOST-SUFFIX,nhentai.com,Proxy
 HOST-SUFFIX,nhentai.net,Proxy
 HOST-SUFFIX,nic.cz.cc,Proxy
 HOST-SUFFIX,nic.gov,Proxy
