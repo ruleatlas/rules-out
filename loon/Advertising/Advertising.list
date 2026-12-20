@@ -1,14 +1,14 @@
 # NAME: Advertising
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-17 00:37:29
+# UPDATED: 2026-12-21 00:39:36
 # DOMAIN: 89
 # DOMAIN-KEYWORD: 32
-# DOMAIN-SUFFIX: 141027
+# DOMAIN-SUFFIX: 141028
 # IP-CIDR: 325
 # URL-REGEX: 1
 # USER-AGENT: 1
-# TOTAL: 141475
+# TOTAL: 141476
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,activity-cpc.heytapimage.com
 DOMAIN,ad4.mail.ru
@@ -66809,6 +66809,7 @@ DOMAIN-SUFFIX,kurdiapygiitedder.qpon
 DOMAIN-SUFFIX,kurganpsycter.cyou
 DOMAIN-SUFFIX,kurlipush.com
 DOMAIN-SUFFIX,kurnhiafb.in
+DOMAIN-SUFFIX,kurogames-ads.com
 DOMAIN-SUFFIX,kurpjriycgiff.site
 DOMAIN-SUFFIX,kursatarak.com
 DOMAIN-SUFFIX,kurtasdemarch.com

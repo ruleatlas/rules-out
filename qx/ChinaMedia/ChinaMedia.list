@@ -1,15 +1,15 @@
 # NAME: ChinaMedia
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-17 00:38:50
+# UPDATED: 2026-12-21 00:40:59
 # DOMAIN: 71
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 250
+# DOMAIN-SUFFIX: 254
 # IP-CIDR: 55
 # IP-CIDR6: 29
 # URL-REGEX: 1
 # USER-AGENT: 35
-# TOTAL: 443
+# TOTAL: 447
 HOST,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net,Proxy
 HOST,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com,Proxy
 HOST,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com,Proxy
@@ -141,6 +141,7 @@ HOST-SUFFIX,bilicdn2.com,Proxy
 HOST-SUFFIX,bilicdn3.com,Proxy
 HOST-SUFFIX,bilicdn4.com,Proxy
 HOST-SUFFIX,bilicdn5.com,Proxy
+HOST-SUFFIX,bilicomic.com,Proxy
 HOST-SUFFIX,bilicomics.com,Proxy
 HOST-SUFFIX,biligame.cn,Proxy
 HOST-SUFFIX,biligame.co,Proxy
@@ -203,6 +204,7 @@ HOST-SUFFIX,hdslb.net,Proxy
 HOST-SUFFIX,hdslb.org,Proxy
 HOST-SUFFIX,hifuntv.com,Proxy
 HOST-SUFFIX,hitv.com,Proxy
+HOST-SUFFIX,huasheng.cn,Proxy
 HOST-SUFFIX,hunaniptv.com,Proxy
 HOST-SUFFIX,hunantv.com,Proxy
 HOST-SUFFIX,i.qq.com,Proxy
@@ -237,6 +239,7 @@ HOST-SUFFIX,le.com,Proxy
 HOST-SUFFIX,letv.com,Proxy
 HOST-SUFFIX,livechina.cn,Proxy
 HOST-SUFFIX,livechina.com,Proxy
+HOST-SUFFIX,maoer.com,Proxy
 HOST-SUFFIX,maoercdn.com,Proxy
 HOST-SUFFIX,mcbbs.net,Proxy
 HOST-SUFFIX,mgtv.com,Proxy
@@ -288,6 +291,7 @@ HOST-SUFFIX,tudou.com,Proxy
 HOST-SUFFIX,tvcc.cn,Proxy
 HOST-SUFFIX,tvcc.com.cn,Proxy
 HOST-SUFFIX,ukoo.com.cn,Proxy
+HOST-SUFFIX,updream.cn,Proxy
 HOST-SUFFIX,upos-hz-mirrorakam.akamaized.net,Proxy
 HOST-SUFFIX,uposdash-302-bilivideo.yfcdn.net,Proxy
 HOST-SUFFIX,v-56.com,Proxy

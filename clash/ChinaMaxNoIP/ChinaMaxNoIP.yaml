@@ -1,14 +1,14 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-20 00:41:56
+# UPDATED: 2026-12-21 00:40:40
 # DOMAIN: 18
 # DOMAIN-KEYWORD: 24
-# DOMAIN-SUFFIX: 108575
+# DOMAIN-SUFFIX: 108576
 # IP-CIDR: 71
 # IP-CIDR6: 33
 # PROCESS-NAME: 2
-# TOTAL: 108723
+# TOTAL: 108724
 payload:
   - DOMAIN,analytics.strava.com
   - DOMAIN,blzddist1-a.akamaihd.net
@@ -33164,6 +33164,7 @@ payload:
   - DOMAIN-SUFFIX,flash8.net
   - DOMAIN-SUFFIX,flash8f.com
   - DOMAIN-SUFFIX,flashcat.cloud
+  - DOMAIN-SUFFIX,flashduty.com
   - DOMAIN-SUFFIX,flashgame163.com
   - DOMAIN-SUFFIX,flashgene.com
   - DOMAIN-SUFFIX,flashkrypton.com

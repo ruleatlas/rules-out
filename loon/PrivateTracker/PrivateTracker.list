@@ -1,7 +1,7 @@
 # NAME: PrivateTracker
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-20 00:42:45
+# UPDATED: 2026-12-21 00:41:30
 # DOMAIN: 78
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 119
@@ -10,9 +10,7 @@ DOMAIN,004430.xyz
 DOMAIN,1337.abcvg.info
 DOMAIN,admin.52ywp.com
 DOMAIN,anime-tracker.aruku.kro.kr
-DOMAIN,archive.torrentonline.cc
 DOMAIN,bittorrent-tracker.e-n-c-r-y-p-t.net
-DOMAIN,edgev.duckdns.org
 DOMAIN,evan.im
 DOMAIN,exodus.desync.com
 DOMAIN,explodie.org
@@ -36,6 +34,7 @@ DOMAIN,t1.itrus.su
 DOMAIN,t2.itrus.su
 DOMAIN,tr.highstar.shop
 DOMAIN,tr.nyacat.pw
+DOMAIN,tr3.ysagin.top
 DOMAIN,tr4ck3r.duckdns.org
 DOMAIN,track3r.site
 DOMAIN,tracker-udp.gbitt.info
@@ -53,12 +52,13 @@ DOMAIN,tracker.dler.org
 DOMAIN,tracker.ducks.party
 DOMAIN,tracker.edkj.club
 DOMAIN,tracker.evergarden.uk
-DOMAIN,tracker.filemail.com
+DOMAIN,tracker.flatuslifir.is
 DOMAIN,tracker.fnix.net
 DOMAIN,tracker.foreverpirates.co
 DOMAIN,tracker.gcrenwp.top
 DOMAIN,tracker.gmi.gd
 DOMAIN,tracker.ilibr.org
+DOMAIN,tracker.iperson.xyz
 DOMAIN,tracker.ixuexi.click
 DOMAIN,tracker.mywaifu.best
 DOMAIN,tracker.nekomi.cn

@@ -1,9 +1,9 @@
 # NAME: ChnRoutes
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-19 00:41:30
-# IP-CIDR: 3850
-# TOTAL: 3850
+# UPDATED: 2026-12-21 00:41:19
+# IP-CIDR: 3849
+# TOTAL: 3849
 IP-CIDR,1.1.8.0/24,Proxy,no-resolve
 IP-CIDR,1.116.0.0/15,Proxy,no-resolve
 IP-CIDR,1.119.0.0/17,Proxy,no-resolve
@@ -3602,7 +3602,6 @@ IP-CIDR,45.254.64.0/20,Proxy,no-resolve
 IP-CIDR,45.254.8.0/22,Proxy,no-resolve
 IP-CIDR,45.40.192.0/18,Proxy,no-resolve
 IP-CIDR,45.61.200.0/23,Proxy,no-resolve
-IP-CIDR,45.61.226.0/24,Proxy,no-resolve
 IP-CIDR,45.65.20.0/22,Proxy,no-resolve
 IP-CIDR,45.67.223.0/24,Proxy,no-resolve
 IP-CIDR,45.81.34.0/24,Proxy,no-resolve

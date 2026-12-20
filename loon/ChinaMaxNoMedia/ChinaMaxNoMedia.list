@@ -1,14 +1,14 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-20 00:42:04
+# UPDATED: 2026-12-21 00:40:48
 # DOMAIN: 14
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 108434
-# IP-CIDR: 12937
-# IP-CIDR6: 5815
+# DOMAIN-SUFFIX: 108433
+# IP-CIDR: 12943
+# IP-CIDR6: 5787
 # USER-AGENT: 27
-# TOTAL: 127249
+# TOTAL: 127226
 DOMAIN,analytics.strava.com
 DOMAIN,blzddist1-a.akamaihd.net
 DOMAIN,cdn.angruo.com
@@ -14487,7 +14487,6 @@ DOMAIN-SUFFIX,bilibili.li
 DOMAIN-SUFFIX,bilibili996.com
 DOMAIN-SUFFIX,bilibilihelper.com
 DOMAIN-SUFFIX,bilibilitoy.com
-DOMAIN-SUFFIX,bilicomic.com
 DOMAIN-SUFFIX,biligx.com
 DOMAIN-SUFFIX,bilimanga.net
 DOMAIN-SUFFIX,bilinl.com
@@ -33098,6 +33097,7 @@ DOMAIN-SUFFIX,flaredup.com
 DOMAIN-SUFFIX,flash8.net
 DOMAIN-SUFFIX,flash8f.com
 DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flashgame163.com
 DOMAIN-SUFFIX,flashgene.com
 DOMAIN-SUFFIX,flashkrypton.com
@@ -61620,7 +61620,6 @@ DOMAIN-SUFFIX,maobugames.com
 DOMAIN-SUFFIX,maodou.com
 DOMAIN-SUFFIX,maodouapp.com
 DOMAIN-SUFFIX,maodouketang.com
-DOMAIN-SUFFIX,maoer.com
 DOMAIN-SUFFIX,maoflag.net
 DOMAIN-SUFFIX,maogang.com
 DOMAIN-SUFFIX,maogepingbeauty.com
@@ -115756,6 +115755,7 @@ IP-CIDR,168.160.152.0/24,no-resolve
 IP-CIDR,168.160.158.0/23,no-resolve
 IP-CIDR,168.160.160.0/21,no-resolve
 IP-CIDR,168.160.168.0/24,no-resolve
+IP-CIDR,168.76.254.0/24,no-resolve
 IP-CIDR,17.127.128.0/23,no-resolve
 IP-CIDR,17.127.130.0/24,no-resolve
 IP-CIDR,17.235.160.0/20,no-resolve
@@ -116477,6 +116477,8 @@ IP-CIDR,202.111.230.0/24,no-resolve
 IP-CIDR,202.111.240.0/23,no-resolve
 IP-CIDR,202.111.242.0/24,no-resolve
 IP-CIDR,202.111.244.0/22,no-resolve
+IP-CIDR,202.111.244.0/24,no-resolve
+IP-CIDR,202.111.246.0/23,no-resolve
 IP-CIDR,202.111.248.0/24,no-resolve
 IP-CIDR,202.111.32.0/24,no-resolve
 IP-CIDR,202.111.33.0/25,no-resolve
@@ -119283,10 +119285,13 @@ IP-CIDR,222.126.174.144/28,no-resolve
 IP-CIDR,222.126.174.40/29,no-resolve
 IP-CIDR,222.126.174.76/30,no-resolve
 IP-CIDR,222.126.174.88/29,no-resolve
+IP-CIDR,222.126.175.0/24,no-resolve
+IP-CIDR,222.126.176.0/20,no-resolve
 IP-CIDR,222.126.176.0/29,no-resolve
 IP-CIDR,222.126.178.0/23,no-resolve
 IP-CIDR,222.126.180.0/22,no-resolve
 IP-CIDR,222.126.184.0/21,no-resolve
+IP-CIDR,222.126.192.0/18,no-resolve
 IP-CIDR,222.126.192.0/21,no-resolve
 IP-CIDR,222.126.200.100/30,no-resolve
 IP-CIDR,222.126.200.104/29,no-resolve
@@ -125342,35 +125347,16 @@ IP-CIDR6,240a:a080::/25,no-resolve
 IP-CIDR6,240a:a100::/24,no-resolve
 IP-CIDR6,240a:a200::/23,no-resolve
 IP-CIDR6,240a:a400::/22,no-resolve
-IP-CIDR6,240a:a400::/24,no-resolve
-IP-CIDR6,240a:a500::/26,no-resolve
-IP-CIDR6,240a:a540::/27,no-resolve
-IP-CIDR6,240a:a561::/32,no-resolve
-IP-CIDR6,240a:a562::/31,no-resolve
-IP-CIDR6,240a:a564::/30,no-resolve
-IP-CIDR6,240a:a568::/29,no-resolve
-IP-CIDR6,240a:a570::/28,no-resolve
-IP-CIDR6,240a:a580::/25,no-resolve
-IP-CIDR6,240a:a600::/25,no-resolve
-IP-CIDR6,240a:a680::/27,no-resolve
-IP-CIDR6,240a:a6a0::/32,no-resolve
-IP-CIDR6,240a:a6a2::/31,no-resolve
-IP-CIDR6,240a:a6a4::/30,no-resolve
-IP-CIDR6,240a:a6a8::/29,no-resolve
-IP-CIDR6,240a:a6b0::/28,no-resolve
-IP-CIDR6,240a:a6c0::/26,no-resolve
-IP-CIDR6,240a:a700::/25,no-resolve
-IP-CIDR6,240a:a780::/28,no-resolve
-IP-CIDR6,240a:a790::/29,no-resolve
-IP-CIDR6,240a:a798::/30,no-resolve
-IP-CIDR6,240a:a79d::/32,no-resolve
-IP-CIDR6,240a:a79e::/31,no-resolve
-IP-CIDR6,240a:a7a0::/28,no-resolve
-IP-CIDR6,240a:a7b0::/30,no-resolve
-IP-CIDR6,240a:a7b5::/32,no-resolve
-IP-CIDR6,240a:a7b6::/31,no-resolve
-IP-CIDR6,240a:a7b8::/29,no-resolve
-IP-CIDR6,240a:a7c0::/26,no-resolve
+IP-CIDR6,240a:a400::/27,no-resolve
+IP-CIDR6,240a:a420::/28,no-resolve
+IP-CIDR6,240a:a430::/29,no-resolve
+IP-CIDR6,240a:a438::/31,no-resolve
+IP-CIDR6,240a:a43a::/32,no-resolve
+IP-CIDR6,240a:a43c::/30,no-resolve
+IP-CIDR6,240a:a440::/26,no-resolve
+IP-CIDR6,240a:a480::/25,no-resolve
+IP-CIDR6,240a:a500::/24,no-resolve
+IP-CIDR6,240a:a600::/23,no-resolve
 IP-CIDR6,240a:a800::/21,no-resolve
 IP-CIDR6,240a:a800::/31,no-resolve
 IP-CIDR6,240a:a804::/31,no-resolve
@@ -125387,15 +125373,6 @@ IP-CIDR6,240a:a840::/26,no-resolve
 IP-CIDR6,240a:a880::/25,no-resolve
 IP-CIDR6,240a:a900::/24,no-resolve
 IP-CIDR6,240a:aa00::/23,no-resolve
-IP-CIDR6,240a:aa00::/26,no-resolve
-IP-CIDR6,240a:aa40::/27,no-resolve
-IP-CIDR6,240a:aa60::/29,no-resolve
-IP-CIDR6,240a:aa68::/30,no-resolve
-IP-CIDR6,240a:aa6c::/31,no-resolve
-IP-CIDR6,240a:aa6f::/32,no-resolve
-IP-CIDR6,240a:aa70::/28,no-resolve
-IP-CIDR6,240a:aa80::/25,no-resolve
-IP-CIDR6,240a:ab00::/24,no-resolve
 IP-CIDR6,240a:ac00::/22,no-resolve
 IP-CIDR6,240a:c000::/20,no-resolve
 IP-CIDR6,240b:2000::/22,no-resolve

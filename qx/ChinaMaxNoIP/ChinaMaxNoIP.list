@@ -1,15 +1,15 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-20 00:41:56
+# UPDATED: 2026-12-21 00:40:40
 # DOMAIN: 18
 # DOMAIN-KEYWORD: 24
-# DOMAIN-SUFFIX: 108575
+# DOMAIN-SUFFIX: 108576
 # IP-CIDR: 71
 # IP-CIDR6: 33
 # URL-REGEX: 1
 # USER-AGENT: 62
-# TOTAL: 108784
+# TOTAL: 108785
 HOST,analytics.strava.com,Proxy
 HOST,blzddist1-a.akamaihd.net,Proxy
 HOST,cdn.angruo.com,Proxy
@@ -33164,6 +33164,7 @@ HOST-SUFFIX,flaredup.com,Proxy
 HOST-SUFFIX,flash8.net,Proxy
 HOST-SUFFIX,flash8f.com,Proxy
 HOST-SUFFIX,flashcat.cloud,Proxy
+HOST-SUFFIX,flashduty.com,Proxy
 HOST-SUFFIX,flashgame163.com,Proxy
 HOST-SUFFIX,flashgene.com,Proxy
 HOST-SUFFIX,flashkrypton.com,Proxy

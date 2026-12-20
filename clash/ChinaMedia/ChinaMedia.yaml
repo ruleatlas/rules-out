@@ -1,14 +1,14 @@
 # NAME: ChinaMedia
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-17 00:38:50
+# UPDATED: 2026-12-21 00:40:59
 # DOMAIN: 71
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 250
+# DOMAIN-SUFFIX: 254
 # IP-CIDR: 55
 # IP-CIDR6: 29
 # PROCESS-NAME: 2
-# TOTAL: 409
+# TOTAL: 413
 payload:
   - DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
   - DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -141,6 +141,7 @@ payload:
   - DOMAIN-SUFFIX,bilicdn3.com
   - DOMAIN-SUFFIX,bilicdn4.com
   - DOMAIN-SUFFIX,bilicdn5.com
+  - DOMAIN-SUFFIX,bilicomic.com
   - DOMAIN-SUFFIX,bilicomics.com
   - DOMAIN-SUFFIX,biligame.cn
   - DOMAIN-SUFFIX,biligame.co
@@ -203,6 +204,7 @@ payload:
   - DOMAIN-SUFFIX,hdslb.org
   - DOMAIN-SUFFIX,hifuntv.com
   - DOMAIN-SUFFIX,hitv.com
+  - DOMAIN-SUFFIX,huasheng.cn
   - DOMAIN-SUFFIX,hunaniptv.com
   - DOMAIN-SUFFIX,hunantv.com
   - DOMAIN-SUFFIX,i.qq.com
@@ -237,6 +239,7 @@ payload:
   - DOMAIN-SUFFIX,letv.com
   - DOMAIN-SUFFIX,livechina.cn
   - DOMAIN-SUFFIX,livechina.com
+  - DOMAIN-SUFFIX,maoer.com
   - DOMAIN-SUFFIX,maoercdn.com
   - DOMAIN-SUFFIX,mcbbs.net
   - DOMAIN-SUFFIX,mgtv.com
@@ -288,6 +291,7 @@ payload:
   - DOMAIN-SUFFIX,tvcc.cn
   - DOMAIN-SUFFIX,tvcc.com.cn
   - DOMAIN-SUFFIX,ukoo.com.cn
+  - DOMAIN-SUFFIX,updream.cn
   - DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
   - DOMAIN-SUFFIX,uposdash-302-bilivideo.yfcdn.net
   - DOMAIN-SUFFIX,v-56.com

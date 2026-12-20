@@ -1,10 +1,10 @@
 ! NAME: ChinaMaxNoIP
 ! AUTHOR: ruleatlas
 ! REPO: https://github.com/ruleatlas/rules
-! UPDATED: 2026-12-20 00:41:56
+! UPDATED: 2026-12-21 00:40:40
 ! DOMAIN: 18
-! DOMAIN-SUFFIX: 108575
-! TOTAL: 108593
+! DOMAIN-SUFFIX: 108576
+! TOTAL: 108594
 ||analytics.strava.com^
 ||blzddist1-a.akamaihd.net^
 ||cdn.angruo.com^
@@ -33159,6 +33159,7 @@
 ||flash8.net^
 ||flash8f.com^
 ||flashcat.cloud^
+||flashduty.com^
 ||flashgame163.com^
 ||flashgene.com^
 ||flashkrypton.com^
