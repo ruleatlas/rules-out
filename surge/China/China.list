@@ -1,15 +1,15 @@
 # NAME: China
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-21 00:40:19
+# UPDATED: 2026-12-22 00:40:03
 # DOMAIN-KEYWORD: 24
 # DOMAIN-SUFFIX: 50
-# IP-CIDR: 12996
-# IP-CIDR6: 5816
+# IP-CIDR: 12990
+# IP-CIDR6: 5824
 # PROCESS-NAME: 2
 # URL-REGEX: 1
 # USER-AGENT: 62
-# TOTAL: 18951
+# TOTAL: 18953
 DOMAIN-SUFFIX,alibaba
 DOMAIN-SUFFIX,alipay
 DOMAIN-SUFFIX,anquan
@@ -7384,7 +7384,6 @@ IP-CIDR,168.160.152.0/24,no-resolve
 IP-CIDR,168.160.158.0/23,no-resolve
 IP-CIDR,168.160.160.0/21,no-resolve
 IP-CIDR,168.160.168.0/24,no-resolve
-IP-CIDR,168.76.254.0/24,no-resolve
 IP-CIDR,17.127.128.0/23,no-resolve
 IP-CIDR,17.127.130.0/24,no-resolve
 IP-CIDR,17.235.160.0/20,no-resolve
@@ -8107,8 +8106,6 @@ IP-CIDR,202.111.230.0/24,no-resolve
 IP-CIDR,202.111.240.0/23,no-resolve
 IP-CIDR,202.111.242.0/24,no-resolve
 IP-CIDR,202.111.244.0/22,no-resolve
-IP-CIDR,202.111.244.0/24,no-resolve
-IP-CIDR,202.111.246.0/23,no-resolve
 IP-CIDR,202.111.248.0/24,no-resolve
 IP-CIDR,202.111.32.0/24,no-resolve
 IP-CIDR,202.111.33.0/25,no-resolve
@@ -10925,13 +10922,10 @@ IP-CIDR,222.126.174.144/28,no-resolve
 IP-CIDR,222.126.174.40/29,no-resolve
 IP-CIDR,222.126.174.76/30,no-resolve
 IP-CIDR,222.126.174.88/29,no-resolve
-IP-CIDR,222.126.175.0/24,no-resolve
-IP-CIDR,222.126.176.0/20,no-resolve
 IP-CIDR,222.126.176.0/29,no-resolve
 IP-CIDR,222.126.178.0/23,no-resolve
 IP-CIDR,222.126.180.0/22,no-resolve
 IP-CIDR,222.126.184.0/21,no-resolve
-IP-CIDR,222.126.192.0/18,no-resolve
 IP-CIDR,222.126.192.0/21,no-resolve
 IP-CIDR,222.126.200.100/30,no-resolve
 IP-CIDR,222.126.200.104/29,no-resolve
@@ -17006,16 +17000,24 @@ IP-CIDR6,240a:a080::/25,no-resolve
 IP-CIDR6,240a:a100::/24,no-resolve
 IP-CIDR6,240a:a200::/23,no-resolve
 IP-CIDR6,240a:a400::/22,no-resolve
-IP-CIDR6,240a:a400::/27,no-resolve
-IP-CIDR6,240a:a420::/28,no-resolve
-IP-CIDR6,240a:a430::/29,no-resolve
-IP-CIDR6,240a:a438::/31,no-resolve
-IP-CIDR6,240a:a43a::/32,no-resolve
-IP-CIDR6,240a:a43c::/30,no-resolve
-IP-CIDR6,240a:a440::/26,no-resolve
-IP-CIDR6,240a:a480::/25,no-resolve
-IP-CIDR6,240a:a500::/24,no-resolve
-IP-CIDR6,240a:a600::/23,no-resolve
+IP-CIDR6,240a:a400::/24,no-resolve
+IP-CIDR6,240a:a500::/25,no-resolve
+IP-CIDR6,240a:a580::/27,no-resolve
+IP-CIDR6,240a:a5a0::/28,no-resolve
+IP-CIDR6,240a:a5b0::/29,no-resolve
+IP-CIDR6,240a:a5b8::/30,no-resolve
+IP-CIDR6,240a:a5bc::/31,no-resolve
+IP-CIDR6,240a:a5be::/32,no-resolve
+IP-CIDR6,240a:a5c0::/26,no-resolve
+IP-CIDR6,240a:a600::/24,no-resolve
+IP-CIDR6,240a:a700::/25,no-resolve
+IP-CIDR6,240a:a780::/27,no-resolve
+IP-CIDR6,240a:a7a0::/28,no-resolve
+IP-CIDR6,240a:a7b0::/29,no-resolve
+IP-CIDR6,240a:a7b8::/30,no-resolve
+IP-CIDR6,240a:a7bd::/32,no-resolve
+IP-CIDR6,240a:a7be::/31,no-resolve
+IP-CIDR6,240a:a7c0::/26,no-resolve
 IP-CIDR6,240a:a800::/21,no-resolve
 IP-CIDR6,240a:a800::/31,no-resolve
 IP-CIDR6,240a:a804::/31,no-resolve

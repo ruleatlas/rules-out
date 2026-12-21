@@ -1,15 +1,16 @@
 # NAME: PrivateTracker
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-21 00:41:30
-# DOMAIN: 78
+# UPDATED: 2026-12-22 00:41:14
+# DOMAIN: 77
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 119
-# TOTAL: 200
+# TOTAL: 199
 HOST,004430.xyz,Proxy
 HOST,1337.abcvg.info,Proxy
 HOST,admin.52ywp.com,Proxy
 HOST,anime-tracker.aruku.kro.kr,Proxy
+HOST,archive.torrentonline.cc,Proxy
 HOST,bittorrent-tracker.e-n-c-r-y-p-t.net,Proxy
 HOST,evan.im,Proxy
 HOST,exodus.desync.com,Proxy
@@ -52,13 +53,12 @@ HOST,tracker.dler.org,Proxy
 HOST,tracker.ducks.party,Proxy
 HOST,tracker.edkj.club,Proxy
 HOST,tracker.evergarden.uk,Proxy
-HOST,tracker.flatuslifir.is,Proxy
+HOST,tracker.filemail.com,Proxy
 HOST,tracker.fnix.net,Proxy
 HOST,tracker.foreverpirates.co,Proxy
 HOST,tracker.gcrenwp.top,Proxy
 HOST,tracker.gmi.gd,Proxy
 HOST,tracker.ilibr.org,Proxy
-HOST,tracker.iperson.xyz,Proxy
 HOST,tracker.ixuexi.click,Proxy
 HOST,tracker.mywaifu.best,Proxy
 HOST,tracker.nekomi.cn,Proxy
@@ -77,7 +77,6 @@ HOST,tracker.startwork.cv,Proxy
 HOST,tracker.t-rb.org,Proxy
 HOST,tracker.theoks.net,Proxy
 HOST,tracker.torrent.eu.org,Proxy
-HOST,tracker.torrents.observer,Proxy
 HOST,tracker.tryhackx.org,Proxy
 HOST,tracker.wildkat.net,Proxy
 HOST,tracker.zhuqiy.com,Proxy
