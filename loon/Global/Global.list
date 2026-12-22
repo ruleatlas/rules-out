@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-22 00:41:09
+# UPDATED: 2026-12-23 00:39:36
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 33
-# DOMAIN-SUFFIX: 27342
+# DOMAIN-SUFFIX: 27343
 # IP-CIDR: 111
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 27501
+# TOTAL: 27502
 DOMAIN,api.together.xyz
 DOMAIN,api.waqi.info
 DOMAIN,aqi.aqicn.org
@@ -24845,6 +24845,7 @@ DOMAIN-SUFFIX,vodafoneziggo.nl
 DOMAIN-SUFFIX,voicettank.org
 DOMAIN-SUFFIX,vokevr.com
 DOMAIN-SUFFIX,vol.moe
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,volvo
 DOMAIN-SUFFIX,volvo-truck.nl
 DOMAIN-SUFFIX,volvo.com

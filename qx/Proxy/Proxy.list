@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-22 00:41:14
+# UPDATED: 2026-12-23 00:39:42
 # DOMAIN: 1
 # DOMAIN-KEYWORD: 29
-# DOMAIN-SUFFIX: 27092
+# DOMAIN-SUFFIX: 27093
 # IP-CIDR: 80
 # IP-CIDR6: 3
-# TOTAL: 27205
+# TOTAL: 27206
 HOST,api.together.xyz,Proxy
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -24601,6 +24601,7 @@ HOST-SUFFIX,vodafoneziggo.nl,Proxy
 HOST-SUFFIX,voicettank.org,Proxy
 HOST-SUFFIX,vokevr.com,Proxy
 HOST-SUFFIX,vol.moe,Proxy
+HOST-SUFFIX,volna.top,Proxy
 HOST-SUFFIX,volvo,Proxy
 HOST-SUFFIX,volvo-truck.nl,Proxy
 HOST-SUFFIX,volvo.com,Proxy
