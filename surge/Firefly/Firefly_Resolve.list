@@ -1,14 +1,14 @@
 # NAME: Firefly
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-17 00:39:13
-# DOMAIN-KEYWORD: 20
+# UPDATED: 2026-12-24 00:36:48
+# DOMAIN-KEYWORD: 21
 # DOMAIN-SUFFIX: 120
 # IP-CIDR: 1956
 # IP-CIDR6: 304
 # PROCESS-NAME: 48
 # USER-AGENT: 32
-# TOTAL: 2480
+# TOTAL: 2481
 DOMAIN-SUFFIX,aavbook
 DOMAIN-SUFFIX,adult
 DOMAIN-SUFFIX,alibaba
@@ -137,6 +137,7 @@ DOMAIN-KEYWORD,bbcfmt
 DOMAIN-KEYWORD,bskyb
 DOMAIN-KEYWORD,dualstack.apiproxy-
 DOMAIN-KEYWORD,dualstack.ichnaea-web-
+DOMAIN-KEYWORD,googleads
 DOMAIN-KEYWORD,japonx
 DOMAIN-KEYWORD,japronx
 DOMAIN-KEYWORD,jooxweb-api
