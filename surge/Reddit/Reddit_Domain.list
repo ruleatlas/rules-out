@@ -1,9 +1,9 @@
 # NAME: Reddit
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:36:02
-# DOMAIN-SUFFIX: 12
-# TOTAL: 12
+# UPDATED: 2026-12-25 00:38:06
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
 .redd.it
 .reddit.app.link
 .reddit.com
@@ -16,3 +16,4 @@
 .redditspace.com
 .redditstatic.com
 .redditstatus.com
+.reddituploads.com

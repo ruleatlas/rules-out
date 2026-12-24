@@ -1,15 +1,16 @@
 # NAME: PrivateTracker
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-24 00:36:55
-# DOMAIN: 75
+# UPDATED: 2026-12-25 00:38:04
+# DOMAIN: 76
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 119
-# TOTAL: 197
+# TOTAL: 198
 HOST,1337.abcvg.info,Proxy
 HOST,admin.52ywp.com,Proxy
 HOST,archive.torrentonline.cc,Proxy
 HOST,bittorrent-tracker.e-n-c-r-y-p-t.net,Proxy
+HOST,edgev.duckdns.org,Proxy
 HOST,evan.im,Proxy
 HOST,exodus.desync.com,Proxy
 HOST,explodie.org,Proxy
@@ -33,7 +34,6 @@ HOST,t1.itrus.su,Proxy
 HOST,t2.itrus.su,Proxy
 HOST,tr.highstar.shop,Proxy
 HOST,tr.nyacat.pw,Proxy
-HOST,tr3.ysagin.top,Proxy
 HOST,tr4ck3r.duckdns.org,Proxy
 HOST,track3r.site,Proxy
 HOST,tracker-udp.gbitt.info,Proxy
@@ -41,6 +41,7 @@ HOST,tracker.23794.top,Proxy
 HOST,tracker.7471.top,Proxy
 HOST,tracker.aburaya.live,Proxy
 HOST,tracker.bittor.pw,Proxy
+HOST,tracker.bluefrog.pw,Proxy
 HOST,tracker.bunk.im,Proxy
 HOST,tracker.cn.nyaa.net,Proxy
 HOST,tracker.corpscorp.online,Proxy
@@ -51,12 +52,12 @@ HOST,tracker.ducks.party,Proxy
 HOST,tracker.edkj.club,Proxy
 HOST,tracker.evergarden.uk,Proxy
 HOST,tracker.filemail.com,Proxy
+HOST,tracker.flatuslifir.is,Proxy
 HOST,tracker.fnix.net,Proxy
 HOST,tracker.foreverpirates.co,Proxy
 HOST,tracker.gcrenwp.top,Proxy
 HOST,tracker.gmi.gd,Proxy
 HOST,tracker.ilibr.org,Proxy
-HOST,tracker.iperson.xyz,Proxy
 HOST,tracker.ixuexi.click,Proxy
 HOST,tracker.mywaifu.best,Proxy
 HOST,tracker.nyaa.net,Proxy

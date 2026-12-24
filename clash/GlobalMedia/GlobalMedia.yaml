@@ -1,14 +1,14 @@
 # NAME: GlobalMedia
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-17 00:39:17
-# DOMAIN: 32
+# UPDATED: 2026-12-25 00:38:01
+# DOMAIN: 38
 # DOMAIN-KEYWORD: 31
 # DOMAIN-SUFFIX: 1485
 # IP-CIDR: 1990
 # IP-CIDR6: 201
 # PROCESS-NAME: 25
-# TOTAL: 3764
+# TOTAL: 3770
 payload:
   - DOMAIN,akmcdnoversea-tw.inter.ptqy.gitv.tv
   - DOMAIN,api.okzy.tv
@@ -30,16 +30,22 @@ payload:
   - DOMAIN,hulu.com.c.footprint.net
   - DOMAIN,hulu.map.fastly.net
   - DOMAIN,images-daznservices-com.cdn.ampproject.org
+  - DOMAIN,images-eu.ssl-images-amazon.com
+  - DOMAIN,images-fe.ssl-images-amazon.com
+  - DOMAIN,images-na.ssl-images-amazon.com
   - DOMAIN,itvpnpmobile-a.akamaihd.net
   - DOMAIN,ktpx.amazon.com
   - DOMAIN,lf16-effectcdn.byteeffecttos-g.com
   - DOMAIN,lf16-pkgcdn.pitaya-clientai.com
+  - DOMAIN,msh.amazon.co.uk
   - DOMAIN,np-edge.itunes.apple.com
   - DOMAIN,ocvideo.apple.com
+  - DOMAIN,prod.service.minerva.devices.a2z.com
   - DOMAIN,rpg.pic-imges.com
   - DOMAIN,rthklive2-lh.akamaihd.net
   - DOMAIN,sky.com.ssl.d1.sc.omtrdc.net
   - DOMAIN,spotify.map.fastlylb.net
+  - DOMAIN,static.siege-amazon.com
   - DOMAIN,trae-api-sg.mchost.guru
   - DOMAIN,uts-api.itunes.apple.com
   - DOMAIN-SUFFIX,112263.com

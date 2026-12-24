@@ -1,15 +1,15 @@
 # NAME: GlobalMedia
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-17 00:39:17
-# DOMAIN: 32
+# UPDATED: 2026-12-25 00:38:01
+# DOMAIN: 38
 # DOMAIN-KEYWORD: 31
 # DOMAIN-SUFFIX: 1485
 # IP-CIDR: 1990
 # IP-CIDR6: 201
 # URL-REGEX: 1
 # USER-AGENT: 69
-# TOTAL: 3809
+# TOTAL: 3815
 HOST,akmcdnoversea-tw.inter.ptqy.gitv.tv,Proxy
 HOST,api.okzy.tv,Proxy
 HOST,apm-misaka.biliapi.net,Proxy
@@ -30,16 +30,22 @@ HOST,hamifans.emome.net,Proxy
 HOST,hulu.com.c.footprint.net,Proxy
 HOST,hulu.map.fastly.net,Proxy
 HOST,images-daznservices-com.cdn.ampproject.org,Proxy
+HOST,images-eu.ssl-images-amazon.com,Proxy
+HOST,images-fe.ssl-images-amazon.com,Proxy
+HOST,images-na.ssl-images-amazon.com,Proxy
 HOST,itvpnpmobile-a.akamaihd.net,Proxy
 HOST,ktpx.amazon.com,Proxy
 HOST,lf16-effectcdn.byteeffecttos-g.com,Proxy
 HOST,lf16-pkgcdn.pitaya-clientai.com,Proxy
+HOST,msh.amazon.co.uk,Proxy
 HOST,np-edge.itunes.apple.com,Proxy
 HOST,ocvideo.apple.com,Proxy
+HOST,prod.service.minerva.devices.a2z.com,Proxy
 HOST,rpg.pic-imges.com,Proxy
 HOST,rthklive2-lh.akamaihd.net,Proxy
 HOST,sky.com.ssl.d1.sc.omtrdc.net,Proxy
 HOST,spotify.map.fastlylb.net,Proxy
+HOST,static.siege-amazon.com,Proxy
 HOST,trae-api-sg.mchost.guru,Proxy
 HOST,uts-api.itunes.apple.com,Proxy
 HOST-SUFFIX,112263.com,Proxy
