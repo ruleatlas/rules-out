@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-23 00:39:36
+# UPDATED: 2026-12-26 00:35:15
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 33
-# DOMAIN-SUFFIX: 27343
+# DOMAIN-SUFFIX: 27348
 # IP-CIDR: 111
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 27502
+# TOTAL: 27507
 HOST,api.together.xyz,Proxy
 HOST,api.waqi.info,Proxy
 HOST,aqi.aqicn.org,Proxy
@@ -3658,6 +3658,7 @@ HOST-SUFFIX,binance.org,Proxy
 HOST-SUFFIX,binance.vision,Proxy
 HOST-SUFFIX,binanceapi.com,Proxy
 HOST-SUFFIX,binancecnt.com,Proxy
+HOST-SUFFIX,binancefuture.com,Proxy
 HOST-SUFFIX,binanceru.net,Proxy
 HOST-SUFFIX,binancezh.be,Proxy
 HOST-SUFFIX,binancezh.biz,Proxy
@@ -6664,6 +6665,7 @@ HOST-SUFFIX,delltechcenter.com,Proxy
 HOST-SUFFIX,delltechnologies.com,Proxy
 HOST-SUFFIX,delltechnologiescapital.com,Proxy
 HOST-SUFFIX,delltechnologiesworld.com,Proxy
+HOST-SUFFIX,delta-dubbing.online,Proxy
 HOST-SUFFIX,deltacredit.ru,Proxy
 HOST-SUFFIX,delvenetworks.com,Proxy
 HOST-SUFFIX,demandware.com,Proxy
@@ -20025,6 +20027,7 @@ HOST-SUFFIX,redditmedia.com,Proxy
 HOST-SUFFIX,redditspace.com,Proxy
 HOST-SUFFIX,redditstatic.com,Proxy
 HOST-SUFFIX,redditstatus.com,Proxy
+HOST-SUFFIX,reddituploads.com,Proxy
 HOST-SUFFIX,redfaptube.com,Proxy
 HOST-SUFFIX,redgifs.com,Proxy
 HOST-SUFFIX,redhat.com,Proxy
@@ -24326,6 +24329,7 @@ HOST-SUFFIX,veoh.com,Proxy
 HOST-SUFFIX,veporn.com,Proxy
 HOST-SUFFIX,vepornhd.club,Proxy
 HOST-SUFFIX,veporno.net,Proxy
+HOST-SUFFIX,vercel-analytics.com,Proxy
 HOST-SUFFIX,vercel-dns.com,Proxy
 HOST-SUFFIX,vercel-insights.com,Proxy
 HOST-SUFFIX,vercel-status.com,Proxy
@@ -24335,6 +24339,7 @@ HOST-SUFFIX,vercel.blog,Proxy
 HOST-SUFFIX,vercel.com,Proxy
 HOST-SUFFIX,vercel.dev,Proxy
 HOST-SUFFIX,vercel.events,Proxy
+HOST-SUFFIX,vercel.link,Proxy
 HOST-SUFFIX,vercel.live,Proxy
 HOST-SUFFIX,vercel.pub,Proxy
 HOST-SUFFIX,vercel.sh,Proxy
