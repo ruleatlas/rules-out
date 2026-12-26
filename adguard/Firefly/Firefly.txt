@@ -1,10 +1,10 @@
 ! NAME: Firefly
 ! AUTHOR: ruleatlas
 ! REPO: https://github.com/ruleatlas/rules
-! UPDATED: 2026-12-25 00:37:57
+! UPDATED: 2026-12-27 00:38:16
 ! DOMAIN: 26
-! DOMAIN-SUFFIX: 34605
-! TOTAL: 34631
+! DOMAIN-SUFFIX: 34606
+! TOTAL: 34632
 ||apps5.oingo.com^
 ||avail.googleflights.net^
 ||browser-intake-datadoghq.com^
@@ -1961,6 +1961,7 @@
 ||ai-sdk.dev^
 ||ai-wen.net^
 ||ai.com^
+||ai.dev^
 ||ai.studio^
 ||aiaa.org^
 ||aianno.cn^

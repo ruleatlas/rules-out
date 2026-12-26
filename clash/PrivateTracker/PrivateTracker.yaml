@@ -1,11 +1,11 @@
 # NAME: PrivateTracker
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-26 00:35:20
-# DOMAIN: 77
+# UPDATED: 2026-12-27 00:38:24
+# DOMAIN: 78
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 119
-# TOTAL: 199
+# TOTAL: 200
 payload:
   - DOMAIN,004430.xyz
   - DOMAIN,1337.abcvg.info
@@ -14,10 +14,10 @@ payload:
   - DOMAIN,bittorrent-tracker.e-n-c-r-y-p-t.net
   - DOMAIN,edgev.duckdns.org
   - DOMAIN,evan.im
+  - DOMAIN,exodus.desync.com
   - DOMAIN,explodie.org
   - DOMAIN,ht.therarbg.to
   - DOMAIN,ipv4announce.sktorrent.eu
-  - DOMAIN,kolankoalastree.newtrackon.co.nz
   - DOMAIN,mail.segso.net
   - DOMAIN,martin-gebhardt.eu
   - DOMAIN,ns575949.ip-51-222-82.net
@@ -53,6 +53,7 @@ payload:
   - DOMAIN,tracker.ducks.party
   - DOMAIN,tracker.edkj.club
   - DOMAIN,tracker.evergarden.uk
+  - DOMAIN,tracker.filemail.com
   - DOMAIN,tracker.fnix.net
   - DOMAIN,tracker.foreverpirates.co
   - DOMAIN,tracker.gcrenwp.top

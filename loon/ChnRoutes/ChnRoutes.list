@@ -1,9 +1,9 @@
 # NAME: ChnRoutes
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-26 00:35:09
-# IP-CIDR: 3847
-# TOTAL: 3847
+# UPDATED: 2026-12-27 00:38:13
+# IP-CIDR: 3860
+# TOTAL: 3860
 IP-CIDR,1.1.8.0/24,no-resolve
 IP-CIDR,1.116.0.0/15,no-resolve
 IP-CIDR,1.119.0.0/17,no-resolve
@@ -414,6 +414,7 @@ IP-CIDR,103.234.20.0/22,no-resolve
 IP-CIDR,103.234.56.0/22,no-resolve
 IP-CIDR,103.235.102.0/23,no-resolve
 IP-CIDR,103.235.136.0/22,no-resolve
+IP-CIDR,103.235.144.0/24,no-resolve
 IP-CIDR,103.235.220.0/22,no-resolve
 IP-CIDR,103.235.224.0/20,no-resolve
 IP-CIDR,103.235.244.0/22,no-resolve
@@ -964,7 +965,11 @@ IP-CIDR,113.47.96.0/21,no-resolve
 IP-CIDR,113.48.127.0/24,no-resolve
 IP-CIDR,113.48.224.0/20,no-resolve
 IP-CIDR,113.48.48.0/20,no-resolve
-IP-CIDR,113.49.0.0/20,no-resolve
+IP-CIDR,113.49.0.0/19,no-resolve
+IP-CIDR,113.50.0.0/20,no-resolve
+IP-CIDR,113.50.32.0/24,no-resolve
+IP-CIDR,113.50.48.0/20,no-resolve
+IP-CIDR,113.50.64.0/20,no-resolve
 IP-CIDR,113.54.0.0/15,no-resolve
 IP-CIDR,113.56.0.0/15,no-resolve
 IP-CIDR,113.58.0.0/16,no-resolve
@@ -1370,7 +1375,11 @@ IP-CIDR,118.26.68.0/23,no-resolve
 IP-CIDR,118.26.72.0/22,no-resolve
 IP-CIDR,118.26.96.0/21,no-resolve
 IP-CIDR,118.31.0.0/16,no-resolve
+IP-CIDR,118.64.0.0/21,no-resolve
+IP-CIDR,118.64.248.0/21,no-resolve
+IP-CIDR,118.65.0.0/21,no-resolve
 IP-CIDR,118.66.112.0/23,no-resolve
+IP-CIDR,118.66.184.0/24,no-resolve
 IP-CIDR,118.66.224.0/20,no-resolve
 IP-CIDR,118.66.248.0/21,no-resolve
 IP-CIDR,118.72.0.0/13,no-resolve
@@ -1570,6 +1579,7 @@ IP-CIDR,121.248.0.0/14,no-resolve
 IP-CIDR,121.255.0.0/16,no-resolve
 IP-CIDR,121.32.0.0/14,no-resolve
 IP-CIDR,121.36.0.0/15,no-resolve
+IP-CIDR,121.39.255.0/24,no-resolve
 IP-CIDR,121.4.0.0/15,no-resolve
 IP-CIDR,121.40.0.0/14,no-resolve
 IP-CIDR,121.46.0.0/20,no-resolve
@@ -2074,6 +2084,7 @@ IP-CIDR,163.61.178.0/23,no-resolve
 IP-CIDR,163.61.202.0/23,no-resolve
 IP-CIDR,163.61.214.0/23,no-resolve
 IP-CIDR,165.101.70.0/24,no-resolve
+IP-CIDR,165.99.4.0/24,no-resolve
 IP-CIDR,166.111.0.0/16,no-resolve
 IP-CIDR,167.139.0.0/16,no-resolve
 IP-CIDR,167.220.244.0/22,no-resolve
@@ -2842,6 +2853,8 @@ IP-CIDR,211.162.119.0/24,no-resolve
 IP-CIDR,211.162.120.0/21,no-resolve
 IP-CIDR,211.162.200.0/22,no-resolve
 IP-CIDR,211.162.64.0/20,no-resolve
+IP-CIDR,211.165.0.0/16,no-resolve
+IP-CIDR,211.166.0.0/16,no-resolve
 IP-CIDR,211.167.128.0/19,no-resolve
 IP-CIDR,211.167.176.0/20,no-resolve
 IP-CIDR,211.167.224.0/19,no-resolve

@@ -1,15 +1,15 @@
 # NAME: Firefly
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-25 00:37:57
+# UPDATED: 2026-12-27 00:38:16
 # DOMAIN: 26
 # DOMAIN-KEYWORD: 21
-# DOMAIN-SUFFIX: 34605
+# DOMAIN-SUFFIX: 34606
 # IP-CIDR: 1956
 # IP-CIDR6: 304
 # PROCESS-NAME: 48
 # USER-AGENT: 32
-# TOTAL: 36992
+# TOTAL: 36993
 DOMAIN,apps5.oingo.com
 DOMAIN,avail.googleflights.net
 DOMAIN,browser-intake-datadoghq.com
@@ -1966,6 +1966,7 @@ DOMAIN-SUFFIX,ai-kan.net
 DOMAIN-SUFFIX,ai-sdk.dev
 DOMAIN-SUFFIX,ai-wen.net
 DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aiaa.org
 DOMAIN-SUFFIX,aianno.cn

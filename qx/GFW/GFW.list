@@ -1,9 +1,9 @@
 # NAME: GFW
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-20 00:42:38
-# DOMAIN-SUFFIX: 4474
-# TOTAL: 4474
+# UPDATED: 2026-12-27 00:38:16
+# DOMAIN-SUFFIX: 4475
+# TOTAL: 4475
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,0rz.tw,Proxy
 HOST-SUFFIX,1-apple.com.tw,Proxy
@@ -1522,6 +1522,7 @@ HOST-SUFFIX,gizlen.net,Proxy
 HOST-SUFFIX,gjczz.com,Proxy
 HOST-SUFFIX,glarity.app,Proxy
 HOST-SUFFIX,glass8.eu,Proxy
+HOST-SUFFIX,gle,Proxy
 HOST-SUFFIX,global.bing.com,Proxy
 HOST-SUFFIX,global.ssl.fastly.net,Proxy
 HOST-SUFFIX,globaljihad.net,Proxy
@@ -1563,6 +1564,8 @@ HOST-SUFFIX,goodnewsnetwork.org,Proxy
 HOST-SUFFIX,goodreaders.com,Proxy
 HOST-SUFFIX,goodreads.com,Proxy
 HOST-SUFFIX,goofind.com,Proxy
+HOST-SUFFIX,goog,Proxy
+HOST-SUFFIX,google,Proxy
 HOST-SUFFIX,google.ac,Proxy
 HOST-SUFFIX,google.ad,Proxy
 HOST-SUFFIX,google.ae,Proxy
@@ -2971,7 +2974,6 @@ HOST-SUFFIX,pixiv.net,Proxy
 HOST-SUFFIX,pixiv.org,Proxy
 HOST-SUFFIX,pixivsketch.net,Proxy
 HOST-SUFFIX,pixnet.net,Proxy
-HOST-SUFFIX,pki.goog,Proxy
 HOST-SUFFIX,pkqjiasu.com,Proxy
 HOST-SUFFIX,pkuanvil.com,Proxy
 HOST-SUFFIX,placemix.com,Proxy
@@ -3783,7 +3785,6 @@ HOST-SUFFIX,tpi.org.tw,Proxy
 HOST-SUFFIX,tracfone.com,Proxy
 HOST-SUFFIX,tradeup.com,Proxy
 HOST-SUFFIX,tradingview.com,Proxy
-HOST-SUFFIX,translate.goog,Proxy
 HOST-SUFFIX,transparency.org,Proxy
 HOST-SUFFIX,treemall.com.tw,Proxy
 HOST-SUFFIX,trendsmap.com,Proxy
@@ -3957,7 +3958,6 @@ HOST-SUFFIX,uscardforum.com,Proxy
 HOST-SUFFIX,uscg.mil,Proxy
 HOST-SUFFIX,uscnpm.org,Proxy
 HOST-SUFFIX,use.typekit.net,Proxy
-HOST-SUFFIX,usercontent.goog,Proxy
 HOST-SUFFIX,usfk.mil,Proxy
 HOST-SUFFIX,usma.edu,Proxy
 HOST-SUFFIX,usno.navy.mil,Proxy
@@ -4140,6 +4140,7 @@ HOST-SUFFIX,weights.com,Proxy
 HOST-SUFFIX,weijingsheng.org,Proxy
 HOST-SUFFIX,weiming.info,Proxy
 HOST-SUFFIX,weisuo.ws,Proxy
+HOST-SUFFIX,welib.gl,Proxy
 HOST-SUFFIX,welt.de,Proxy
 HOST-SUFFIX,wemigrate.org,Proxy
 HOST-SUFFIX,wengewang.org,Proxy

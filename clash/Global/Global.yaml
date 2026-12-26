@@ -1,13 +1,13 @@
 # NAME: Global
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-26 00:35:15
+# UPDATED: 2026-12-27 00:38:19
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 33
-# DOMAIN-SUFFIX: 27348
+# DOMAIN-SUFFIX: 27349
 # IP-CIDR: 111
 # IP-CIDR6: 4
-# TOTAL: 27499
+# TOTAL: 27500
 payload:
   - DOMAIN,api.together.xyz
   - DOMAIN,api.waqi.info
@@ -25380,6 +25380,7 @@ payload:
   - DOMAIN-SUFFIX,weldberies.ru
   - DOMAIN-SUFFIX,weldberres.ru
   - DOMAIN-SUFFIX,weldberric.ru
+  - DOMAIN-SUFFIX,welib.gl
   - DOMAIN-SUFFIX,wellberes.ru
   - DOMAIN-SUFFIX,wellberies.ru
   - DOMAIN-SUFFIX,wellfuckedwife.com

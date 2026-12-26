@@ -1,14 +1,14 @@
 # NAME: Firefly
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-25 00:37:57
+# UPDATED: 2026-12-27 00:38:16
 # DOMAIN: 26
 # DOMAIN-KEYWORD: 21
-# DOMAIN-SUFFIX: 34605
+# DOMAIN-SUFFIX: 34606
 # IP-CIDR: 1956
 # IP-CIDR6: 304
 # USER-AGENT: 32
-# TOTAL: 36944
+# TOTAL: 36945
 HOST,apps5.oingo.com,Proxy
 HOST,avail.googleflights.net,Proxy
 HOST,browser-intake-datadoghq.com,Proxy
@@ -1965,6 +1965,7 @@ HOST-SUFFIX,ai-kan.net,Proxy
 HOST-SUFFIX,ai-sdk.dev,Proxy
 HOST-SUFFIX,ai-wen.net,Proxy
 HOST-SUFFIX,ai.com,Proxy
+HOST-SUFFIX,ai.dev,Proxy
 HOST-SUFFIX,ai.studio,Proxy
 HOST-SUFFIX,aiaa.org,Proxy
 HOST-SUFFIX,aianno.cn,Proxy

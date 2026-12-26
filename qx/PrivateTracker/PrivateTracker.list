@@ -1,11 +1,11 @@
 # NAME: PrivateTracker
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-26 00:35:20
-# DOMAIN: 77
+# UPDATED: 2026-12-27 00:38:24
+# DOMAIN: 78
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 119
-# TOTAL: 199
+# TOTAL: 200
 HOST,004430.xyz,Proxy
 HOST,1337.abcvg.info,Proxy
 HOST,admin.52ywp.com,Proxy
@@ -13,10 +13,10 @@ HOST,archive.torrentonline.cc,Proxy
 HOST,bittorrent-tracker.e-n-c-r-y-p-t.net,Proxy
 HOST,edgev.duckdns.org,Proxy
 HOST,evan.im,Proxy
+HOST,exodus.desync.com,Proxy
 HOST,explodie.org,Proxy
 HOST,ht.therarbg.to,Proxy
 HOST,ipv4announce.sktorrent.eu,Proxy
-HOST,kolankoalastree.newtrackon.co.nz,Proxy
 HOST,mail.segso.net,Proxy
 HOST,martin-gebhardt.eu,Proxy
 HOST,ns575949.ip-51-222-82.net,Proxy
@@ -52,6 +52,7 @@ HOST,tracker.dler.org,Proxy
 HOST,tracker.ducks.party,Proxy
 HOST,tracker.edkj.club,Proxy
 HOST,tracker.evergarden.uk,Proxy
+HOST,tracker.filemail.com,Proxy
 HOST,tracker.fnix.net,Proxy
 HOST,tracker.foreverpirates.co,Proxy
 HOST,tracker.gcrenwp.top,Proxy

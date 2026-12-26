@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-26 00:35:15
+# UPDATED: 2026-12-27 00:38:19
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 33
-# DOMAIN-SUFFIX: 27348
+# DOMAIN-SUFFIX: 27349
 # IP-CIDR: 111
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 27507
+# TOTAL: 27508
 HOST,api.together.xyz,Proxy
 HOST,api.waqi.info,Proxy
 HOST,aqi.aqicn.org,Proxy
@@ -25380,6 +25380,7 @@ HOST-SUFFIX,welcomix.com,Proxy
 HOST-SUFFIX,weldberies.ru,Proxy
 HOST-SUFFIX,weldberres.ru,Proxy
 HOST-SUFFIX,weldberric.ru,Proxy
+HOST-SUFFIX,welib.gl,Proxy
 HOST-SUFFIX,wellberes.ru,Proxy
 HOST-SUFFIX,wellberies.ru,Proxy
 HOST-SUFFIX,wellfuckedwife.com,Proxy

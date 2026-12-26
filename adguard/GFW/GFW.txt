@@ -1,9 +1,9 @@
 ! NAME: GFW
 ! AUTHOR: ruleatlas
 ! REPO: https://github.com/ruleatlas/rules
-! UPDATED: 2026-12-20 00:42:38
-! DOMAIN-SUFFIX: 4474
-! TOTAL: 4474
+! UPDATED: 2026-12-27 00:38:16
+! DOMAIN-SUFFIX: 4475
+! TOTAL: 4475
 ||000webhost.com^
 ||0rz.tw^
 ||1-apple.com.tw^
@@ -1522,6 +1522,7 @@
 ||gjczz.com^
 ||glarity.app^
 ||glass8.eu^
+||gle^
 ||global.bing.com^
 ||global.ssl.fastly.net^
 ||globaljihad.net^
@@ -1563,6 +1564,8 @@
 ||goodreaders.com^
 ||goodreads.com^
 ||goofind.com^
+||goog^
+||google^
 ||google.ac^
 ||google.ad^
 ||google.ae^
@@ -2971,7 +2974,6 @@
 ||pixiv.org^
 ||pixivsketch.net^
 ||pixnet.net^
-||pki.goog^
 ||pkqjiasu.com^
 ||pkuanvil.com^
 ||placemix.com^
@@ -3783,7 +3785,6 @@
 ||tracfone.com^
 ||tradeup.com^
 ||tradingview.com^
-||translate.goog^
 ||transparency.org^
 ||treemall.com.tw^
 ||trendsmap.com^
@@ -3957,7 +3958,6 @@
 ||uscg.mil^
 ||uscnpm.org^
 ||use.typekit.net^
-||usercontent.goog^
 ||usfk.mil^
 ||usma.edu^
 ||usno.navy.mil^
@@ -4140,6 +4140,7 @@
 ||weijingsheng.org^
 ||weiming.info^
 ||weisuo.ws^
+||welib.gl^
 ||welt.de^
 ||wemigrate.org^
 ||wengewang.org^
