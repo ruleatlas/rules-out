@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-27 00:38:24
+# UPDATED: 2026-12-28 00:36:44
 # DOMAIN: 1
 # DOMAIN-KEYWORD: 29
-# DOMAIN-SUFFIX: 27099
+# DOMAIN-SUFFIX: 27113
 # IP-CIDR: 80
 # IP-CIDR6: 3
-# TOTAL: 27212
+# TOTAL: 27226
 payload:
   - DOMAIN,api.together.xyz
   - DOMAIN-SUFFIX,000webhost.com
@@ -1791,6 +1791,7 @@ payload:
   - DOMAIN-SUFFIX,annas-archive.gl
   - DOMAIN-SUFFIX,annas-archive.pk
   - DOMAIN-SUFFIX,annatam.com
+  - DOMAIN-SUFFIX,anntw.com
   - DOMAIN-SUFFIX,annualpelvicexam.com
   - DOMAIN-SUFFIX,annualreviews.org
   - DOMAIN-SUFFIX,anobii.com
@@ -2353,6 +2354,7 @@ payload:
   - DOMAIN-SUFFIX,asiaone.com
   - DOMAIN-SUFFIX,asiasociety.org
   - DOMAIN-SUFFIX,asiatgp.com
+  - DOMAIN-SUFFIX,asiatimes.com
   - DOMAIN-SUFFIX,asjmapihost.cc
   - DOMAIN-SUFFIX,ask.com
   - DOMAIN-SUFFIX,askfacebook.net
@@ -5360,6 +5362,7 @@ payload:
   - DOMAIN-SUFFIX,chess.com
   - DOMAIN-SUFFIX,chesscomfiles.com
   - DOMAIN-SUFFIX,chhongbi.org
+  - DOMAIN-SUFFIX,chiangraitimes.com
   - DOMAIN-SUFFIX,chianxv.buzz
   - DOMAIN-SUFFIX,chicagolandbmw.com
   - DOMAIN-SUFFIX,chicagoncmtv.com
@@ -10900,6 +10903,7 @@ payload:
   - DOMAIN-SUFFIX,guishan.org
   - DOMAIN-SUFFIX,gumroad.com
   - DOMAIN-SUFFIX,gun-world.net
+  - DOMAIN-SUFFIX,gunosy.com
   - DOMAIN-SUFFIX,gunsamerica.com
   - DOMAIN-SUFFIX,gunsandammo.com
   - DOMAIN-SUFFIX,guo.media
@@ -12111,6 +12115,7 @@ payload:
   - DOMAIN-SUFFIX,i-book.net
   - DOMAIN-SUFFIX,i-cable.com
   - DOMAIN-SUFFIX,i-cablecomm.com
+  - DOMAIN-SUFFIX,i-meihua.com
   - DOMAIN-SUFFIX,i-o-u.info
   - DOMAIN-SUFFIX,i-scmp.com
   - DOMAIN-SUFFIX,i.jeded.com
@@ -13264,6 +13269,7 @@ payload:
   - DOMAIN-SUFFIX,izles.net
   - DOMAIN-SUFFIX,izlesem.org
   - DOMAIN-SUFFIX,izmirautodeskegitimleri.com
+  - DOMAIN-SUFFIX,j-cast.com
   - DOMAIN-SUFFIX,j.mp
   - DOMAIN-SUFFIX,j2objc.org
   - DOMAIN-SUFFIX,jabcomix.com
@@ -16809,6 +16815,7 @@ payload:
   - DOMAIN-SUFFIX,newpppp.com
   - DOMAIN-SUFFIX,newrelic.com
   - DOMAIN-SUFFIX,news.com.au
+  - DOMAIN-SUFFIX,news.livedoor.com
   - DOMAIN-SUFFIX,news.net.au
   - DOMAIN-SUFFIX,news18.com
   - DOMAIN-SUFFIX,newsadds.com.au
@@ -16835,6 +16842,7 @@ payload:
   - DOMAIN-SUFFIX,newsmaxtv.com
   - DOMAIN-SUFFIX,newsnowfox.com
   - DOMAIN-SUFFIX,newspeak.cc
+  - DOMAIN-SUFFIX,newspicks.com
   - DOMAIN-SUFFIX,newsprestigenetwork.com.au
   - DOMAIN-SUFFIX,newssyndication.com
   - DOMAIN-SUFFIX,newstamago.com
@@ -16935,6 +16943,7 @@ payload:
   - DOMAIN-SUFFIX,nico.ms
   - DOMAIN-SUFFIX,nicolepeters.com
   - DOMAIN-SUFFIX,niconico.com
+  - DOMAIN-SUFFIX,nifty.com
   - DOMAIN-SUFFIX,nighost.org
   - DOMAIN-SUFFIX,night.livedoor.biz
   - DOMAIN-SUFFIX,nightlife141.com
@@ -21281,6 +21290,7 @@ payload:
   - DOMAIN-SUFFIX,slinkset.com
   - DOMAIN-SUFFIX,slobodnaevropa.mk
   - DOMAIN-SUFFIX,slotbitches.com
+  - DOMAIN-SUFFIX,slownews.com
   - DOMAIN-SUFFIX,slutload.com
   - DOMAIN-SUFFIX,slutmoonbeam.com
   - DOMAIN-SUFFIX,sluts.xyz
@@ -21309,6 +21319,7 @@ payload:
   - DOMAIN-SUFFIX,smartline.com.au
   - DOMAIN-SUFFIX,smartmailcloud.com
   - DOMAIN-SUFFIX,smartnastran.com
+  - DOMAIN-SUFFIX,smartnews.com
   - DOMAIN-SUFFIX,smartone.com
   - DOMAIN-SUFFIX,smartoneholdings.com
   - DOMAIN-SUFFIX,smartonerobotics.com
@@ -22556,8 +22567,11 @@ payload:
   - DOMAIN-SUFFIX,thaichix.com
   - DOMAIN-SUFFIX,thaicn.com
   - DOMAIN-SUFFIX,thaicuties.com
+  - DOMAIN-SUFFIX,thaiexaminer.com
   - DOMAIN-SUFFIX,thaigirls.net
   - DOMAIN-SUFFIX,thaigirls100.net
+  - DOMAIN-SUFFIX,thaipbsworld.com
+  - DOMAIN-SUFFIX,thaipublica.org
   - DOMAIN-SUFFIX,thanksloyalty.com
   - DOMAIN-SUFFIX,thawte.com
   - DOMAIN-SUFFIX,thawte.de

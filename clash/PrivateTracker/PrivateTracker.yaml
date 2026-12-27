@@ -1,11 +1,11 @@
 # NAME: PrivateTracker
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-27 00:38:24
-# DOMAIN: 78
+# UPDATED: 2026-12-28 00:36:44
+# DOMAIN: 77
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 119
-# TOTAL: 200
+# TOTAL: 199
 payload:
   - DOMAIN,004430.xyz
   - DOMAIN,1337.abcvg.info
@@ -14,10 +14,10 @@ payload:
   - DOMAIN,bittorrent-tracker.e-n-c-r-y-p-t.net
   - DOMAIN,edgev.duckdns.org
   - DOMAIN,evan.im
-  - DOMAIN,exodus.desync.com
   - DOMAIN,explodie.org
   - DOMAIN,ht.therarbg.to
   - DOMAIN,ipv4announce.sktorrent.eu
+  - DOMAIN,kolankoalastree.newtrackon.co.nz
   - DOMAIN,mail.segso.net
   - DOMAIN,martin-gebhardt.eu
   - DOMAIN,ns575949.ip-51-222-82.net
@@ -33,9 +33,9 @@ payload:
   - DOMAIN,t1.hloli.org
   - DOMAIN,t1.itrus.su
   - DOMAIN,t2.itrus.su
+  - DOMAIN,tr.btube3.com
   - DOMAIN,tr.highstar.shop
   - DOMAIN,tr.nyacat.pw
-  - DOMAIN,tr3.ysagin.top
   - DOMAIN,tr4ck3r.duckdns.org
   - DOMAIN,track3r.site
   - DOMAIN,tracker-udp.gbitt.info
@@ -47,7 +47,6 @@ payload:
   - DOMAIN,tracker.bunk.im
   - DOMAIN,tracker.cn.nyaa.net
   - DOMAIN,tracker.corpscorp.online
-  - DOMAIN,tracker.dhitechnical.com
   - DOMAIN,tracker.dler.com
   - DOMAIN,tracker.dler.org
   - DOMAIN,tracker.ducks.party
