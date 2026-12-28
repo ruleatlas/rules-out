@@ -1,21 +1,25 @@
 # NAME: YouTube
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-17 00:39:22
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 177
-# TOTAL: 178
+# UPDATED: 2026-12-29 00:36:55
+# DOMAIN: 7
+# DOMAIN-SUFFIX: 186
+# TOTAL: 193
+HOST,jnn-pa.googleapis.com,Proxy
+HOST,wide-youtube.l.google.com,Proxy
+HOST,youtube-ui.l.google.com,Proxy
+HOST,youtube.googleapis.com,Proxy
+HOST,youtubeembeddedplayer.googleapis.com,Proxy
+HOST,youtubei.googleapis.com,Proxy
 HOST,yt3.googleusercontent.com,Proxy
 HOST-SUFFIX,ggpht.cn,Proxy
 HOST-SUFFIX,ggpht.com,Proxy
 HOST-SUFFIX,googlevideo.com,Proxy
-HOST-SUFFIX,wide-youtube.l.google.com,Proxy
 HOST-SUFFIX,withyoutube.com,Proxy
 HOST-SUFFIX,youtu.be,Proxy
 HOST-SUFFIX,youtube,Proxy
 HOST-SUFFIX,youtube-3rd-party.com,Proxy
 HOST-SUFFIX,youtube-nocookie.com,Proxy
-HOST-SUFFIX,youtube-ui.l.google.com,Proxy
 HOST-SUFFIX,youtube.ae,Proxy
 HOST-SUFFIX,youtube.al,Proxy
 HOST-SUFFIX,youtube.am,Proxy
@@ -39,11 +43,16 @@ HOST-SUFFIX,youtube.co.hu,Proxy
 HOST-SUFFIX,youtube.co.id,Proxy
 HOST-SUFFIX,youtube.co.il,Proxy
 HOST-SUFFIX,youtube.co.in,Proxy
+HOST-SUFFIX,youtube.co.it,Proxy
 HOST-SUFFIX,youtube.co.jp,Proxy
 HOST-SUFFIX,youtube.co.ke,Proxy
 HOST-SUFFIX,youtube.co.kr,Proxy
 HOST-SUFFIX,youtube.co.ma,Proxy
+HOST-SUFFIX,youtube.co.me,Proxy
+HOST-SUFFIX,youtube.co.ni,Proxy
+HOST-SUFFIX,youtube.co.nl,Proxy
 HOST-SUFFIX,youtube.co.nz,Proxy
+HOST-SUFFIX,youtube.co.rs,Proxy
 HOST-SUFFIX,youtube.co.th,Proxy
 HOST-SUFFIX,youtube.co.tz,Proxy
 HOST-SUFFIX,youtube.co.ug,Proxy
@@ -61,6 +70,7 @@ HOST-SUFFIX,youtube.com.bo,Proxy
 HOST-SUFFIX,youtube.com.br,Proxy
 HOST-SUFFIX,youtube.com.by,Proxy
 HOST-SUFFIX,youtube.com.co,Proxy
+HOST-SUFFIX,youtube.com.cy,Proxy
 HOST-SUFFIX,youtube.com.do,Proxy
 HOST-SUFFIX,youtube.com.ec,Proxy
 HOST-SUFFIX,youtube.com.ee,Proxy
@@ -74,6 +84,7 @@ HOST-SUFFIX,youtube.com.hn,Proxy
 HOST-SUFFIX,youtube.com.hr,Proxy
 HOST-SUFFIX,youtube.com.jm,Proxy
 HOST-SUFFIX,youtube.com.jo,Proxy
+HOST-SUFFIX,youtube.com.kh,Proxy
 HOST-SUFFIX,youtube.com.kw,Proxy
 HOST-SUFFIX,youtube.com.lb,Proxy
 HOST-SUFFIX,youtube.com.lv,Proxy
@@ -106,17 +117,19 @@ HOST-SUFFIX,youtube.cr,Proxy
 HOST-SUFFIX,youtube.cz,Proxy
 HOST-SUFFIX,youtube.de,Proxy
 HOST-SUFFIX,youtube.dk,Proxy
+HOST-SUFFIX,youtube.ec,Proxy
 HOST-SUFFIX,youtube.ee,Proxy
 HOST-SUFFIX,youtube.es,Proxy
 HOST-SUFFIX,youtube.fi,Proxy
 HOST-SUFFIX,youtube.fr,Proxy
 HOST-SUFFIX,youtube.ge,Proxy
-HOST-SUFFIX,youtube.googleapis.com,Proxy
 HOST-SUFFIX,youtube.gr,Proxy
 HOST-SUFFIX,youtube.gt,Proxy
 HOST-SUFFIX,youtube.hk,Proxy
+HOST-SUFFIX,youtube.hn,Proxy
 HOST-SUFFIX,youtube.hr,Proxy
 HOST-SUFFIX,youtube.hu,Proxy
+HOST-SUFFIX,youtube.id,Proxy
 HOST-SUFFIX,youtube.ie,Proxy
 HOST-SUFFIX,youtube.in,Proxy
 HOST-SUFFIX,youtube.iq,Proxy
@@ -127,6 +140,7 @@ HOST-SUFFIX,youtube.jp,Proxy
 HOST-SUFFIX,youtube.kr,Proxy
 HOST-SUFFIX,youtube.kz,Proxy
 HOST-SUFFIX,youtube.la,Proxy
+HOST-SUFFIX,youtube.li,Proxy
 HOST-SUFFIX,youtube.lk,Proxy
 HOST-SUFFIX,youtube.lt,Proxy
 HOST-SUFFIX,youtube.lu,Proxy
@@ -168,8 +182,8 @@ HOST-SUFFIX,youtube.ua,Proxy
 HOST-SUFFIX,youtube.ug,Proxy
 HOST-SUFFIX,youtube.uy,Proxy
 HOST-SUFFIX,youtube.vn,Proxy
+HOST-SUFFIX,youtubebrandcast.com,Proxy
 HOST-SUFFIX,youtubeeducation.com,Proxy
-HOST-SUFFIX,youtubeembeddedplayer.googleapis.com,Proxy
 HOST-SUFFIX,youtubefanfest.com,Proxy
 HOST-SUFFIX,youtubegaming.com,Proxy
 HOST-SUFFIX,youtubego.co.id,Proxy
@@ -178,8 +192,9 @@ HOST-SUFFIX,youtubego.com,Proxy
 HOST-SUFFIX,youtubego.com.br,Proxy
 HOST-SUFFIX,youtubego.id,Proxy
 HOST-SUFFIX,youtubego.in,Proxy
-HOST-SUFFIX,youtubei.googleapis.com,Proxy
 HOST-SUFFIX,youtubekids.com,Proxy
 HOST-SUFFIX,youtubemobilesupport.com,Proxy
+HOST-SUFFIX,youtubemusic.com,Proxy
+HOST-SUFFIX,youtubetv.com,Proxy
 HOST-SUFFIX,yt.be,Proxy
 HOST-SUFFIX,ytimg.com,Proxy

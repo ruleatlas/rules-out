@@ -1,9 +1,11 @@
 # NAME: Twitter
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:36:02
+# UPDATED: 2026-12-29 00:36:55
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 25
-# TOTAL: 25
+# TOTAL: 26
+HOST,o30969.ingest.us.sentry.io,Proxy
 HOST-SUFFIX,ads-twitter.com,Proxy
 HOST-SUFFIX,cms-twdigitalassets.com,Proxy
 HOST-SUFFIX,periscope.tv,Proxy
