@@ -1,10 +1,10 @@
 ! NAME: ChinaMaxNoMedia
 ! AUTHOR: ruleatlas
 ! REPO: https://github.com/ruleatlas/rules
-! UPDATED: 2026-12-26 00:34:39
+! UPDATED: 2026-12-30 00:36:37
 ! DOMAIN: 14
-! DOMAIN-SUFFIX: 108232
-! TOTAL: 108246
+! DOMAIN-SUFFIX: 108310
+! TOTAL: 108324
 ||analytics.strava.com^
 ||blzddist1-a.akamaihd.net^
 ||cdn.angruo.com^
@@ -8865,6 +8865,12 @@
 ||ad-squirrel.com^
 ||ad-survey.com^
 ||ad-young.com^
+||ad.api.3g.youku.com^
+||ad.api.mobile.youku.com^
+||ad.cctv.com^
+||ad.m.iqiyi.com^
+||ad.mobile.youku.com^
+||ad.tencentmusic.com^
 ||ad321.cc^
 ||ad518.com^
 ||ad7.com^
@@ -8882,6 +8888,7 @@
 ||adaog.com^
 ||adapay.tech^
 ||adas.com^
+||adashx.ut.youku.com^
 ||adbgz.com^
 ||adbiding.com^
 ||adbkwai.com^
@@ -8969,6 +8976,7 @@
 ||admsger.com^
 ||admsidea.com^
 ||admtvs.com^
+||adnet.sohu.com^
 ||adnineplus.com^
 ||adnrhy.com^
 ||adnyg.com^
@@ -8992,6 +9000,8 @@
 ||adqtt.net^
 ||adquan.com^
 ||adrkwai.com^
+||ads.service.kugou.com^
+||ads.sohu.com^
 ||ads66.com^
 ||ads8.com^
 ||adsalecdn.com^
@@ -8999,6 +9009,7 @@
 ||adsame.com^
 ||adscs.com^
 ||adsctl.com^
+||adserviceretry.kugou.com^
 ||adseye.com^
 ||adseyeservice.com^
 ||adsfancy.com^
@@ -9014,6 +9025,7 @@
 ||adssap.com^
 ||adsspr.com^
 ||adstarcharm.com^
+||adstats.tencentmusic.com^
 ||adsue.com^
 ||adsuni.com^
 ||adszs.com^
@@ -9152,6 +9164,7 @@
 ||aflink.com^
 ||aflytec.com^
 ||afp.adchina.com^
+||afp.iqiyi.com^
 ||afriendx.com^
 ||afrindex.com^
 ||afs-static.com^
@@ -11373,6 +11386,7 @@
 ||appkefu.com^
 ||applausefz.com^
 ||apple-corer.com^
+||apple.www.letv.com^
 ||apple110.com^
 ||apple114.com^
 ||apple17.club^
@@ -11551,6 +11565,7 @@
 ||arin-elec.com^
 ||arinchina.com^
 ||arisastar.com^
+||ark.letv.com^
 ||ark301.com^
 ||arkfeng.xyz^
 ||arkfwq.com^
@@ -11798,6 +11813,7 @@
 ||assemblydragon.com^
 ||assets.razerzone.com^
 ||assets2.razerzone.com^
+||assp.sohu.com^
 ||assrt.net^
 ||assyrb.com^
 ||astbbs.com^
@@ -11869,6 +11885,7 @@
 ||atlhb.com^
 ||atlmall.com^
 ||atlxm.com^
+||atm.youku.com^
 ||atmbox.com^
 ||atmcu.com^
 ||atmlimited.com^
@@ -13551,6 +13568,7 @@
 ||bdppe.net^
 ||bdqn666.com^
 ||bds-cn.com^
+||bds.snssdk.com^
 ||bds666.com^
 ||bdsagslb.com^
 ||bdsagslbtest.com^
@@ -16841,6 +16859,7 @@
 ||c-vcc.com^
 ||c-wms.com^
 ||c-yl.com^
+||c.uaa.iqiyi.com^
 ||c133.com^
 ||c1ass.com^
 ||c1cf.com^
@@ -21509,6 +21528,7 @@
 ||clhqcyx.com^
 ||cli.im^
 ||clianjie.com^
+||click.hunantv.com^
 ||click.qianqian.com^
 ||clickfuntech.com^
 ||clicksdiy.com^
@@ -21682,6 +21702,7 @@
 ||cloudp.cc^
 ||cloudpense.com^
 ||cloudpnr.com^
+||cloudpush.iqiyi.com^
 ||cloudquanzhou.com^
 ||cloudrmt.com^
 ||cloudroom.com^
@@ -24884,6 +24905,7 @@
 ||cupddns.net^
 ||cupdns.com^
 ||cupfox.com^
+||cupid.iqiyi.com^
 ||cupinn.com^
 ||cuplayer.com^
 ||cuplayer.net^
@@ -25401,6 +25423,8 @@
 ||da-quan.net^
 ||da.anythinktech.com^
 ||da.biz^
+||da.hunantv.com^
+||da.mgtv.com^
 ||da01.com^
 ||da88.net^
 ||daai.fun^
@@ -26219,6 +26243,7 @@
 ||dbshop.net^
 ||dbyun.net^
 ||dc-cn.com^
+||dc.letv.com^
 ||dc0792.com^
 ||dc625.com^
 ||dc8c1b13e8a9a886.com^
@@ -27310,6 +27335,7 @@
 ||dili360.com^
 ||dili365.com^
 ||dilidili.com^
+||dilidili.wang^
 ||dima-industry.com^
 ||dimei88.com^
 ||dimeng.vip^
@@ -27822,9 +27848,11 @@
 ||dns-url.com^
 ||dns-waf.com^
 ||dns.com^
+||dns.iqiyi.com^
 ||dns.la^
 ||dns.lat^
 ||dns.pub^
+||dns.qiyipic.iqiyi.com^
 ||dns002.com^
 ||dns0755.net^
 ||dns100.net^
@@ -28037,7 +28065,9 @@
 ||dogmr.com^
 ||dogwhere.com^
 ||dogyun.com^
+||doh.iqiyi.com^
 ||doh.plus^
+||doh.ptqy.gitv.tv^
 ||doh.pub^
 ||dohai.com^
 ||dohia.com^
@@ -29436,6 +29466,7 @@
 ||e-uniongroup.com^
 ||e-xina.com^
 ||e-xp05.vip^
+||e.stat.ykimg.com^
 ||e0453.com^
 ||e0514.com^
 ||e0575.com^
@@ -30518,6 +30549,7 @@
 ||emqx.net^
 ||emr-volces.com^
 ||ems-audio.com^
+||ems.youku.com^
 ||ems517.com^
 ||emsec.hk^
 ||emsepc.com^
@@ -31360,6 +31392,7 @@
 ||exteriorm.com^
 ||externalcoop.com^
 ||extfans.com^
+||extlog.snssdk.com^
 ||extqq.com^
 ||extron-tech.com^
 ||extscreen.com^
@@ -33411,6 +33444,7 @@
 ||foyuan.net^
 ||fozhidaoxs.cc^
 ||fozl.sg^
+||fpb.sohu.com^
 ||fpc-nb.com^
 ||fpccn.com^
 ||fpcn.net^
@@ -34361,6 +34395,7 @@
 ||g2h3.com^
 ||g2us.com^
 ||g2work.com^
+||g3.letv.com^
 ||g3d.org^
 ||g3img.com^
 ||g3user.com^
@@ -37474,6 +37509,7 @@
 ||guangfeng.com^
 ||guangfulingyuan.com^
 ||guanggao.com^
+||guanggaoad.youku.com^
 ||guanghan-marathon.com^
 ||guanghe.tv^
 ||guanghuayigou.com^
@@ -40354,6 +40390,7 @@
 ||gzzulin.com^
 ||gzzwis.com^
 ||gzzx.cc^
+||h-adashx.ut.youku.com^
 ||h-ceo.com^
 ||h-cled.com^
 ||h-college.com^
@@ -44969,6 +45006,8 @@
 ||httingshu.com^
 ||http-dns.com^
 ||httpcanary.com^
+||httpdns.bilivideo.com^
+||httpdns.cctv.com^
 ||httpdns.pro^
 ||httpsok.com^
 ||httpssl.com^
@@ -47133,6 +47172,7 @@
 ||i-xiaohaibao.com^
 ||i-xinnuo.com^
 ||i-xoron.com^
+||i.snssdk.com^
 ||i0.pub^
 ||i007.vip^
 ||i027.com^
@@ -47907,6 +47947,7 @@
 ||iezuo.com^
 ||if1f.com^
 ||ifabiao.com^
+||ifacelog.iqiyi.com^
 ||ifaclub.com^
 ||ifanbei.com^
 ||ifangarden.com^
@@ -48560,6 +48601,7 @@
 ||imoto.love^
 ||imou.com^
 ||imovideo.ru^
+||imp.go.sohu.com^
 ||imp3.net^
 ||impcochina.com^
 ||imperfectionstudio.com^
@@ -59528,6 +59570,8 @@
 ||lofter.com^
 ||lofu.net^
 ||log-research.com^
+||log.hunantv.com^
+||log.v2.hunantv.com^
 ||logacg.com^
 ||logclub.com^
 ||logi.im^
@@ -59817,6 +59861,7 @@
 ||lousj.com^
 ||lousw.com^
 ||louyue.com^
+||lovart.ai^
 ||lovcuty.com^
 ||love-freedom.com^
 ||love-math-edu.com^
@@ -60009,6 +60054,7 @@
 ||lssjt.com^
 ||lsszgh.com^
 ||lst1000.com^
+||lstat.youku.com^
 ||lstazl.com^
 ||lstest.com^
 ||lstt-app.com^
@@ -61013,6 +61059,7 @@
 ||m-edu.com^
 ||m-hero.com^
 ||m-mall-origin.icbc.perf.akadns99.net^
+||m.aty.sohu.com^
 ||m.mall.icbc.com.cn.icbcweb.akadns99.net^
 ||m1.run^
 ||m123.com^
@@ -61813,6 +61860,7 @@
 ||mbbs.cc^
 ||mbcloud.com^
 ||mbd.pub^
+||mbdlog.iqiyi.com^
 ||mbestway.com^
 ||mbgo.com^
 ||mbhcibe.com^
@@ -61905,6 +61953,7 @@
 ||mcpworld.com^
 ||mcqy.net^
 ||mcrmb.com^
+||mcs.snssdk.com^
 ||mcsafebox.com^
 ||mcsgis.com^
 ||mcshuo.com^
@@ -62439,6 +62488,7 @@
 ||mengso.com^
 ||mengte.online^
 ||mengtian.com^
+||mengtuoshi.wang^
 ||mengxiang.com^
 ||mengxiangeka.com^
 ||mengxintianxia.com^
@@ -63595,6 +63645,7 @@
 ||mobilelegends.com^
 ||mobilemgr-global.com^
 ||mobilemgr-global.net^
+||mobilemsg.youku.com^
 ||mobileppp.com^
 ||mobiletrain.org^
 ||mobileztgame.com^
@@ -64154,7 +64205,10 @@
 ||msftconnecttest.com^
 ||msftncsi.com^
 ||msftonlinelab.com^
+||msg.video.qiyi.com^
 ||msg.work^
+||msg.youku.com^
+||msg2.video.qiyi.com^
 ||msgamego.com^
 ||msgcarry.com^
 ||msgtjj.com^
@@ -68777,9 +68831,11 @@
 ||p-dragon.com^
 ||p-e-china.com^
 ||p-er.com^
+||p-log.ykimg.com^
 ||p-pass.com^
 ||p-sig-dom.com^
 ||p-sig-dom.net^
+||p.aty.sohu.com^
 ||p.biz^
 ||p023.com^
 ||p0371.com^
@@ -68976,12 +69032,16 @@
 ||pangoing.com^
 ||pangolin-dsp-toutiao-b.com^
 ||pangolin-dsp-toutiao.com^
+||pangolin-hl.snssdk.com^
+||pangolin-lf.snssdk.com^
+||pangolin-lq.snssdk.com^
 ||pangolin-sdk-toutiao-b.com^
 ||pangolin-sdk-toutiao.com^
 ||pangolin-sdk-toutiao1.com^
 ||pangolin-sdk-toutiao2.com^
 ||pangolin-sdk-toutiao3.com^
 ||pangolin-sdk-toutiao4.com^
+||pangolin.snssdk.com^
 ||pangomicro.com^
 ||pangqiu.com^
 ||pangshare.com^
@@ -69143,6 +69203,7 @@
 ||passiongroupltd.com^
 ||passip.xyz^
 ||passnat.com^
+||passport-log.youku.com^
 ||passthepopcorn.me^
 ||passwordkeyboard.com^
 ||paste.plus^
@@ -70031,6 +70092,7 @@
 ||pkuxue.com^
 ||pkvs.com^
 ||pkwenku.com^
+||pl.youku.com^
 ||pl999.com^
 ||plaidc.com^
 ||plalzhang.com^
@@ -70225,6 +70287,7 @@
 ||polaxiong.com^
 ||polayoutu.com^
 ||polebrief.com^
+||policy.video.iqiyi.com^
 ||polingba.com^
 ||polo-king.com^
 ||poloxue.com^
@@ -70863,6 +70926,8 @@
 ||puzeyf.com^
 ||puzzle8.com^
 ||puzzles100.com^
+||pv.hd.sohu.com^
+||pv.sohu.com^
 ||pv001.com^
 ||pv138.com^
 ||pv265.com^
@@ -72483,6 +72548,8 @@
 ||qp46.com^
 ||qp49.com^
 ||qpaimg.com^
+||qpb.sohu.com^
+||qpb1.sohu.com^
 ||qpdca.com^
 ||qpdiy.com^
 ||qpgame.com^
@@ -72508,6 +72575,7 @@
 ||qq.md^
 ||qq.net^
 ||qq.travel^
+||qq.wang^
 ||qq.zone^
 ||qq11999.com^
 ||qq123.xin^
@@ -74076,6 +74144,7 @@
 ||rejesafe.com^
 ||rejushe.com^
 ||rek8.com^
+||reke.at.sohu.com^
 ||rekong.com^
 ||rekonquer.com^
 ||rekoo.com^
@@ -74208,6 +74277,7 @@
 ||repliquemontresdeluxe.fr^
 ||repliquesuisse.co^
 ||repont.com^
+||report.tencentmusic.com^
 ||reportify.cc^
 ||reportrc.com^
 ||reportway.org^
@@ -74217,6 +74287,7 @@
 ||reqable.com^
 ||reqgvheo.com^
 ||rergdfh.com^
+||res.hunantv.com^
 ||reseetech.com^
 ||resemblancey.com^
 ||resemi.com^
@@ -75272,6 +75343,7 @@
 ||rzzdj.com^
 ||rzzyfw.com^
 ||s-02.com^
+||s-adashx.ut.youku.com^
 ||s-captcha-r1.com^
 ||s-famed.com^
 ||s-jl.com^
@@ -81610,6 +81682,7 @@
 ||starxn.com^
 ||staryea.com^
 ||stat-nba.com^
+||stat.youku.com^
 ||static.cdnetworks.com^
 ||static.eprintsw.com^
 ||static163.net^
@@ -81627,6 +81700,7 @@
 ||staticsoem.com^
 ||staticswin.com^
 ||stationpc.com^
+||statis.api.3g.youku.com^
 ||statsinstall.xyz^
 ||statuslarkoffice.com^
 ||stay-bullish.com^
@@ -87053,6 +87127,7 @@
 ||traceint.com^
 ||tracestour.com^
 ||tracevision.tv^
+||track.sohu.com^
 ||tracker.ink^
 ||trackingio.com^
 ||trackingmore.com^
@@ -87954,6 +88029,7 @@
 ||txgirl2.com^
 ||txhttpdns.net^
 ||txhy1699.com^
+||txidc.wang^
 ||txie.club^
 ||txitech.com^
 ||txjhqh.com^
@@ -89252,6 +89328,7 @@
 ||v5shop.com^
 ||v5tv.com^
 ||v5waf.com^
+||v6-adashx.ut.youku.com^
 ||v61.com^
 ||v66v66.com^
 ||v6c.cc^
@@ -90632,7 +90709,6 @@
 ||wanfudaluye.com^
 ||wanfukang.cc^
 ||wanfuqianqiu.com^
-||wang^
 ||wang-li.com^
 ||wang-nan.com^
 ||wang-russell.cc^
@@ -100844,8 +100920,10 @@
 ||yjzf.com^
 ||yk-bio.com^
 ||yk-fm.com^
+||yk-ssp.ad.youku.com^
 ||yk0579.com^
 ||yk56.com^
+||ykad-data.youku.com^
 ||ykai.com^
 ||ykccn.com^
 ||ykccn.net^

@@ -1,10 +1,10 @@
 # NAME: ByteDance
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:35:06
+# UPDATED: 2026-12-30 00:36:08
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 357
-# TOTAL: 358
+# DOMAIN-SUFFIX: 359
+# TOTAL: 360
 HOST,bytedance.map.fastly.net,Proxy
 HOST-SUFFIX,365yg.com,Proxy
 HOST-SUFFIX,99uri.cn,Proxy
@@ -151,7 +151,9 @@ HOST-SUFFIX,bytevcloudvod.com,Proxy
 HOST-SUFFIX,bytexservice.com,Proxy
 HOST-SUFFIX,capcut.cn,Proxy
 HOST-SUFFIX,capcut.com,Proxy
+HOST-SUFFIX,capcutapi.com,Proxy
 HOST-SUFFIX,capcutcdn-us.com,Proxy
+HOST-SUFFIX,capcutstatic.com,Proxy
 HOST-SUFFIX,cdnbuild.com,Proxy
 HOST-SUFFIX,cdnbuild.net,Proxy
 HOST-SUFFIX,cdndns1.com,Proxy

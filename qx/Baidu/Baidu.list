@@ -1,10 +1,11 @@
 # NAME: Baidu
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:35:06
-# DOMAIN-SUFFIX: 82
-# TOTAL: 82
+# UPDATED: 2026-12-30 00:36:08
+# DOMAIN-SUFFIX: 86
+# TOTAL: 86
 HOST-SUFFIX,91.com,Proxy
+HOST-SUFFIX,aipage.cn,Proxy
 HOST-SUFFIX,aipage.com,Proxy
 HOST-SUFFIX,antpcdn.com,Proxy
 HOST-SUFFIX,apollo.auto,Proxy
@@ -21,6 +22,7 @@ HOST-SUFFIX,baidubcr.com,Proxy
 HOST-SUFFIX,baiducontent.com,Proxy
 HOST-SUFFIX,baidupcs.com,Proxy
 HOST-SUFFIX,baidustatic.com,Proxy
+HOST-SUFFIX,baiduyijian.com,Proxy
 HOST-SUFFIX,baiduyuncdn.cn,Proxy
 HOST-SUFFIX,baiduyuncdn.com,Proxy
 HOST-SUFFIX,baiduyuncdn.net,Proxy
@@ -30,6 +32,7 @@ HOST-SUFFIX,bce-cdn.cn,Proxy
 HOST-SUFFIX,bce-cdn.com,Proxy
 HOST-SUFFIX,bce-cdn.net,Proxy
 HOST-SUFFIX,bcebos.com,Proxy
+HOST-SUFFIX,bcehost.com,Proxy
 HOST-SUFFIX,bcelive.com,Proxy
 HOST-SUFFIX,bdcloudapi.com,Proxy
 HOST-SUFFIX,bdimg.com,Proxy
@@ -43,6 +46,7 @@ HOST-SUFFIX,bdydns.com,Proxy
 HOST-SUFFIX,bdydns.net,Proxy
 HOST-SUFFIX,chuanke.com,Proxy
 HOST-SUFFIX,combofin.com,Proxy
+HOST-SUFFIX,cysuo.com,Proxy
 HOST-SUFFIX,dlnel.com,Proxy
 HOST-SUFFIX,dlnel.org,Proxy
 HOST-SUFFIX,duapp.com,Proxy

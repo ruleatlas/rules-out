@@ -1,14 +1,14 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-26 00:34:30
+# UPDATED: 2026-12-30 00:36:29
 # DOMAIN: 18
 # DOMAIN-KEYWORD: 24
-# DOMAIN-SUFFIX: 108375
+# DOMAIN-SUFFIX: 108379
 # IP-CIDR: 71
 # IP-CIDR6: 33
 # PROCESS-NAME: 2
-# TOTAL: 108523
+# TOTAL: 108527
 payload:
   - DOMAIN,analytics.strava.com
   - DOMAIN,blzddist1-a.akamaihd.net
@@ -27373,6 +27373,7 @@ payload:
   - DOMAIN-SUFFIX,dili360.com
   - DOMAIN-SUFFIX,dili365.com
   - DOMAIN-SUFFIX,dilidili.com
+  - DOMAIN-SUFFIX,dilidili.wang
   - DOMAIN-SUFFIX,dima-industry.com
   - DOMAIN-SUFFIX,dimei88.com
   - DOMAIN-SUFFIX,dimeng.vip
@@ -59920,6 +59921,7 @@ payload:
   - DOMAIN-SUFFIX,lousj.com
   - DOMAIN-SUFFIX,lousw.com
   - DOMAIN-SUFFIX,louyue.com
+  - DOMAIN-SUFFIX,lovart.ai
   - DOMAIN-SUFFIX,lovcuty.com
   - DOMAIN-SUFFIX,love-freedom.com
   - DOMAIN-SUFFIX,love-math-edu.com
@@ -62545,6 +62547,7 @@ payload:
   - DOMAIN-SUFFIX,mengso.com
   - DOMAIN-SUFFIX,mengte.online
   - DOMAIN-SUFFIX,mengtian.com
+  - DOMAIN-SUFFIX,mengtuoshi.wang
   - DOMAIN-SUFFIX,mengxiang.com
   - DOMAIN-SUFFIX,mengxiangeka.com
   - DOMAIN-SUFFIX,mengxintianxia.com
@@ -72627,6 +72630,7 @@ payload:
   - DOMAIN-SUFFIX,qq.md
   - DOMAIN-SUFFIX,qq.net
   - DOMAIN-SUFFIX,qq.travel
+  - DOMAIN-SUFFIX,qq.wang
   - DOMAIN-SUFFIX,qq.zone
   - DOMAIN-SUFFIX,qq11999.com
   - DOMAIN-SUFFIX,qq123.xin
@@ -88084,6 +88088,7 @@ payload:
   - DOMAIN-SUFFIX,txgirl2.com
   - DOMAIN-SUFFIX,txhttpdns.net
   - DOMAIN-SUFFIX,txhy1699.com
+  - DOMAIN-SUFFIX,txidc.wang
   - DOMAIN-SUFFIX,txie.club
   - DOMAIN-SUFFIX,txitech.com
   - DOMAIN-SUFFIX,txjhqh.com
@@ -90765,7 +90770,6 @@ payload:
   - DOMAIN-SUFFIX,wanfudaluye.com
   - DOMAIN-SUFFIX,wanfukang.cc
   - DOMAIN-SUFFIX,wanfuqianqiu.com
-  - DOMAIN-SUFFIX,wang
   - DOMAIN-SUFFIX,wang-li.com
   - DOMAIN-SUFFIX,wang-nan.com
   - DOMAIN-SUFFIX,wang-russell.cc

@@ -1,15 +1,15 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-26 00:34:30
+# UPDATED: 2026-12-30 00:36:29
 # DOMAIN: 18
 # DOMAIN-KEYWORD: 24
-# DOMAIN-SUFFIX: 108375
+# DOMAIN-SUFFIX: 108379
 # IP-CIDR: 71
 # IP-CIDR6: 33
 # URL-REGEX: 1
 # USER-AGENT: 62
-# TOTAL: 108584
+# TOTAL: 108588
 HOST,analytics.strava.com,Proxy
 HOST,blzddist1-a.akamaihd.net,Proxy
 HOST,cdn.angruo.com,Proxy
@@ -27373,6 +27373,7 @@ HOST-SUFFIX,dikongjie.com,Proxy
 HOST-SUFFIX,dili360.com,Proxy
 HOST-SUFFIX,dili365.com,Proxy
 HOST-SUFFIX,dilidili.com,Proxy
+HOST-SUFFIX,dilidili.wang,Proxy
 HOST-SUFFIX,dima-industry.com,Proxy
 HOST-SUFFIX,dimei88.com,Proxy
 HOST-SUFFIX,dimeng.vip,Proxy
@@ -59920,6 +59921,7 @@ HOST-SUFFIX,loushi.com,Proxy
 HOST-SUFFIX,lousj.com,Proxy
 HOST-SUFFIX,lousw.com,Proxy
 HOST-SUFFIX,louyue.com,Proxy
+HOST-SUFFIX,lovart.ai,Proxy
 HOST-SUFFIX,lovcuty.com,Proxy
 HOST-SUFFIX,love-freedom.com,Proxy
 HOST-SUFFIX,love-math-edu.com,Proxy
@@ -62545,6 +62547,7 @@ HOST-SUFFIX,mengsang.com,Proxy
 HOST-SUFFIX,mengso.com,Proxy
 HOST-SUFFIX,mengte.online,Proxy
 HOST-SUFFIX,mengtian.com,Proxy
+HOST-SUFFIX,mengtuoshi.wang,Proxy
 HOST-SUFFIX,mengxiang.com,Proxy
 HOST-SUFFIX,mengxiangeka.com,Proxy
 HOST-SUFFIX,mengxintianxia.com,Proxy
@@ -72627,6 +72630,7 @@ HOST-SUFFIX,qq.do,Proxy
 HOST-SUFFIX,qq.md,Proxy
 HOST-SUFFIX,qq.net,Proxy
 HOST-SUFFIX,qq.travel,Proxy
+HOST-SUFFIX,qq.wang,Proxy
 HOST-SUFFIX,qq.zone,Proxy
 HOST-SUFFIX,qq11999.com,Proxy
 HOST-SUFFIX,qq123.xin,Proxy
@@ -88084,6 +88088,7 @@ HOST-SUFFIX,txgirl1.com,Proxy
 HOST-SUFFIX,txgirl2.com,Proxy
 HOST-SUFFIX,txhttpdns.net,Proxy
 HOST-SUFFIX,txhy1699.com,Proxy
+HOST-SUFFIX,txidc.wang,Proxy
 HOST-SUFFIX,txie.club,Proxy
 HOST-SUFFIX,txitech.com,Proxy
 HOST-SUFFIX,txjhqh.com,Proxy
@@ -90765,7 +90770,6 @@ HOST-SUFFIX,wanfucc.com,Proxy
 HOST-SUFFIX,wanfudaluye.com,Proxy
 HOST-SUFFIX,wanfukang.cc,Proxy
 HOST-SUFFIX,wanfuqianqiu.com,Proxy
-HOST-SUFFIX,wang,Proxy
 HOST-SUFFIX,wang-li.com,Proxy
 HOST-SUFFIX,wang-nan.com,Proxy
 HOST-SUFFIX,wang-russell.cc,Proxy

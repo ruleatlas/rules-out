@@ -1,14 +1,14 @@
 # NAME: China
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-29 00:35:42
+# UPDATED: 2026-12-30 00:36:08
 # DOMAIN: 18
 # DOMAIN-KEYWORD: 24
-# DOMAIN-SUFFIX: 108378
-# IP-CIDR: 12961
-# IP-CIDR6: 5807
+# DOMAIN-SUFFIX: 108382
+# IP-CIDR: 12962
+# IP-CIDR6: 5808
 # PROCESS-NAME: 2
-# TOTAL: 127190
+# TOTAL: 127196
 payload:
   - DOMAIN,analytics.strava.com
   - DOMAIN,blzddist1-a.akamaihd.net
@@ -27373,6 +27373,7 @@ payload:
   - DOMAIN-SUFFIX,dili360.com
   - DOMAIN-SUFFIX,dili365.com
   - DOMAIN-SUFFIX,dilidili.com
+  - DOMAIN-SUFFIX,dilidili.wang
   - DOMAIN-SUFFIX,dima-industry.com
   - DOMAIN-SUFFIX,dimei88.com
   - DOMAIN-SUFFIX,dimeng.vip
@@ -59920,6 +59921,7 @@ payload:
   - DOMAIN-SUFFIX,lousj.com
   - DOMAIN-SUFFIX,lousw.com
   - DOMAIN-SUFFIX,louyue.com
+  - DOMAIN-SUFFIX,lovart.ai
   - DOMAIN-SUFFIX,lovcuty.com
   - DOMAIN-SUFFIX,love-freedom.com
   - DOMAIN-SUFFIX,love-math-edu.com
@@ -62545,6 +62547,7 @@ payload:
   - DOMAIN-SUFFIX,mengso.com
   - DOMAIN-SUFFIX,mengte.online
   - DOMAIN-SUFFIX,mengtian.com
+  - DOMAIN-SUFFIX,mengtuoshi.wang
   - DOMAIN-SUFFIX,mengxiang.com
   - DOMAIN-SUFFIX,mengxiangeka.com
   - DOMAIN-SUFFIX,mengxintianxia.com
@@ -72627,6 +72630,7 @@ payload:
   - DOMAIN-SUFFIX,qq.md
   - DOMAIN-SUFFIX,qq.net
   - DOMAIN-SUFFIX,qq.travel
+  - DOMAIN-SUFFIX,qq.wang
   - DOMAIN-SUFFIX,qq.zone
   - DOMAIN-SUFFIX,qq11999.com
   - DOMAIN-SUFFIX,qq123.xin
@@ -88087,6 +88091,7 @@ payload:
   - DOMAIN-SUFFIX,txgirl2.com
   - DOMAIN-SUFFIX,txhttpdns.net
   - DOMAIN-SUFFIX,txhy1699.com
+  - DOMAIN-SUFFIX,txidc.wang
   - DOMAIN-SUFFIX,txie.club
   - DOMAIN-SUFFIX,txitech.com
   - DOMAIN-SUFFIX,txjhqh.com
@@ -90768,7 +90773,6 @@ payload:
   - DOMAIN-SUFFIX,wanfudaluye.com
   - DOMAIN-SUFFIX,wanfukang.cc
   - DOMAIN-SUFFIX,wanfuqianqiu.com
-  - DOMAIN-SUFFIX,wang
   - DOMAIN-SUFFIX,wang-li.com
   - DOMAIN-SUFFIX,wang-nan.com
   - DOMAIN-SUFFIX,wang-russell.cc
@@ -118664,6 +118668,7 @@ payload:
   - IP-CIDR,211.90.192.0/20,no-resolve
   - IP-CIDR,211.90.216.0/21,no-resolve
   - IP-CIDR,211.90.224.0/19,no-resolve
+  - IP-CIDR,211.91.0.0/17,no-resolve
   - IP-CIDR,211.91.0.0/18,no-resolve
   - IP-CIDR,211.91.120.0/21,no-resolve
   - IP-CIDR,211.91.128.0/18,no-resolve
@@ -125099,6 +125104,7 @@ payload:
   - IP-CIDR6,2408:8a00:d000::/37,no-resolve
   - IP-CIDR6,2408:8a00:e000::/35,no-resolve
   - IP-CIDR6,2408:8a01::/36,no-resolve
+  - IP-CIDR6,2408:8a01:a0ff::/48,no-resolve
   - IP-CIDR6,2408:8a02:b110::/44,no-resolve
   - IP-CIDR6,2408:8a02:b120::/44,no-resolve
   - IP-CIDR6,2408:8a03:ef00::/40,no-resolve

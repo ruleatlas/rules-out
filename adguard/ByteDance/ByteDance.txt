@@ -1,10 +1,10 @@
 ! NAME: ByteDance
 ! AUTHOR: ruleatlas
 ! REPO: https://github.com/ruleatlas/rules
-! UPDATED: 2026-12-07 00:35:06
+! UPDATED: 2026-12-30 00:36:08
 ! DOMAIN: 1
-! DOMAIN-SUFFIX: 357
-! TOTAL: 358
+! DOMAIN-SUFFIX: 359
+! TOTAL: 360
 ||bytedance.map.fastly.net^
 ||365yg.com^
 ||99uri.cn^
@@ -151,7 +151,9 @@
 ||bytexservice.com^
 ||capcut.cn^
 ||capcut.com^
+||capcutapi.com^
 ||capcutcdn-us.com^
+||capcutstatic.com^
 ||cdnbuild.com^
 ||cdnbuild.net^
 ||cdndns1.com^
