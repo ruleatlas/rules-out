@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-30 00:37:13
+# UPDATED: 2026-12-31 00:35:52
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 33
-# DOMAIN-SUFFIX: 27379
+# DOMAIN-SUFFIX: 27386
 # IP-CIDR: 111
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 27538
+# TOTAL: 27545
 HOST,api.together.xyz,Proxy
 HOST,api.waqi.info,Proxy
 HOST,aqi.aqicn.org,Proxy
@@ -12810,6 +12810,7 @@ HOST-SUFFIX,institut-tibetain.org,Proxy
 HOST-SUFFIX,instituteofwar.org,Proxy
 HOST-SUFFIX,instructables.com,Proxy
 HOST-SUFFIX,insuyo.xyz,Proxy
+HOST-SUFFIX,int-azure-api.net,Proxy
 HOST-SUFFIX,intagram.com,Proxy
 HOST-SUFFIX,intagrm.com,Proxy
 HOST-SUFFIX,intc.com,Proxy
@@ -16716,6 +16717,7 @@ HOST-SUFFIX,namgyalmonastery.org,Proxy
 HOST-SUFFIX,namsisi.com,Proxy
 HOST-SUFFIX,namu.wiki,Proxy
 HOST-SUFFIX,nan-net.com,Proxy
+HOST-SUFFIX,nano.org,Proxy
 HOST-SUFFIX,nanopool.org,Proxy
 HOST-SUFFIX,nanyang.com,Proxy
 HOST-SUFFIX,nanyangpost.com,Proxy
@@ -20077,6 +20079,7 @@ HOST-SUFFIX,regex101.com,Proxy
 HOST-SUFFIX,regiongold.com,Proxy
 HOST-SUFFIX,registerhulu.com,Proxy
 HOST-SUFFIX,registeridm.com,Proxy
+HOST-SUFFIX,regprivate.ru,Proxy
 HOST-SUFFIX,reimu.net,Proxy
 HOST-SUFFIX,reiporno.com,Proxy
 HOST-SUFFIX,relateiq.com,Proxy
@@ -22043,6 +22046,7 @@ HOST-SUFFIX,starlink.com,Proxy
 HOST-SUFFIX,starott.com,Proxy
 HOST-SUFFIX,starp2p.com,Proxy
 HOST-SUFFIX,starplus.com,Proxy
+HOST-SUFFIX,starrails.com,Proxy
 HOST-SUFFIX,starship-ent.com,Proxy
 HOST-SUFFIX,starsze.icu,Proxy
 HOST-SUFFIX,start.com,Proxy
@@ -24112,6 +24116,7 @@ HOST-SUFFIX,usus.cc,Proxy
 HOST-SUFFIX,usvimosquito.com,Proxy
 HOST-SUFFIX,usvimosquitoproject.com,Proxy
 HOST-SUFFIX,utdstc.com,Proxy
+HOST-SUFFIX,utopia.cool,Proxy
 HOST-SUFFIX,utopianpal.com,Proxy
 HOST-SUFFIX,uu-gg.com,Proxy
 HOST-SUFFIX,uug22.com,Proxy
@@ -24818,6 +24823,7 @@ HOST-SUFFIX,vmwsalesrewards.com,Proxy
 HOST-SUFFIX,vmwservices.com,Proxy
 HOST-SUFFIX,vmwxw.com,Proxy
 HOST-SUFFIX,vn.hao123.com,Proxy
+HOST-SUFFIX,vneshtbank.ru,Proxy
 HOST-SUFFIX,vnet.link,Proxy
 HOST-SUFFIX,vnware.net,Proxy
 HOST-SUFFIX,voa.gov,Proxy
@@ -25618,6 +25624,7 @@ HOST-SUFFIX,wilsoncenter.org,Proxy
 HOST-SUFFIX,wimpmusic.com,Proxy
 HOST-SUFFIX,windows,Proxy
 HOST-SUFFIX,windows-int.net,Proxy
+HOST-SUFFIX,windows-ppe.net,Proxy
 HOST-SUFFIX,windows.com,Proxy
 HOST-SUFFIX,windows.net,Proxy
 HOST-SUFFIX,windows.nl,Proxy

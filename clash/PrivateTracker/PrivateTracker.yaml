@@ -1,11 +1,11 @@
 # NAME: PrivateTracker
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-30 00:37:18
-# DOMAIN: 79
+# UPDATED: 2026-12-31 00:35:57
+# DOMAIN: 80
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 119
-# TOTAL: 201
+# TOTAL: 202
 payload:
   - DOMAIN,004430.xyz
   - DOMAIN,1337.abcvg.info
@@ -55,11 +55,12 @@ payload:
   - DOMAIN,tracker.ducks.party
   - DOMAIN,tracker.edkj.club
   - DOMAIN,tracker.evergarden.uk
-  - DOMAIN,tracker.fnix.net
+  - DOMAIN,tracker.filemail.com
   - DOMAIN,tracker.foreverpirates.co
   - DOMAIN,tracker.gcrenwp.top
   - DOMAIN,tracker.gmi.gd
   - DOMAIN,tracker.ilibr.org
+  - DOMAIN,tracker.iperson.xyz
   - DOMAIN,tracker.ixuexi.click
   - DOMAIN,tracker.kagami.blog
   - DOMAIN,tracker.mywaifu.best

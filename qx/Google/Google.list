@@ -1,10 +1,10 @@
 # NAME: Google
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-17 00:39:17
+# UPDATED: 2026-12-31 00:35:54
 # DOMAIN: 21
-# DOMAIN-SUFFIX: 530
-# TOTAL: 551
+# DOMAIN-SUFFIX: 532
+# TOTAL: 553
 HOST,apps5.oingo.com,Proxy
 HOST,avail.googleflights.net,Proxy
 HOST,clickserve.cc-dt.com,Proxy
@@ -38,6 +38,7 @@ HOST-SUFFIX,adgoogle.net,Proxy
 HOST-SUFFIX,admeld.com,Proxy
 HOST-SUFFIX,admob-cn.com,Proxy
 HOST-SUFFIX,admob.com,Proxy
+HOST-SUFFIX,adsbygoogle.com,Proxy
 HOST-SUFFIX,adsense.com,Proxy
 HOST-SUFFIX,adsensecustomsearchads.com,Proxy
 HOST-SUFFIX,adsenseformobileapps.com,Proxy
@@ -379,6 +380,7 @@ HOST-SUFFIX,googleearth.com,Proxy
 HOST-SUFFIX,googlefiber.com,Proxy
 HOST-SUFFIX,googlefiber.net,Proxy
 HOST-SUFFIX,googlefinland.com,Proxy
+HOST-SUFFIX,googlegroups.com,Proxy
 HOST-SUFFIX,googlemail.com,Proxy
 HOST-SUFFIX,googlemaps.com,Proxy
 HOST-SUFFIX,googleoptimize-cn.com,Proxy

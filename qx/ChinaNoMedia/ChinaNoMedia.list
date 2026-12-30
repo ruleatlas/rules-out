@@ -1,14 +1,14 @@
 # NAME: ChinaNoMedia
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-30 00:36:48
+# UPDATED: 2026-12-31 00:35:27
 # DOMAIN: 14
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 108313
+# DOMAIN-SUFFIX: 108328
 # IP-CIDR: 12909
-# IP-CIDR6: 5779
+# IP-CIDR6: 5795
 # USER-AGENT: 27
-# TOTAL: 127064
+# TOTAL: 127095
 HOST,analytics.strava.com,Proxy
 HOST,blzddist1-a.akamaihd.net,Proxy
 HOST,cdn.angruo.com,Proxy
@@ -10549,6 +10549,10 @@ HOST-SUFFIX,allptt.com,Proxy
 HOST-SUFFIX,allrace.com,Proxy
 HOST-SUFFIX,allred.vip,Proxy
 HOST-SUFFIX,allsafeip.com,Proxy
+HOST-SUFFIX,allsaints.group,Proxy
+HOST-SUFFIX,allsaints.site,Proxy
+HOST-SUFFIX,allsaints.tv,Proxy
+HOST-SUFFIX,allsaintsm.com,Proxy
 HOST-SUFFIX,allsaintsmusic.com,Proxy
 HOST-SUFFIX,allschool.com,Proxy
 HOST-SUFFIX,allschoolcdn.com,Proxy
@@ -11793,6 +11797,9 @@ HOST-SUFFIX,aso100.com,Proxy
 HOST-SUFFIX,aso114.com,Proxy
 HOST-SUFFIX,aso120.com,Proxy
 HOST-SUFFIX,asoasm.com,Proxy
+HOST-SUFFIX,asofme.com,Proxy
+HOST-SUFFIX,asofone.com,Proxy
+HOST-SUFFIX,asofone.xyz,Proxy
 HOST-SUFFIX,asosde.com,Proxy
 HOST-SUFFIX,asosoaiid.com,Proxy
 HOST-SUFFIX,asp168.com,Proxy
@@ -12660,6 +12667,7 @@ HOST-SUFFIX,baiduwebgame.com,Proxy
 HOST-SUFFIX,baiduxiaodai.com,Proxy
 HOST-SUFFIX,baiduxiaoshuo.com,Proxy
 HOST-SUFFIX,baiduyangguang.org,Proxy
+HOST-SUFFIX,baiduyijian.com,Proxy
 HOST-SUFFIX,baiduyun.com,Proxy
 HOST-SUFFIX,baiduyun.wiki,Proxy
 HOST-SUFFIX,baiduyuncdn.com,Proxy
@@ -17999,6 +18007,7 @@ HOST-SUFFIX,cddq120.com,Proxy
 HOST-SUFFIX,cddscj.com,Proxy
 HOST-SUFFIX,cddsgk.com,Proxy
 HOST-SUFFIX,cddwlkj.com,Proxy
+HOST-SUFFIX,cddyjy.com,Proxy
 HOST-SUFFIX,cdeaa.com,Proxy
 HOST-SUFFIX,cdedu.com,Proxy
 HOST-SUFFIX,cdeledu.com,Proxy
@@ -18731,6 +18740,7 @@ HOST-SUFFIX,cgreentown.com,Proxy
 HOST-SUFFIX,cgris.net,Proxy
 HOST-SUFFIX,cgrpark.com,Proxy
 HOST-SUFFIX,cgrzzl.com,Proxy
+HOST-SUFFIX,cgsan.com,Proxy
 HOST-SUFFIX,cgsec.com,Proxy
 HOST-SUFFIX,cgsfusion.com,Proxy
 HOST-SUFFIX,cgsoft.net,Proxy
@@ -25173,6 +25183,7 @@ HOST-SUFFIX,cyrx.com,Proxy
 HOST-SUFFIX,cys.world,Proxy
 HOST-SUFFIX,cysq.com,Proxy
 HOST-SUFFIX,cystool.com,Proxy
+HOST-SUFFIX,cysuo.com,Proxy
 HOST-SUFFIX,cyswkj.com,Proxy
 HOST-SUFFIX,cyswxa.com,Proxy
 HOST-SUFFIX,cysy-cn.com,Proxy
@@ -28337,6 +28348,7 @@ HOST-SUFFIX,doubaninfo.com,Proxy
 HOST-SUFFIX,doubanio.com,Proxy
 HOST-SUFFIX,doubao-dev.com,Proxy
 HOST-SUFFIX,doubao.com,Proxy
+HOST-SUFFIX,doubao.link,Proxy
 HOST-SUFFIX,doubaoapps.com,Proxy
 HOST-SUFFIX,doubaocdn.com,Proxy
 HOST-SUFFIX,doubaozhidao.com,Proxy
@@ -55110,6 +55122,7 @@ HOST-SUFFIX,kdcloud.com,Proxy
 HOST-SUFFIX,kdclub.net,Proxy
 HOST-SUFFIX,kdcnu.com,Proxy
 HOST-SUFFIX,kdf.ink,Proxy
+HOST-SUFFIX,kdgalaxy.com,Proxy
 HOST-SUFFIX,kdgcsoft.com,Proxy
 HOST-SUFFIX,kdhaf.com,Proxy
 HOST-SUFFIX,kdhj-edu.net,Proxy
@@ -71659,6 +71672,7 @@ HOST-SUFFIX,qianwa.com,Proxy
 HOST-SUFFIX,qianwanku.com,Proxy
 HOST-SUFFIX,qianwen.com,Proxy
 HOST-SUFFIX,qianwenai.com,Proxy
+HOST-SUFFIX,qianwenaiapi.com,Proxy
 HOST-SUFFIX,qianxiangbank.com,Proxy
 HOST-SUFFIX,qianxibj.net,Proxy
 HOST-SUFFIX,qianximiye.com,Proxy
@@ -85057,6 +85071,7 @@ HOST-SUFFIX,tencentcloudga030.net,Proxy
 HOST-SUFFIX,tencentcloudipv6.com,Proxy
 HOST-SUFFIX,tencentcloudlab.com,Proxy
 HOST-SUFFIX,tencentcloudlive.com,Proxy
+HOST-SUFFIX,tencentcloudmaas.com,Proxy
 HOST-SUFFIX,tencentcloudmarket.com,Proxy
 HOST-SUFFIX,tencentcloudmq.com,Proxy
 HOST-SUFFIX,tencentcloudns.com,Proxy
@@ -124680,6 +124695,7 @@ IP6-CIDR,2408:840c:f00::/40,Proxy,no-resolve
 IP6-CIDR,2408:840d:1100::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:1140::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:1300::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:1340::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:1a00::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:1a40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:1c00::/42,Proxy,no-resolve
@@ -124688,6 +124704,7 @@ IP6-CIDR,2408:840d:1e00::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:1e40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:2000::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:200::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:2040::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:240::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:2700::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:2740::/43,Proxy,no-resolve
@@ -124696,6 +124713,7 @@ IP6-CIDR,2408:840d:2940::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:2b00::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:2b40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:2d00::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:2d40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:3400::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:3440::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:3600::/42,Proxy,no-resolve
@@ -124703,6 +124721,7 @@ IP6-CIDR,2408:840d:3640::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:3800::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:3840::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:3a00::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:3a40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:400::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:440::/43,Proxy,no-resolve
@@ -124713,6 +124732,7 @@ IP6-CIDR,2408:840d:5040::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:5200::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:5240::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:5400::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:5440::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:5b00::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:5b40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:5d00::/42,Proxy,no-resolve
@@ -124721,6 +124741,8 @@ IP6-CIDR,2408:840d:5f00::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:5f40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:600::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:6100::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:6140::/43,Proxy,no-resolve
+IP6-CIDR,2408:840d:640::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:6800::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:6840::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:6a00::/42,Proxy,no-resolve
@@ -124728,6 +124750,7 @@ IP6-CIDR,2408:840d:6a40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:6c00::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:6c40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:6e00::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:6e40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:7500::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:7540::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:7700::/42,Proxy,no-resolve
@@ -124735,6 +124758,7 @@ IP6-CIDR,2408:840d:7740::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:7900::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:7940::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:7b00::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:7b40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:8200::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:8240::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:8400::/42,Proxy,no-resolve
@@ -124742,6 +124766,7 @@ IP6-CIDR,2408:840d:8440::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:8600::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:8640::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:8800::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:8840::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:8f00::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:8f40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:9100::/42,Proxy,no-resolve
@@ -124749,6 +124774,7 @@ IP6-CIDR,2408:840d:9140::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:9300::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:9340::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:9500::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:9540::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:9c00::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:9c40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:9e00::/42,Proxy,no-resolve
@@ -124757,6 +124783,7 @@ IP6-CIDR,2408:840d::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:a000::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:a040::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:a200::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:a240::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:a900::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:a940::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:ab00::/42,Proxy,no-resolve
@@ -124764,6 +124791,7 @@ IP6-CIDR,2408:840d:ab40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:ad00::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:ad40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:af00::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:af40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:b600::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:b640::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:b800::/42,Proxy,no-resolve
@@ -124771,6 +124799,7 @@ IP6-CIDR,2408:840d:b840::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:ba00::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:ba40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:bc00::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:bc40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:c300::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:c340::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:c500::/42,Proxy,no-resolve
@@ -124778,6 +124807,7 @@ IP6-CIDR,2408:840d:c540::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:c700::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:c740::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:c900::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:c940::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:d000::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:d00::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:d040::/43,Proxy,no-resolve
@@ -124787,6 +124817,7 @@ IP6-CIDR,2408:840d:d400::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:d40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:d440::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:d600::/42,Proxy,no-resolve
+IP6-CIDR,2408:840d:d640::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:dd00::/42,Proxy,no-resolve
 IP6-CIDR,2408:840d:dd40::/43,Proxy,no-resolve
 IP6-CIDR,2408:840d:de00::/42,Proxy,no-resolve

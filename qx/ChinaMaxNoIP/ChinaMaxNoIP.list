@@ -1,15 +1,15 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-30 00:36:29
+# UPDATED: 2026-12-31 00:35:07
 # DOMAIN: 18
 # DOMAIN-KEYWORD: 24
-# DOMAIN-SUFFIX: 108379
+# DOMAIN-SUFFIX: 108394
 # IP-CIDR: 71
 # IP-CIDR6: 33
 # URL-REGEX: 1
 # USER-AGENT: 62
-# TOTAL: 108588
+# TOTAL: 108603
 HOST,analytics.strava.com,Proxy
 HOST,blzddist1-a.akamaihd.net,Proxy
 HOST,cdn.angruo.com,Proxy
@@ -10556,6 +10556,10 @@ HOST-SUFFIX,allptt.com,Proxy
 HOST-SUFFIX,allrace.com,Proxy
 HOST-SUFFIX,allred.vip,Proxy
 HOST-SUFFIX,allsafeip.com,Proxy
+HOST-SUFFIX,allsaints.group,Proxy
+HOST-SUFFIX,allsaints.site,Proxy
+HOST-SUFFIX,allsaints.tv,Proxy
+HOST-SUFFIX,allsaintsm.com,Proxy
 HOST-SUFFIX,allsaintsmusic.com,Proxy
 HOST-SUFFIX,allschool.com,Proxy
 HOST-SUFFIX,allschoolcdn.com,Proxy
@@ -11800,6 +11804,9 @@ HOST-SUFFIX,aso100.com,Proxy
 HOST-SUFFIX,aso114.com,Proxy
 HOST-SUFFIX,aso120.com,Proxy
 HOST-SUFFIX,asoasm.com,Proxy
+HOST-SUFFIX,asofme.com,Proxy
+HOST-SUFFIX,asofone.com,Proxy
+HOST-SUFFIX,asofone.xyz,Proxy
 HOST-SUFFIX,asosde.com,Proxy
 HOST-SUFFIX,asosoaiid.com,Proxy
 HOST-SUFFIX,asp168.com,Proxy
@@ -12665,6 +12672,7 @@ HOST-SUFFIX,baiduwebgame.com,Proxy
 HOST-SUFFIX,baiduxiaodai.com,Proxy
 HOST-SUFFIX,baiduxiaoshuo.com,Proxy
 HOST-SUFFIX,baiduyangguang.org,Proxy
+HOST-SUFFIX,baiduyijian.com,Proxy
 HOST-SUFFIX,baiduyun.com,Proxy
 HOST-SUFFIX,baiduyun.wiki,Proxy
 HOST-SUFFIX,baiduyuncdn.com,Proxy
@@ -18035,6 +18043,7 @@ HOST-SUFFIX,cddq120.com,Proxy
 HOST-SUFFIX,cddscj.com,Proxy
 HOST-SUFFIX,cddsgk.com,Proxy
 HOST-SUFFIX,cddwlkj.com,Proxy
+HOST-SUFFIX,cddyjy.com,Proxy
 HOST-SUFFIX,cdeaa.com,Proxy
 HOST-SUFFIX,cdedu.com,Proxy
 HOST-SUFFIX,cdeledu.com,Proxy
@@ -18767,6 +18776,7 @@ HOST-SUFFIX,cgreentown.com,Proxy
 HOST-SUFFIX,cgris.net,Proxy
 HOST-SUFFIX,cgrpark.com,Proxy
 HOST-SUFFIX,cgrzzl.com,Proxy
+HOST-SUFFIX,cgsan.com,Proxy
 HOST-SUFFIX,cgsec.com,Proxy
 HOST-SUFFIX,cgsfusion.com,Proxy
 HOST-SUFFIX,cgsoft.net,Proxy
@@ -25210,6 +25220,7 @@ HOST-SUFFIX,cyrx.com,Proxy
 HOST-SUFFIX,cys.world,Proxy
 HOST-SUFFIX,cysq.com,Proxy
 HOST-SUFFIX,cystool.com,Proxy
+HOST-SUFFIX,cysuo.com,Proxy
 HOST-SUFFIX,cyswkj.com,Proxy
 HOST-SUFFIX,cyswxa.com,Proxy
 HOST-SUFFIX,cysy-cn.com,Proxy
@@ -28368,6 +28379,7 @@ HOST-SUFFIX,doubaninfo.com,Proxy
 HOST-SUFFIX,doubanio.com,Proxy
 HOST-SUFFIX,doubao-dev.com,Proxy
 HOST-SUFFIX,doubao.com,Proxy
+HOST-SUFFIX,doubao.link,Proxy
 HOST-SUFFIX,doubaoapps.com,Proxy
 HOST-SUFFIX,doubaocdn.com,Proxy
 HOST-SUFFIX,doubaozhidao.com,Proxy
@@ -55159,6 +55171,7 @@ HOST-SUFFIX,kdcloud.com,Proxy
 HOST-SUFFIX,kdclub.net,Proxy
 HOST-SUFFIX,kdcnu.com,Proxy
 HOST-SUFFIX,kdf.ink,Proxy
+HOST-SUFFIX,kdgalaxy.com,Proxy
 HOST-SUFFIX,kdgcsoft.com,Proxy
 HOST-SUFFIX,kdhaf.com,Proxy
 HOST-SUFFIX,kdhj-edu.net,Proxy
@@ -71710,6 +71723,7 @@ HOST-SUFFIX,qianwa.com,Proxy
 HOST-SUFFIX,qianwanku.com,Proxy
 HOST-SUFFIX,qianwen.com,Proxy
 HOST-SUFFIX,qianwenai.com,Proxy
+HOST-SUFFIX,qianwenaiapi.com,Proxy
 HOST-SUFFIX,qianxiangbank.com,Proxy
 HOST-SUFFIX,qianxibj.net,Proxy
 HOST-SUFFIX,qianximiye.com,Proxy
@@ -85108,6 +85122,7 @@ HOST-SUFFIX,tencentcloudga030.net,Proxy
 HOST-SUFFIX,tencentcloudipv6.com,Proxy
 HOST-SUFFIX,tencentcloudlab.com,Proxy
 HOST-SUFFIX,tencentcloudlive.com,Proxy
+HOST-SUFFIX,tencentcloudmaas.com,Proxy
 HOST-SUFFIX,tencentcloudmarket.com,Proxy
 HOST-SUFFIX,tencentcloudmq.com,Proxy
 HOST-SUFFIX,tencentcloudns.com,Proxy

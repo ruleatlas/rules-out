@@ -1,14 +1,14 @@
 # NAME: ChinaTest
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-30 00:36:58
+# UPDATED: 2026-12-31 00:35:36
 # DOMAIN: 15
 # DOMAIN-KEYWORD: 24
-# DOMAIN-SUFFIX: 108181
+# DOMAIN-SUFFIX: 108195
 # IP-CIDR: 12962
-# IP-CIDR6: 5808
+# IP-CIDR6: 5824
 # PROCESS-NAME: 2
-# TOTAL: 126992
+# TOTAL: 127022
 payload:
   - DOMAIN,analytics.strava.com
   - DOMAIN,blzddist1-a.akamaihd.net
@@ -10533,6 +10533,10 @@ payload:
   - DOMAIN-SUFFIX,allrace.com
   - DOMAIN-SUFFIX,allred.vip
   - DOMAIN-SUFFIX,allsafeip.com
+  - DOMAIN-SUFFIX,allsaints.group
+  - DOMAIN-SUFFIX,allsaints.site
+  - DOMAIN-SUFFIX,allsaints.tv
+  - DOMAIN-SUFFIX,allsaintsm.com
   - DOMAIN-SUFFIX,allsaintsmusic.com
   - DOMAIN-SUFFIX,allschool.com
   - DOMAIN-SUFFIX,allschoolcdn.com
@@ -11769,6 +11773,9 @@ payload:
   - DOMAIN-SUFFIX,aso114.com
   - DOMAIN-SUFFIX,aso120.com
   - DOMAIN-SUFFIX,asoasm.com
+  - DOMAIN-SUFFIX,asofme.com
+  - DOMAIN-SUFFIX,asofone.com
+  - DOMAIN-SUFFIX,asofone.xyz
   - DOMAIN-SUFFIX,asosde.com
   - DOMAIN-SUFFIX,asosoaiid.com
   - DOMAIN-SUFFIX,asp168.com
@@ -12637,6 +12644,7 @@ payload:
   - DOMAIN-SUFFIX,baiduxiaodai.com
   - DOMAIN-SUFFIX,baiduxiaoshuo.com
   - DOMAIN-SUFFIX,baiduyangguang.org
+  - DOMAIN-SUFFIX,baiduyijian.com
   - DOMAIN-SUFFIX,baiduyun.com
   - DOMAIN-SUFFIX,baiduyun.wiki
   - DOMAIN-SUFFIX,baiduyuncdn.com
@@ -17999,6 +18007,7 @@ payload:
   - DOMAIN-SUFFIX,cddscj.com
   - DOMAIN-SUFFIX,cddsgk.com
   - DOMAIN-SUFFIX,cddwlkj.com
+  - DOMAIN-SUFFIX,cddyjy.com
   - DOMAIN-SUFFIX,cdeaa.com
   - DOMAIN-SUFFIX,cdedu.com
   - DOMAIN-SUFFIX,cdeledu.com
@@ -18731,6 +18740,7 @@ payload:
   - DOMAIN-SUFFIX,cgris.net
   - DOMAIN-SUFFIX,cgrpark.com
   - DOMAIN-SUFFIX,cgrzzl.com
+  - DOMAIN-SUFFIX,cgsan.com
   - DOMAIN-SUFFIX,cgsec.com
   - DOMAIN-SUFFIX,cgsfusion.com
   - DOMAIN-SUFFIX,cgsoft.net
@@ -25165,6 +25175,7 @@ payload:
   - DOMAIN-SUFFIX,cys.world
   - DOMAIN-SUFFIX,cysq.com
   - DOMAIN-SUFFIX,cystool.com
+  - DOMAIN-SUFFIX,cysuo.com
   - DOMAIN-SUFFIX,cyswkj.com
   - DOMAIN-SUFFIX,cyswxa.com
   - DOMAIN-SUFFIX,cysy-cn.com
@@ -28325,6 +28336,7 @@ payload:
   - DOMAIN-SUFFIX,doubanio.com
   - DOMAIN-SUFFIX,doubao-dev.com
   - DOMAIN-SUFFIX,doubao.com
+  - DOMAIN-SUFFIX,doubao.link
   - DOMAIN-SUFFIX,doubaoapps.com
   - DOMAIN-SUFFIX,doubaocdn.com
   - DOMAIN-SUFFIX,doubaozhidao.com
@@ -55068,6 +55080,7 @@ payload:
   - DOMAIN-SUFFIX,kdclub.net
   - DOMAIN-SUFFIX,kdcnu.com
   - DOMAIN-SUFFIX,kdf.ink
+  - DOMAIN-SUFFIX,kdgalaxy.com
   - DOMAIN-SUFFIX,kdgcsoft.com
   - DOMAIN-SUFFIX,kdhaf.com
   - DOMAIN-SUFFIX,kdhj-edu.net
@@ -71558,6 +71571,7 @@ payload:
   - DOMAIN-SUFFIX,qianwanku.com
   - DOMAIN-SUFFIX,qianwen.com
   - DOMAIN-SUFFIX,qianwenai.com
+  - DOMAIN-SUFFIX,qianwenaiapi.com
   - DOMAIN-SUFFIX,qianxiangbank.com
   - DOMAIN-SUFFIX,qianxibj.net
   - DOMAIN-SUFFIX,qianximiye.com
@@ -81536,7 +81550,6 @@ payload:
   - DOMAIN-SUFFIX,starpainters.net
   - DOMAIN-SUFFIX,starpiao.com
   - DOMAIN-SUFFIX,starplaylet.com
-  - DOMAIN-SUFFIX,starrails.com
   - DOMAIN-SUFFIX,starrevs.com
   - DOMAIN-SUFFIX,starrockinvest.com
   - DOMAIN-SUFFIX,starrtc.com
@@ -84938,6 +84951,7 @@ payload:
   - DOMAIN-SUFFIX,tencentcloudipv6.com
   - DOMAIN-SUFFIX,tencentcloudlab.com
   - DOMAIN-SUFFIX,tencentcloudlive.com
+  - DOMAIN-SUFFIX,tencentcloudmaas.com
   - DOMAIN-SUFFIX,tencentcloudmarket.com
   - DOMAIN-SUFFIX,tencentcloudmq.com
   - DOMAIN-SUFFIX,tencentcloudns.com
@@ -124605,6 +124619,7 @@ payload:
   - IP-CIDR6,2408:840d:1100::/42,no-resolve
   - IP-CIDR6,2408:840d:1140::/43,no-resolve
   - IP-CIDR6,2408:840d:1300::/42,no-resolve
+  - IP-CIDR6,2408:840d:1340::/43,no-resolve
   - IP-CIDR6,2408:840d:1a00::/42,no-resolve
   - IP-CIDR6,2408:840d:1a40::/43,no-resolve
   - IP-CIDR6,2408:840d:1c00::/42,no-resolve
@@ -124613,6 +124628,7 @@ payload:
   - IP-CIDR6,2408:840d:1e40::/43,no-resolve
   - IP-CIDR6,2408:840d:2000::/42,no-resolve
   - IP-CIDR6,2408:840d:200::/42,no-resolve
+  - IP-CIDR6,2408:840d:2040::/43,no-resolve
   - IP-CIDR6,2408:840d:240::/43,no-resolve
   - IP-CIDR6,2408:840d:2700::/42,no-resolve
   - IP-CIDR6,2408:840d:2740::/43,no-resolve
@@ -124621,6 +124637,7 @@ payload:
   - IP-CIDR6,2408:840d:2b00::/42,no-resolve
   - IP-CIDR6,2408:840d:2b40::/43,no-resolve
   - IP-CIDR6,2408:840d:2d00::/42,no-resolve
+  - IP-CIDR6,2408:840d:2d40::/43,no-resolve
   - IP-CIDR6,2408:840d:3400::/42,no-resolve
   - IP-CIDR6,2408:840d:3440::/43,no-resolve
   - IP-CIDR6,2408:840d:3600::/42,no-resolve
@@ -124628,6 +124645,7 @@ payload:
   - IP-CIDR6,2408:840d:3800::/42,no-resolve
   - IP-CIDR6,2408:840d:3840::/43,no-resolve
   - IP-CIDR6,2408:840d:3a00::/42,no-resolve
+  - IP-CIDR6,2408:840d:3a40::/43,no-resolve
   - IP-CIDR6,2408:840d:400::/42,no-resolve
   - IP-CIDR6,2408:840d:40::/43,no-resolve
   - IP-CIDR6,2408:840d:440::/43,no-resolve
@@ -124638,6 +124656,7 @@ payload:
   - IP-CIDR6,2408:840d:5200::/42,no-resolve
   - IP-CIDR6,2408:840d:5240::/43,no-resolve
   - IP-CIDR6,2408:840d:5400::/42,no-resolve
+  - IP-CIDR6,2408:840d:5440::/43,no-resolve
   - IP-CIDR6,2408:840d:5b00::/42,no-resolve
   - IP-CIDR6,2408:840d:5b40::/43,no-resolve
   - IP-CIDR6,2408:840d:5d00::/42,no-resolve
@@ -124646,6 +124665,8 @@ payload:
   - IP-CIDR6,2408:840d:5f40::/43,no-resolve
   - IP-CIDR6,2408:840d:600::/42,no-resolve
   - IP-CIDR6,2408:840d:6100::/42,no-resolve
+  - IP-CIDR6,2408:840d:6140::/43,no-resolve
+  - IP-CIDR6,2408:840d:640::/43,no-resolve
   - IP-CIDR6,2408:840d:6800::/42,no-resolve
   - IP-CIDR6,2408:840d:6840::/43,no-resolve
   - IP-CIDR6,2408:840d:6a00::/42,no-resolve
@@ -124653,6 +124674,7 @@ payload:
   - IP-CIDR6,2408:840d:6c00::/42,no-resolve
   - IP-CIDR6,2408:840d:6c40::/43,no-resolve
   - IP-CIDR6,2408:840d:6e00::/42,no-resolve
+  - IP-CIDR6,2408:840d:6e40::/43,no-resolve
   - IP-CIDR6,2408:840d:7500::/42,no-resolve
   - IP-CIDR6,2408:840d:7540::/43,no-resolve
   - IP-CIDR6,2408:840d:7700::/42,no-resolve
@@ -124660,6 +124682,7 @@ payload:
   - IP-CIDR6,2408:840d:7900::/42,no-resolve
   - IP-CIDR6,2408:840d:7940::/43,no-resolve
   - IP-CIDR6,2408:840d:7b00::/42,no-resolve
+  - IP-CIDR6,2408:840d:7b40::/43,no-resolve
   - IP-CIDR6,2408:840d:8200::/42,no-resolve
   - IP-CIDR6,2408:840d:8240::/43,no-resolve
   - IP-CIDR6,2408:840d:8400::/42,no-resolve
@@ -124667,6 +124690,7 @@ payload:
   - IP-CIDR6,2408:840d:8600::/42,no-resolve
   - IP-CIDR6,2408:840d:8640::/43,no-resolve
   - IP-CIDR6,2408:840d:8800::/42,no-resolve
+  - IP-CIDR6,2408:840d:8840::/43,no-resolve
   - IP-CIDR6,2408:840d:8f00::/42,no-resolve
   - IP-CIDR6,2408:840d:8f40::/43,no-resolve
   - IP-CIDR6,2408:840d:9100::/42,no-resolve
@@ -124674,6 +124698,7 @@ payload:
   - IP-CIDR6,2408:840d:9300::/42,no-resolve
   - IP-CIDR6,2408:840d:9340::/43,no-resolve
   - IP-CIDR6,2408:840d:9500::/42,no-resolve
+  - IP-CIDR6,2408:840d:9540::/43,no-resolve
   - IP-CIDR6,2408:840d:9c00::/42,no-resolve
   - IP-CIDR6,2408:840d:9c40::/43,no-resolve
   - IP-CIDR6,2408:840d:9e00::/42,no-resolve
@@ -124682,6 +124707,7 @@ payload:
   - IP-CIDR6,2408:840d:a000::/42,no-resolve
   - IP-CIDR6,2408:840d:a040::/43,no-resolve
   - IP-CIDR6,2408:840d:a200::/42,no-resolve
+  - IP-CIDR6,2408:840d:a240::/43,no-resolve
   - IP-CIDR6,2408:840d:a900::/42,no-resolve
   - IP-CIDR6,2408:840d:a940::/43,no-resolve
   - IP-CIDR6,2408:840d:ab00::/42,no-resolve
@@ -124689,6 +124715,7 @@ payload:
   - IP-CIDR6,2408:840d:ad00::/42,no-resolve
   - IP-CIDR6,2408:840d:ad40::/43,no-resolve
   - IP-CIDR6,2408:840d:af00::/42,no-resolve
+  - IP-CIDR6,2408:840d:af40::/43,no-resolve
   - IP-CIDR6,2408:840d:b600::/42,no-resolve
   - IP-CIDR6,2408:840d:b640::/43,no-resolve
   - IP-CIDR6,2408:840d:b800::/42,no-resolve
@@ -124696,6 +124723,7 @@ payload:
   - IP-CIDR6,2408:840d:ba00::/42,no-resolve
   - IP-CIDR6,2408:840d:ba40::/43,no-resolve
   - IP-CIDR6,2408:840d:bc00::/42,no-resolve
+  - IP-CIDR6,2408:840d:bc40::/43,no-resolve
   - IP-CIDR6,2408:840d:c300::/42,no-resolve
   - IP-CIDR6,2408:840d:c340::/43,no-resolve
   - IP-CIDR6,2408:840d:c500::/42,no-resolve
@@ -124703,6 +124731,7 @@ payload:
   - IP-CIDR6,2408:840d:c700::/42,no-resolve
   - IP-CIDR6,2408:840d:c740::/43,no-resolve
   - IP-CIDR6,2408:840d:c900::/42,no-resolve
+  - IP-CIDR6,2408:840d:c940::/43,no-resolve
   - IP-CIDR6,2408:840d:d000::/42,no-resolve
   - IP-CIDR6,2408:840d:d00::/42,no-resolve
   - IP-CIDR6,2408:840d:d040::/43,no-resolve
@@ -124712,6 +124741,7 @@ payload:
   - IP-CIDR6,2408:840d:d40::/43,no-resolve
   - IP-CIDR6,2408:840d:d440::/43,no-resolve
   - IP-CIDR6,2408:840d:d600::/42,no-resolve
+  - IP-CIDR6,2408:840d:d640::/43,no-resolve
   - IP-CIDR6,2408:840d:dd00::/42,no-resolve
   - IP-CIDR6,2408:840d:dd40::/43,no-resolve
   - IP-CIDR6,2408:840d:de00::/42,no-resolve
