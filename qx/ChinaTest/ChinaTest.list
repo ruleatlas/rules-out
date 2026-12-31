@@ -1,15 +1,15 @@
 # NAME: ChinaTest
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-31 00:35:36
+# UPDATED: 2027-01-01 00:38:27
 # DOMAIN: 15
 # DOMAIN-KEYWORD: 24
-# DOMAIN-SUFFIX: 108195
-# IP-CIDR: 12962
-# IP-CIDR6: 5824
+# DOMAIN-SUFFIX: 108194
+# IP-CIDR: 12963
+# IP-CIDR6: 5833
 # URL-REGEX: 1
 # USER-AGENT: 62
-# TOTAL: 127083
+# TOTAL: 127092
 HOST,analytics.strava.com,Proxy
 HOST,blzddist1-a.akamaihd.net,Proxy
 HOST,cdn.angruo.com,Proxy
@@ -93314,7 +93314,6 @@ HOST-SUFFIX,wordscan.net,Proxy
 HOST-SUFFIX,wordscheck.com,Proxy
 HOST-SUFFIX,wordstorming.com,Proxy
 HOST-SUFFIX,wordsunny.com,Proxy
-HOST-SUFFIX,workbuddy.ai,Proxy
 HOST-SUFFIX,workbuddy.host,Proxy
 HOST-SUFFIX,workbuddy.link,Proxy
 HOST-SUFFIX,workec.com,Proxy
@@ -111965,6 +111964,7 @@ IP-CIDR,110.202.0.0/15,Proxy,no-resolve
 IP-CIDR,110.203.0.0/23,Proxy,no-resolve
 IP-CIDR,110.204.0.0/14,Proxy,no-resolve
 IP-CIDR,110.208.0.0/12,Proxy,no-resolve
+IP-CIDR,110.211.0.0/22,Proxy,no-resolve
 IP-CIDR,110.211.0.0/23,Proxy,no-resolve
 IP-CIDR,110.218.0.0/15,Proxy,no-resolve
 IP-CIDR,110.228.0.0/14,Proxy,no-resolve
@@ -125149,6 +125149,15 @@ IP6-CIDR,240a:a040::/26,Proxy,no-resolve
 IP6-CIDR,240a:a080::/25,Proxy,no-resolve
 IP6-CIDR,240a:a100::/24,Proxy,no-resolve
 IP6-CIDR,240a:a200::/23,Proxy,no-resolve
+IP6-CIDR,240a:a200::/24,Proxy,no-resolve
+IP6-CIDR,240a:a300::/26,Proxy,no-resolve
+IP6-CIDR,240a:a340::/31,Proxy,no-resolve
+IP6-CIDR,240a:a342::/32,Proxy,no-resolve
+IP6-CIDR,240a:a344::/30,Proxy,no-resolve
+IP6-CIDR,240a:a348::/29,Proxy,no-resolve
+IP6-CIDR,240a:a350::/28,Proxy,no-resolve
+IP6-CIDR,240a:a360::/27,Proxy,no-resolve
+IP6-CIDR,240a:a380::/25,Proxy,no-resolve
 IP6-CIDR,240a:a400::/22,Proxy,no-resolve
 IP6-CIDR,240a:a800::/21,Proxy,no-resolve
 IP6-CIDR,240a:a800::/31,Proxy,no-resolve

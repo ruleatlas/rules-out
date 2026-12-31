@@ -1,9 +1,9 @@
 # NAME: Tencent
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:36:02
-# DOMAIN-SUFFIX: 91
-# TOTAL: 91
+# UPDATED: 2027-01-01 00:38:49
+# DOMAIN-SUFFIX: 97
+# TOTAL: 97
 payload:
   - DOMAIN-SUFFIX,acimg.cn
   - DOMAIN-SUFFIX,alloyteam.com
@@ -45,6 +45,7 @@ payload:
   - DOMAIN-SUFFIX,myapp.com
   - DOMAIN-SUFFIX,qlivecdn.com
   - DOMAIN-SUFFIX,qlogo.cn
+  - DOMAIN-SUFFIX,qmail.com
   - DOMAIN-SUFFIX,qpic.cn
   - DOMAIN-SUFFIX,qq.cn.com
   - DOMAIN-SUFFIX,qq.com
@@ -54,6 +55,7 @@ payload:
   - DOMAIN-SUFFIX,qqmail.com
   - DOMAIN-SUFFIX,qzone.com
   - DOMAIN-SUFFIX,rtx.com.cn
+  - DOMAIN-SUFFIX,rtxapp.com
   - DOMAIN-SUFFIX,servicewechat.com
   - DOMAIN-SUFFIX,tdnsdl1.cn
   - DOMAIN-SUFFIX,tdnsdl1.com.cn
@@ -73,7 +75,10 @@ payload:
   - DOMAIN-SUFFIX,tencent.net
   - DOMAIN-SUFFIX,tencent.net.cn
   - DOMAIN-SUFFIX,tencentads.com
+  - DOMAIN-SUFFIX,tencentmeeting.cn
+  - DOMAIN-SUFFIX,tencentmeeting.com
   - DOMAIN-SUFFIX,tencentmiying.com
+  - DOMAIN-SUFFIX,tencentsuite.com
   - DOMAIN-SUFFIX,tengmed.com
   - DOMAIN-SUFFIX,tenpay.com
   - DOMAIN-SUFFIX,tenpayglobal.com
@@ -95,4 +100,5 @@ payload:
   - DOMAIN-SUFFIX,wxgateway.com
   - DOMAIN-SUFFIX,wxlivecdn.com
   - DOMAIN-SUFFIX,wxmpurl.cn
+  - DOMAIN-SUFFIX,wxworklive.com
   - DOMAIN-SUFFIX,xn--r70as2s.xn--fiqs8s

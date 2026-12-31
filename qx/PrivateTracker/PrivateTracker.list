@@ -1,11 +1,11 @@
 # NAME: PrivateTracker
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-31 00:35:57
-# DOMAIN: 80
+# UPDATED: 2027-01-01 00:38:47
+# DOMAIN: 78
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 119
-# TOTAL: 202
+# TOTAL: 200
 HOST,004430.xyz,Proxy
 HOST,1337.abcvg.info,Proxy
 HOST,admin.52ywp.com,Proxy
@@ -33,7 +33,6 @@ HOST,t.overflow.biz,Proxy
 HOST,t1.hloli.org,Proxy
 HOST,t1.itrus.su,Proxy
 HOST,t2.itrus.su,Proxy
-HOST,tr.btube3.com,Proxy
 HOST,tr.highstar.shop,Proxy
 HOST,tr.nyacat.pw,Proxy
 HOST,tr3.ysagin.top,Proxy
@@ -59,7 +58,6 @@ HOST,tracker.foreverpirates.co,Proxy
 HOST,tracker.gcrenwp.top,Proxy
 HOST,tracker.gmi.gd,Proxy
 HOST,tracker.ilibr.org,Proxy
-HOST,tracker.iperson.xyz,Proxy
 HOST,tracker.ixuexi.click,Proxy
 HOST,tracker.kagami.blog,Proxy
 HOST,tracker.mywaifu.best,Proxy

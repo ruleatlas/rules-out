@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-31 00:35:52
+# UPDATED: 2027-01-01 00:38:42
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 33
-# DOMAIN-SUFFIX: 27386
+# DOMAIN-SUFFIX: 27392
 # IP-CIDR: 111
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 27545
+# TOTAL: 27551
 HOST,api.together.xyz,Proxy
 HOST,api.waqi.info,Proxy
 HOST,aqi.aqicn.org,Proxy
@@ -966,6 +966,7 @@ HOST-SUFFIX,adpornu.xyz,Proxy
 HOST-SUFFIX,ads-pixiv.net,Proxy
 HOST-SUFFIX,ads-twitter.com,Proxy
 HOST-SUFFIX,adsadvisor.io,Proxy
+HOST-SUFFIX,adsbygoogle.com,Proxy
 HOST-SUFFIX,adsense.com,Proxy
 HOST-SUFFIX,adsensecustomsearchads.com,Proxy
 HOST-SUFFIX,adsenseformobileapps.com,Proxy
@@ -3962,6 +3963,7 @@ HOST-SUFFIX,blurams.app,Proxy
 HOST-SUFFIX,blurams.com,Proxy
 HOST-SUFFIX,blylq.buzz,Proxy
 HOST-SUFFIX,blz-contentstack.com,Proxy
+HOST-SUFFIX,blzstatic.com,Proxy
 HOST-SUFFIX,bm-bank.ru,Proxy
 HOST-SUFFIX,bmdru.com,Proxy
 HOST-SUFFIX,bmfinn.com,Proxy
@@ -17503,6 +17505,7 @@ HOST-SUFFIX,nudekenya.com,Proxy
 HOST-SUFFIX,nudelive.com,Proxy
 HOST-SUFFIX,nudematurewomenpics.com,Proxy
 HOST-SUFFIX,nudemilfporn.com,Proxy
+HOST-SUFFIX,nudeov.com,Proxy
 HOST-SUFFIX,nudes7.com,Proxy
 HOST-SUFFIX,nudespree.com,Proxy
 HOST-SUFFIX,nudeteen.org,Proxy
@@ -19477,6 +19480,7 @@ HOST-SUFFIX,prostoporno.net,Proxy
 HOST-SUFFIX,prostores.com,Proxy
 HOST-SUFFIX,prostudiobeatscybersale.com,Proxy
 HOST-SUFFIX,prothots.com,Proxy
+HOST-SUFFIX,protobuf.dev,Proxy
 HOST-SUFFIX,proton.me,Proxy
 HOST-SUFFIX,protondb.com,Proxy
 HOST-SUFFIX,protonmail.ch,Proxy
@@ -20729,6 +20733,7 @@ HOST-SUFFIX,screenwisetrends.com,Proxy
 HOST-SUFFIX,screenwisetrendspanel.com,Proxy
 HOST-SUFFIX,screw-my-wife.com,Proxy
 HOST-SUFFIX,scribd.com,Proxy
+HOST-SUFFIX,scriptcat.org,Proxy
 HOST-SUFFIX,scripts-for-ucoz.ru,Proxy
 HOST-SUFFIX,scriptspot.com,Proxy
 HOST-SUFFIX,scrolller.com,Proxy
@@ -25738,6 +25743,7 @@ HOST-SUFFIX,wordpress.org,Proxy
 HOST-SUFFIX,wordpress.tv,Proxy
 HOST-SUFFIX,work2icu.org,Proxy
 HOST-SUFFIX,workatruna.com,Proxy
+HOST-SUFFIX,workbuddy.ai,Proxy
 HOST-SUFFIX,workerempowerment.org,Proxy
 HOST-SUFFIX,workers.dev,Proxy
 HOST-SUFFIX,workersthebig.net,Proxy

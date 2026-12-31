@@ -1,9 +1,9 @@
 ! NAME: Tencent
 ! AUTHOR: ruleatlas
 ! REPO: https://github.com/ruleatlas/rules
-! UPDATED: 2026-12-07 00:36:02
-! DOMAIN-SUFFIX: 91
-! TOTAL: 91
+! UPDATED: 2027-01-01 00:38:49
+! DOMAIN-SUFFIX: 97
+! TOTAL: 97
 ||acimg.cn^
 ||alloyteam.com^
 ||apcdns.net^
@@ -44,6 +44,7 @@
 ||myapp.com^
 ||qlivecdn.com^
 ||qlogo.cn^
+||qmail.com^
 ||qpic.cn^
 ||qq.cn.com^
 ||qq.com^
@@ -53,6 +54,7 @@
 ||qqmail.com^
 ||qzone.com^
 ||rtx.com.cn^
+||rtxapp.com^
 ||servicewechat.com^
 ||tdnsdl1.cn^
 ||tdnsdl1.com.cn^
@@ -72,7 +74,10 @@
 ||tencent.net^
 ||tencent.net.cn^
 ||tencentads.com^
+||tencentmeeting.cn^
+||tencentmeeting.com^
 ||tencentmiying.com^
+||tencentsuite.com^
 ||tengmed.com^
 ||tenpay.com^
 ||tenpayglobal.com^
@@ -94,4 +99,5 @@
 ||wxgateway.com^
 ||wxlivecdn.com^
 ||wxmpurl.cn^
+||wxworklive.com^
 ||xn--r70as2s.xn--fiqs8s^

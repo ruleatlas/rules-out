@@ -1,9 +1,9 @@
 # NAME: Tencent
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-07 00:36:02
-# DOMAIN-SUFFIX: 91
-# TOTAL: 91
+# UPDATED: 2027-01-01 00:38:49
+# DOMAIN-SUFFIX: 97
+# TOTAL: 97
 HOST-SUFFIX,acimg.cn,Proxy
 HOST-SUFFIX,alloyteam.com,Proxy
 HOST-SUFFIX,apcdns.net,Proxy
@@ -44,6 +44,7 @@ HOST-SUFFIX,mmbizurl.cn,Proxy
 HOST-SUFFIX,myapp.com,Proxy
 HOST-SUFFIX,qlivecdn.com,Proxy
 HOST-SUFFIX,qlogo.cn,Proxy
+HOST-SUFFIX,qmail.com,Proxy
 HOST-SUFFIX,qpic.cn,Proxy
 HOST-SUFFIX,qq.cn.com,Proxy
 HOST-SUFFIX,qq.com,Proxy
@@ -53,6 +54,7 @@ HOST-SUFFIX,qq.xn--fiqs8s,Proxy
 HOST-SUFFIX,qqmail.com,Proxy
 HOST-SUFFIX,qzone.com,Proxy
 HOST-SUFFIX,rtx.com.cn,Proxy
+HOST-SUFFIX,rtxapp.com,Proxy
 HOST-SUFFIX,servicewechat.com,Proxy
 HOST-SUFFIX,tdnsdl1.cn,Proxy
 HOST-SUFFIX,tdnsdl1.com.cn,Proxy
@@ -72,7 +74,10 @@ HOST-SUFFIX,tencent.com.hk,Proxy
 HOST-SUFFIX,tencent.net,Proxy
 HOST-SUFFIX,tencent.net.cn,Proxy
 HOST-SUFFIX,tencentads.com,Proxy
+HOST-SUFFIX,tencentmeeting.cn,Proxy
+HOST-SUFFIX,tencentmeeting.com,Proxy
 HOST-SUFFIX,tencentmiying.com,Proxy
+HOST-SUFFIX,tencentsuite.com,Proxy
 HOST-SUFFIX,tengmed.com,Proxy
 HOST-SUFFIX,tenpay.com,Proxy
 HOST-SUFFIX,tenpayglobal.com,Proxy
@@ -94,4 +99,5 @@ HOST-SUFFIX,wxcloudrun.com,Proxy
 HOST-SUFFIX,wxgateway.com,Proxy
 HOST-SUFFIX,wxlivecdn.com,Proxy
 HOST-SUFFIX,wxmpurl.cn,Proxy
+HOST-SUFFIX,wxworklive.com,Proxy
 HOST-SUFFIX,xn--r70as2s.xn--fiqs8s,Proxy

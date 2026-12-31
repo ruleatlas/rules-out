@@ -1,10 +1,10 @@
 # NAME: ChinaIPs
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-31 00:34:56
+# UPDATED: 2027-01-01 00:37:46
 # IP-CIDR: 13221
-# IP-CIDR6: 5791
-# TOTAL: 19012
+# IP-CIDR6: 5800
+# TOTAL: 19021
 IP-CIDR,1.0.1.0/24,no-resolve
 IP-CIDR,1.0.2.0/23,no-resolve
 IP-CIDR,1.0.32.0/19,no-resolve
@@ -3790,6 +3790,7 @@ IP-CIDR,110.202.0.0/15,no-resolve
 IP-CIDR,110.203.0.0/23,no-resolve
 IP-CIDR,110.204.0.0/14,no-resolve
 IP-CIDR,110.208.0.0/12,no-resolve
+IP-CIDR,110.211.0.0/22,no-resolve
 IP-CIDR,110.211.0.0/23,no-resolve
 IP-CIDR,110.218.0.0/15,no-resolve
 IP-CIDR,110.228.0.0/14,no-resolve
@@ -6728,7 +6729,6 @@ IP-CIDR,138.113.222.0/24,no-resolve
 IP-CIDR,138.113.236.0/23,no-resolve
 IP-CIDR,138.113.242.0/24,no-resolve
 IP-CIDR,138.113.30.0/24,no-resolve
-IP-CIDR,138.113.40.0/24,no-resolve
 IP-CIDR,138.113.59.0/24,no-resolve
 IP-CIDR,138.113.94.0/24,no-resolve
 IP-CIDR,138.113.96.0/22,no-resolve
@@ -17169,6 +17169,15 @@ IP-CIDR6,240a:a040::/26,no-resolve
 IP-CIDR6,240a:a080::/25,no-resolve
 IP-CIDR6,240a:a100::/24,no-resolve
 IP-CIDR6,240a:a200::/23,no-resolve
+IP-CIDR6,240a:a200::/24,no-resolve
+IP-CIDR6,240a:a300::/26,no-resolve
+IP-CIDR6,240a:a340::/31,no-resolve
+IP-CIDR6,240a:a342::/32,no-resolve
+IP-CIDR6,240a:a344::/30,no-resolve
+IP-CIDR6,240a:a348::/29,no-resolve
+IP-CIDR6,240a:a350::/28,no-resolve
+IP-CIDR6,240a:a360::/27,no-resolve
+IP-CIDR6,240a:a380::/25,no-resolve
 IP-CIDR6,240a:a400::/22,no-resolve
 IP-CIDR6,240a:a800::/21,no-resolve
 IP-CIDR6,240a:a800::/31,no-resolve

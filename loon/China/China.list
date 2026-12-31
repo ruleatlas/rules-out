@@ -1,16 +1,16 @@
 # NAME: China
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2026-12-31 00:34:46
+# UPDATED: 2027-01-01 00:37:37
 # DOMAIN: 18
 # DOMAIN-KEYWORD: 24
 # DOMAIN-SUFFIX: 108397
-# IP-CIDR: 12962
-# IP-CIDR6: 5824
+# IP-CIDR: 12963
+# IP-CIDR6: 5833
 # PROCESS-NAME: 2
 # URL-REGEX: 1
 # USER-AGENT: 62
-# TOTAL: 127290
+# TOTAL: 127300
 DOMAIN,analytics.strava.com
 DOMAIN,blzddist1-a.akamaihd.net
 DOMAIN,cdn.angruo.com
@@ -112171,6 +112171,7 @@ IP-CIDR,110.202.0.0/15,no-resolve
 IP-CIDR,110.203.0.0/23,no-resolve
 IP-CIDR,110.204.0.0/14,no-resolve
 IP-CIDR,110.208.0.0/12,no-resolve
+IP-CIDR,110.211.0.0/22,no-resolve
 IP-CIDR,110.211.0.0/23,no-resolve
 IP-CIDR,110.218.0.0/15,no-resolve
 IP-CIDR,110.228.0.0/14,no-resolve
@@ -125355,6 +125356,15 @@ IP-CIDR6,240a:a040::/26,no-resolve
 IP-CIDR6,240a:a080::/25,no-resolve
 IP-CIDR6,240a:a100::/24,no-resolve
 IP-CIDR6,240a:a200::/23,no-resolve
+IP-CIDR6,240a:a200::/24,no-resolve
+IP-CIDR6,240a:a300::/26,no-resolve
+IP-CIDR6,240a:a340::/31,no-resolve
+IP-CIDR6,240a:a342::/32,no-resolve
+IP-CIDR6,240a:a344::/30,no-resolve
+IP-CIDR6,240a:a348::/29,no-resolve
+IP-CIDR6,240a:a350::/28,no-resolve
+IP-CIDR6,240a:a360::/27,no-resolve
+IP-CIDR6,240a:a380::/25,no-resolve
 IP-CIDR6,240a:a400::/22,no-resolve
 IP-CIDR6,240a:a800::/21,no-resolve
 IP-CIDR6,240a:a800::/31,no-resolve
