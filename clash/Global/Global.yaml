@@ -1,13 +1,13 @@
 # NAME: Global
 # AUTHOR: ruleatlas
 # REPO: https://github.com/ruleatlas/rules
-# UPDATED: 2027-01-01 00:38:42
+# UPDATED: 2027-01-02 00:34:45
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 33
-# DOMAIN-SUFFIX: 27392
+# DOMAIN-SUFFIX: 27393
 # IP-CIDR: 111
 # IP-CIDR6: 4
-# TOTAL: 27543
+# TOTAL: 27544
 payload:
   - DOMAIN,api.together.xyz
   - DOMAIN,api.waqi.info
@@ -23544,6 +23544,7 @@ payload:
   - DOMAIN-SUFFIX,tsuradou.noonvob.com
   - DOMAIN-SUFFIX,tsyum.com
   - DOMAIN-SUFFIX,tt-rss.org
+  - DOMAIN-SUFFIX,tt.ru
   - DOMAIN-SUFFIX,tt1069.com
   - DOMAIN-SUFFIX,ttcdn-us.com
   - DOMAIN-SUFFIX,ttlivecdn.com

@@ -1,10 +1,10 @@
 ! NAME: Global
 ! AUTHOR: ruleatlas
 ! REPO: https://github.com/ruleatlas/rules
-! UPDATED: 2027-01-01 00:38:42
+! UPDATED: 2027-01-02 00:34:45
 ! DOMAIN: 3
-! DOMAIN-SUFFIX: 27392
-! TOTAL: 27395
+! DOMAIN-SUFFIX: 27393
+! TOTAL: 27396
 ||api.together.xyz^
 ||api.waqi.info^
 ||aqi.aqicn.org^
@@ -23540,6 +23540,7 @@
 ||tsuradou.noonvob.com^
 ||tsyum.com^
 ||tt-rss.org^
+||tt.ru^
 ||tt1069.com^
 ||ttcdn-us.com^
 ||ttlivecdn.com^
